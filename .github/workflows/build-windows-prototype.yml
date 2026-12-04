@@ -1,0 +1,53 @@
+name: Build Polish trainer Windows prototype
+on:
+  push:
+    branches:
+      - desktop/windows-prototype
+permissions:
+  contents: read
+concurrency:
+  group: polish-trainer-windows-prototype
+  cancel-in-progress: true
+jobs:
+  windows:
+    name: Windows x64 installer
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Check trainer and test progress storage bridge
+        run: |
+          node --check ui/trainer.js
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node --test tests/storage.test.cjs
+      - name: Test native progress file
+        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Build unsigned NSIS installer
+        run: npx --yes --package "@tauri-apps/cli@2" -- tauri build --bundles nsis
+      - name: Stage installer and checksum
+        run: |
+          $files = @(Get-ChildItem src-tauri/target/release/bundle/nsis -Filter '*-setup.exe' -File)
+          if ($files.Count -ne 1 -or $files[0].Length -le 0) { throw 'Expected exactly one nonempty installer' }
+          New-Item -ItemType Directory -Path dist-installer
+          $filename = 'Polish-Trainer_0.1.0_x64-setup.exe'
+          $target = Join-Path dist-installer $filename
+          Copy-Item -LiteralPath $files[0].FullName -Destination $target
+          $hash = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $filename" | Set-Content -Encoding ascii dist-installer/SHA256SUMS.txt
+          "$hash  $filename" >> $env:GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polish-trainer-windows-x64
+          path: desktop/dist-installer/*
+          if-no-files-found: error
+          retention-days: 30

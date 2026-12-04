@@ -1,0 +1,11 @@
+{
+  "identifier": "desktop",
+  "description": "Close the trainer window only after progress is written.",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:event:default",
+    "core:window:allow-destroy"
+  ]
+}
