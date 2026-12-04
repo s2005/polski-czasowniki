@@ -1,5 +1,6 @@
 name: Build Polish trainer macOS prototype
 on:
+  workflow_dispatch:
   push:
     branches:
       - desktop/macos-prototype
