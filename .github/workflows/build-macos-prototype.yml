@@ -1,0 +1,81 @@
+name: Build Polish trainer macOS prototype
+on:
+  push:
+    branches:
+      - desktop/macos-prototype
+permissions:
+  contents: read
+concurrency:
+  group: polish-trainer-macos-prototype
+  cancel-in-progress: true
+jobs:
+  macos:
+    name: Universal macOS test DMG
+    runs-on: macos-26
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: desktop
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "13.0"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - name: Generate the macOS icon
+        run: |
+          npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/macos
+          test -s src-tauri/icons/macos/icon.icns
+      - name: Test frontend and native progress storage
+        run: |
+          node --check ui/trainer.js
+          node --check ui/native-progress.js
+          node --test tests/storage.test.cjs
+          cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Build the universal ad-hoc-signed DMG
+        run: npx --yes --package '@tauri-apps/cli@2' -- tauri build --target universal-apple-darwin --bundles dmg
+      - name: Verify the packaged app and stage the DMG
+        run: |
+          bundle=src-tauri/target/universal-apple-darwin/release/bundle
+          shopt -s nullglob
+          images=("$bundle"/dmg/*.dmg)
+          [[ ${#images[@]} == 1 && -s "${images[0]}" ]]
+          hdiutil verify "${images[0]}"
+          mount_dir=$(mktemp -d)
+          hdiutil attach "${images[0]}" -nobrowse -readonly -mountpoint "$mount_dir"
+          trap 'hdiutil detach "$mount_dir" >/dev/null; rmdir "$mount_dir"' EXIT
+          apps=("$mount_dir"/*.app)
+          [[ ${#apps[@]} == 1 ]]
+          plist="${apps[0]}/Contents/Info.plist"
+          executable=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$plist")
+          minimum=$(/usr/libexec/PlistBuddy -c 'Print LSMinimumSystemVersion' "$plist")
+          [[ "$minimum" == 13.0 ]]
+          binary="${apps[0]}/Contents/MacOS/$executable"
+          lipo -verify_arch x86_64 arm64 "$binary"
+          for arch in x86_64 arm64; do
+            minos=$(otool -arch "$arch" -l "$binary" | awk '/cmd LC_BUILD_VERSION/{build=1} build && $1=="minos"{value=$2; build=0} END{print value}')
+            [[ "$minos" == 13.0 ]]
+          done
+          codesign --verify --deep --strict "${apps[0]}"
+          signature=$(codesign -dv "${apps[0]}" 2>&1)
+          grep -q 'Signature=adhoc' <<< "$signature"
+          mkdir -p dist-installer
+          filename=Polish-Trainer_0.1.0_macOS-universal.dmg
+          cp "${images[0]}" "dist-installer/$filename"
+          cd dist-installer
+          shasum -a 256 "$filename" | tee SHA256SUMS.txt
+          shasum -a 256 -c SHA256SUMS.txt
+          echo "Verified $filename: Intel + Apple silicon, macOS minimum $minimum, ad-hoc signed." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polish-trainer-macos-universal
+          path: desktop/dist-installer/
+          if-no-files-found: error
+          retention-days: 30
