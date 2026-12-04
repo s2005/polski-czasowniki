@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ćwiczenia">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Ćwiczenia z polskiego</title>
+<style>
+:root{
+  --bg:#f6f3ee; --card:#fffdf9; --ink:#1f1c19; --muted:#6f675e; --line:#e4ddd3;
+  --accent:#2c4a7a; --accent-soft:#e3ebf7; --on-accent:#ffffff; --ok:#1f7a4d; --ok-soft:#e3f3ea;
+  --warn:#a15c00; --warn-soft:#fdf0dc; --bad:#b3261e; --bad-soft:#fbe6e4;
+  --chip:#efe9e0; --radius:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#16130f; --card:#211d18; --ink:#f1ece4; --muted:#a79e92; --line:#3a332b;
+    --accent:#9db9ea; --accent-soft:#1f2b3f; --on-accent:#10213d; --ok:#5cc98f; --ok-soft:#173326;
+    --warn:#f0b25a; --warn-soft:#3a2b14; --bad:#ff7b72; --bad-soft:#3b1d1b; --chip:#2c2620;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 14px 32px}
+body.has-kbd .wrap{padding-bottom:110px}
+header h1{font-family:Fraunces,Georgia,serif;font-size:1.7rem;margin:6px 0 2px;letter-spacing:-.01em}
+header p{margin:0;color:var(--muted);font-size:.92rem}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;margin:10px 0 6px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:var(--chip);padding:9px 14px;border-radius:999px;font-weight:600;font-size:.92rem;white-space:nowrap}
+nav a.on{background:var(--ink);color:var(--bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px;margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 13px;font:600 .88rem Inter,sans-serif;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.label{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin:0 0 6px}
+.btn{border:0;border-radius:12px;padding:13px 18px;font:600 1rem Inter,sans-serif;cursor:pointer;background:var(--chip);color:var(--ink);min-height:48px}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{background:transparent;border:1px solid var(--line)}
+.btn:disabled{opacity:.45}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.actions .btn.primary{flex:1 1 160px}
+.score{font-size:.9rem;color:var(--muted)}
+.score b{color:var(--ink)}
+.prompt{font-family:Fraunces,Georgia,serif;font-size:2rem;font-weight:700;margin:4px 0 0;line-height:1.2}
+.prompt .pron{color:var(--accent)}
+.sub{color:var(--muted);margin:2px 0 14px}
+input.ans{width:100%;font:500 1.25rem Inter,sans-serif;padding:13px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);outline:none}
+input.ans:focus{border-color:var(--ink)}
+input.ans.ok{border-color:var(--ok);background:var(--ok-soft)}
+input.ans.diac{border-color:var(--warn);background:var(--warn-soft)}
+input.ans.bad{border-color:var(--bad);background:var(--bad-soft)}
+.sentence{font-size:1.2rem;line-height:2.4}
+.sentence input.ans{display:inline-block;width:9.5em;font-size:1.1rem;padding:6px 10px;margin:0 2px;vertical-align:middle}
+.verb-tag{display:inline-block;background:var(--chip);border-radius:8px;padding:1px 8px;font-size:.95rem;color:var(--muted)}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choices button{font:600 1.15rem Inter,sans-serif;padding:15px 8px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.choices button.ok{border-color:var(--ok);background:var(--ok-soft)}
+.choices button.bad{border-color:var(--bad);background:var(--bad-soft)}
+.fb{margin-top:14px;padding:12px 14px;border-radius:12px;font-size:.97rem}
+.fb.ok{background:var(--ok-soft);color:var(--ok)}
+.fb.diac{background:var(--warn-soft);color:var(--warn)}
+.fb.bad{background:var(--bad-soft);color:var(--bad)}
+.fb.hint{background:var(--chip);color:var(--ink)}
+.fb b{font-weight:700}
+.fb .ink{color:var(--ink)}
+table.conj{border-collapse:collapse;width:100%;margin-top:10px;font-size:.98rem}
+table.conj td{padding:6px 8px;border-top:1px solid var(--line)}
+table.conj td:first-child{color:var(--muted);width:38%}
+table.conj tr.target td{background:var(--accent-soft);font-weight:700}
+table.conj tr.target td:first-child{color:var(--ink)}
+table.stat{border-collapse:collapse;width:100%;font-size:.95rem}table.stat td,table.stat th{padding:6px 8px;border-top:1px solid var(--line);text-align:left}table.stat th{color:var(--muted);font-weight:600;font-size:.8rem;border-top:0}
+table.conj tr.yours td{text-decoration:line-through;text-decoration-color:var(--bad)}
+.end{color:var(--accent);font-weight:700}
+.kbd{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--card);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:5px}
+.kbd button{flex:1 1 0;max-width:52px;min-height:44px;font:600 1.15rem Inter,sans-serif;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:0}
+.kbd.hide{display:none}
+select{font:500 1rem Inter,sans-serif;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%;flex:1 1 200px}
+.grid6{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-items:center;margin-top:12px}
+.grid6 .p{color:var(--muted);font-weight:600}
+.grid6 .fix{grid-column:2;font-size:.9rem;color:var(--bad);margin-top:-4px}
+.grid6 input.ans{font-size:1.1rem;padding:10px 12px}
+.progress{height:6px;background:var(--chip);border-radius:9px;overflow:hidden;margin:4px 0 14px}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
+h2{font-family:Fraunces,Georgia,serif;font-size:1.25rem;margin:0 0 6px}
+h3{font-size:1rem;margin:0 0 4px}
+details{border-top:1px solid var(--line);padding:8px 0}
+details summary{cursor:pointer;font-weight:600;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary span{color:var(--muted);font-weight:400}
+.ends{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+.ends div{background:var(--chip);border-radius:10px;padding:7px 8px;font-size:.88rem}
+.ends div small{display:block;color:var(--muted);font-size:.75rem}
+.muted{color:var(--muted)}
+.list{margin:0;padding-left:18px}
+.list li{margin:3px 0}
+.empty{color:var(--muted);text-align:center;padding:18px 0}
+.hidden{display:none!important}
+.install{margin-top:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 .88rem Inter,sans-serif;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Ćwiczenia z polskiego</h1>
+  <button class="install hidden" id="installBtn">⤓ Установить как приложение</button>
+</header>
+<nav id="nav">
+  <a href="#zdania" data-v="zdania">Предложения</a>
+  <a href="#formy" data-v="formy">Формы</a>
+  <a href="#tabela" data-v="tabela">Таблица</a>
+  <a href="#biernik" data-v="biernik">Винительный</a>
+  <a href="#bledy" data-v="bledy">Ошибки <span id="errCount"></span></a>
+  <a href="#sciaga" data-v="sciaga">Шпаргалка</a>
+</nav>
+
+<!-- ============ ZDANIA ============ -->
+<section id="v-zdania" class="view">
+  <div class="card">
+    <p class="label">Набор</p>
+    <div class="chips" id="setChips"></div>
+  </div>
+  <div class="card" id="sCard">
+    <div class="row" style="justify-content:space-between"><span class="score" id="sPos"></span><span class="score" id="sScore"></span></div>
+    <div class="progress"><i id="sBar"></i></div>
+    <div class="sentence" id="sText"></div>
+    <div id="sFb"></div>
+    <div class="actions">
+      <button class="btn primary" id="sMain">Проверить</button>
+      <button class="btn ghost" id="sHint">Подсказка</button>
+      <button class="btn ghost" id="sShow">Ответ</button>
+      <button class="btn ghost hidden" id="sSkip">Дальше →</button>
+    </div>
+  </div>
+  <div class="card hidden" id="sDone"></div>
+</section>
+
+<!-- ============ FORMY ============ -->
+<section id="v-formy" class="view">
+  <div class="card">
+    <p class="label">Группы глаголов</p>
+    <div class="chips" id="grpChips"></div>
+    <p class="label" style="margin-top:14px">Режим</p>
+    <div class="chips" id="modeChips">
+      <button class="chip on" data-m="type">Ввод</button>
+      <button class="chip" data-m="choice">Выбор из 4</button>
+    </div>
+    <div class="actions" style="margin-top:12px"><button class="btn ghost" id="resetDone">Сбросить прогресс выбранных групп</button></div>
+  </div>
+  <div class="card" id="dCard"></div>
+</section>
+
+<!-- ============ TABELA ============ -->
+<section id="v-tabela" class="view">
+  <div class="card">
+    <p class="label">Заполни все 6 форм</p>
+    <div class="row"><select id="tSel"></select><button class="btn ghost" id="tRand">Случайный</button></div>
+    <div id="tBody"></div>
+    <div class="actions"><button class="btn primary" id="tCheck">Проверить</button><button class="btn ghost" id="tNext">Следующий</button></div>
+  </div>
+</section>
+
+<!-- ============ BIERNIK ============ -->
+<section id="v-biernik" class="view">
+  <div class="card">
+    <p class="label">Темы</p>
+    <div class="chips" id="zTh"></div>
+    <p class="label" style="margin-top:14px">Падеж</p>
+    <div class="chips" id="zChips">
+      <button class="chip" data-z="mix">Оба падежа</button>
+      <button class="chip" data-z="b">Винительный (biernik)</button>
+      <button class="chip" data-z="m">Именительный (mianownik)</button>
+    </div>
+    <div class="actions" style="margin-top:12px"><button class="btn ghost" id="zReset">Сбросить прогресс выбранных тем</button></div>
+    <details style="margin-top:12px"><summary>Правило <span>· именительный и винительный падеж</span></summary>
+      <h3 style="margin-top:10px"><span class="end">Именительный</span> (mianownik) — кто? что? форма как в словаре</h3>
+      <p class="muted" style="margin:0">После <i>to jest, tu jest, gdzie jest, dla mnie</i>: To jest <b>kawa</b>. Gdzie jest <b>brat</b>? Dla mnie <b>kurczak z frytkami</b>.</p>
+      <h3 style="margin-top:10px"><span class="end">Винительный</span> (biernik) — кого? что? после глагола</h3>
+      <p class="muted" style="margin:0">После <i>mam, lubię, kocham, kupuję, biorę, widzę, oglądam, czytam, piszę, znam, proszę, czekam na</i>: Mam <b>brata</b>. Kupuję <b>kawę</b>. Proszę <b>kurczaka z frytkami</b>. Czekam na <b>autobus</b>.</p>
+      <table class="conj">
+        <tr><td>женский род на -a</td><td>kawa → kaw<b>ę</b>, zupa pomidorowa → zup<b>ę</b> pomidorow<b>ą</b>, teściowa → teściow<b>ą</b></td></tr>
+        <tr><td>мужской, одушевлённый</td><td>brat → brat<b>a</b>, pies → ps<b>a</b>, kurczak → kurczak<b>a</b>, znajomy → znajom<b>ego</b></td></tr>
+        <tr><td>мужской на -a</td><td>tata → tat<b>ę</b>, turysta → turyst<b>ę</b></td></tr>
+        <tr><td>мужской, неодушевлённый</td><td>sok, autobus, sweter — не меняется</td></tr>
+        <tr><td>средний род</td><td>piwo, łóżko, miasto — не меняется</td></tr>
+        <tr><td>множественное число</td><td>frytki, spodnie, dzieci — не меняется; с мужчинами: rodzice → rodzic<b>ów</b></td></tr>
+      </table>
+      <p class="muted" style="margin:8px 0 0">Часть после <i>z, na</i> не меняется: <i>z mlekiem, z frytkami, na boczku</i>. Овощи и фрукты мужского рода часто получают -a (ogórka, banana); засчитываются обе формы.</p>
+    </details>
+  </div>
+  <div class="card" id="zCard"></div>
+</section>
+
+<!-- ============ BLEDY ============ -->
+<section id="v-bledy" class="view">
+  <p class="score" id="syncState" style="margin:4px 2px"></p>
+  <div class="card hidden" id="eKind"><p class="label">Что повторять</p><div class="chips" id="eKinds"></div></div>
+  <div class="card" id="eCard"></div>
+  <div class="card" id="eList"></div>
+  <div class="card" id="eStats"></div>
+</section>
+
+<!-- ============ SCIAGA ============ -->
+<section id="v-sciaga" class="view"><div id="ref"></div></section>
+
+</div>
+
+<div class="kbd" id="kbd"></div>
+
+<script src="native-progress.js"></script>
+<script src="trainer.js"></script>
+
+</body>
+</html>
