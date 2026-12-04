@@ -1,0 +1,51 @@
+name: Publish macOS v0.1.0 preview
+on:
+  push:
+    branches: [release/macos-v0.1.0-preview]
+    paths: [.github/workflows/publish-macos-v0.1.0-preview.yml]
+permissions:
+  actions: read
+  contents: write
+concurrency: publish-macos-v0.1.0-preview
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: s2005/polski-czasowniki
+      RELEASE_TARGET: a7d4db848eb09ecfdb4ea2744f4d365eda0bb43d
+      RELEASE_TAG: v0.1.0-macos-preview
+      EXPECTED_SHA256: 53a2942d698ee61da0b45f736718b8ce413618c3797a3472cdc46fc38221885e
+    steps:
+      - name: Download and verify the Intel-tested DMG
+        run: |
+          set -euo pipefail
+          gh run download 47417650771 --name polish-trainer-macos-universal --dir dist
+          cd dist
+          test -s Polish-Trainer_0.1.0_macOS-universal.dmg
+          test -s SHA256SUMS.txt
+          sha256sum --strict --check SHA256SUMS.txt
+          printf '%s  %s\n' "$EXPECTED_SHA256" Polish-Trainer_0.1.0_macOS-universal.dmg | sha256sum --strict --check
+      - name: Publish the Russian-language prerelease
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/notes.md" <<'NOTES'
+          ## Тренажёр польского для macOS
+          
+          Предварительная версия для тех, кто учит польский с русского: спряжение глаголов, упражнения на падежи и повторение ошибок.
+          
+          **Как установить:** скачайте `Polish-Trainer_0.1.0_macOS-universal.dmg`, откройте образ и перетащите приложение «Ćwiczenia z polskiego» в папку «Программы». Нужна macOS 13 или новее. Образ содержит сборки для Intel и Apple silicon.
+          
+          Прогресс сохраняется на компьютере. Claude Desktop и аккаунт Google не нужны. Прогресс из браузера не переносится.
+          
+          **Что проверено:** на Intel Mac с macOS 13.7.8 прошли упражнение, закрыли приложение и убедились, что прогресс сохранился после повторного запуска. На Apple silicon приложение пока не проверяли вручную.
+          
+          **Важно:** сборка не прошла нотариальную проверку Apple, поэтому Gatekeeper может заблокировать первый запуск. Контрольная сумма образа находится в `SHA256SUMS.txt`.
+          
+          Для Windows: [версия 0.1.0](https://github.com/s2005/polski-czasowniki/releases/tag/v0.1.0).
+          NOTES
+          gh release create "$RELEASE_TAG" dist/Polish-Trainer_0.1.0_macOS-universal.dmg dist/SHA256SUMS.txt --draft --prerelease --target "$RELEASE_TARGET" --title "Тренажёр польского 0.1.0 для macOS (предварительная версия)" --notes-file "$RUNNER_TEMP/notes.md"
+          gh release view "$RELEASE_TAG" --json isDraft,isPrerelease,assets | jq -e '.isDraft and .isPrerelease and ([.assets[] | select(.size > 0) | .name] | sort == ["Polish-Trainer_0.1.0_macOS-universal.dmg","SHA256SUMS.txt"])'
+          gh release edit "$RELEASE_TAG" --draft=false
+          gh release view "$RELEASE_TAG" --json url,isDraft,isPrerelease,tagName,assets
