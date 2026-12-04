@@ -1,0 +1,41 @@
+name: Publish Windows v0.1.0
+on:
+  push:
+    branches: [release/windows-v0.1.0]
+    paths: [.github/workflows/publish-windows-v0.1.0.yml]
+permissions:
+  actions: read
+  contents: write
+concurrency: publish-windows-v0.1.0
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: s2005/polski-czasowniki
+      RELEASE_TARGET: 26d17fbf9c7f49090d2064ba289c1805b4a0c91b
+      RELEASE_TAG: v0.1.0
+    steps:
+      - name: Download the tested Windows build
+        run: |
+          set -euo pipefail
+          gh run download 47409992301 --name polish-trainer-windows-x64 --dir dist
+          cd dist
+          test -s Polish-Trainer_0.1.0_x64-setup.exe
+          test -s SHA256SUMS.txt
+          sha256sum --strict --check SHA256SUMS.txt
+      - name: Publish with both assets
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/notes.md" <<'NOTES'
+          First standalone Windows x64 release of the Polish trainer.
+
+          Download and run `Polish-Trainer_0.1.0_x64-setup.exe`. The app saves progress to disk and starts with a fresh profile; no Claude Desktop or Google account is required. Existing web progress is not imported. The installer is unsigned.
+
+          `SHA256SUMS.txt` contains the installer checksum. The [Windows build and six storage tests](https://github.com/s2005/polski-czasowniki/actions/runs/47409992301) passed, and the installer was tried on Windows.
+          NOTES
+          gh release create "$RELEASE_TAG" dist/Polish-Trainer_0.1.0_x64-setup.exe dist/SHA256SUMS.txt --draft --target "$RELEASE_TARGET" --title "Polish Trainer v0.1.0 (Windows x64)" --notes-file "$RUNNER_TEMP/notes.md"
+          gh release view "$RELEASE_TAG" --json isDraft,assets | jq -e '.isDraft and ([.assets[] | select(.size > 0) | .name] | sort == ["Polish-Trainer_0.1.0_x64-setup.exe","SHA256SUMS.txt"])'
+          gh release edit "$RELEASE_TAG" --draft=false
+          gh release view "$RELEASE_TAG" --json url,isDraft,tagName,assets
