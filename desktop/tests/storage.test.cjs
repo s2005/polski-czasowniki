@@ -53,3 +53,32 @@ test('surfaces a disk error and retries the newest snapshot on close', async () 
 test('refuses to start if disk data cannot be read', async () => {
   await assert.rejects(nativeProgress(async () => { throw Error('corrupt progress'); }, () => {}), /corrupt/);
 });
+
+test('mobile avoids desktop window APIs and drains saves only when hidden', async () => {
+  let listener, flushes = 0;
+  const page = {visibilityState: 'visible', addEventListener(name, fn) {
+    assert.equal(name, 'visibilitychange'); listener = fn;
+  }};
+  await nativeProgress.bindLifecycle({flush: async () => { flushes++; return true; }}, {
+    desktop: false, page, getWindow() { assert.fail('desktop window touched on mobile'); },
+  });
+  listener();
+  assert.equal(flushes, 0);
+  page.visibilityState = 'hidden';
+  listener();
+  assert.equal(flushes, 1);
+});
+
+test('desktop keeps preventing close until storage succeeds', async () => {
+  let close, persisted = false;
+  const events = [];
+  await nativeProgress.bindLifecycle({flush: async () => persisted}, {
+    desktop: true,
+    getWindow: () => ({onCloseRequested: async fn => {close = fn;}, destroy: async () => {events.push('destroy');}}),
+  });
+  const evt = {preventDefault: () => {events.push('prevent');}};
+  await close(evt);
+  persisted = true;
+  await close(evt);
+  assert.deepEqual(events, ['prevent', 'prevent', 'destroy']);
+});

@@ -1,0 +1,81 @@
+name: Build Polish trainer Android prototype
+on:
+  push:
+    branches: [desktop/android-prototype]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: polish-trainer-android-prototype
+  cancel-in-progress: true
+jobs:
+  android:
+    name: Android ARM64 test APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - name: Test JavaScript and storage lifecycle
+        run: |
+          node --check ui/trainer.js
+          node --check ui/native-progress.js
+          node --test tests/storage.test.cjs
+      - name: Install Android SDK and NDK
+        run: |
+          sdkmanager --install 'platforms;android-35' 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
+          echo "NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
+          echo "$ANDROID_HOME/build-tools/36.0.0" >> "$GITHUB_PATH"
+      - name: Generate the Android project and icon
+        run: |
+          npx --yes --package '@tauri-apps/cli@2' -- tauri android init
+          npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/android
+          test -s src-tauri/icons/android/32x32.png
+          cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          path = Path('src-tauri/gen/android/app/src/main/AndroidManifest.xml')
+          source = path.read_text()
+          source, count = re.subn(r'(<application\b)([^>]*>)', lambda m: m[1] + ' android:allowBackup="false"' + re.sub(r'\s+android:allowBackup="[^"]*"', '', m[2]), source)
+          assert count == 1
+          path.write_text(source)
+          PY
+      - name: Build a test-signed ARM64 APK with bundled assets
+        run: npx --yes --package '@tauri-apps/cli@2' -- tauri android build --target aarch64 --apk --debug
+      - name: Verify the APK and stage the download
+        run: |
+          mapfile -d '' apks < <(find src-tauri/gen/android/app/build/outputs/apk -type f -name '*.apk' -print0)
+          [[ ${#apks[@]} == 1 && -s "${apks[0]}" ]]
+          file="${apks[0]}"
+          apksigner verify --verbose --print-certs "$file"
+          aapt dump badging "$file" | tee /tmp/polish-apk-badging.txt
+          grep -F "package: name='io.github.s2005.polskiczasowniki'" /tmp/polish-apk-badging.txt
+          grep -Fx "native-code: 'arm64-v8a'" /tmp/polish-apk-badging.txt
+          mkdir -p dist-installer
+          filename=Polish-Trainer_0.1.0_Android-arm64-test.apk
+          cp "$file" "dist-installer/$filename"
+          cd dist-installer
+          sha256sum "$filename" | tee SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polish-trainer-android-arm64
+          path: desktop/dist-installer/
+          if-no-files-found: error
+          retention-days: 30

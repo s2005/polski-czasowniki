@@ -30,6 +30,21 @@
       }
     };
   }
+  nativeProgress.bindLifecycle = async function (store, {desktop, getWindow, page}) {
+    if (desktop) {
+      const win = getWindow();
+      await win.onCloseRequested(async event => {
+        event.preventDefault();
+        if (await store.flush()) await win.destroy();
+      });
+      return;
+    }
+    // Saves are already queued after each answer. This is a best-effort
+    // drain on backgrounding, not a promise of time before a process kill.
+    page.addEventListener('visibilitychange', () => {
+      if (page.visibilityState === 'hidden') void store.flush();
+    });
+  };
   if (typeof module !== 'undefined') module.exports = nativeProgress;
   else root.nativeProgress = nativeProgress;
 })(globalThis);

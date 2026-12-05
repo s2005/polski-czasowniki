@@ -152,10 +152,11 @@ const store = await window.nativeProgress(invoke, (state) => {
   }[state];
 });
 syncStatus.addEventListener('click', () => { if(store.failed()) store.retry(); });
-const win = window.__TAURI__.window.getCurrentWindow();
-await win.onCloseRequested(async (event) => {
-  event.preventDefault();
-  if (await store.flush()) await win.destroy();
+const desktopLifecycle = await invoke('uses_desktop_window_lifecycle');
+await window.nativeProgress.bindLifecycle(store, {
+  desktop: desktopLifecycle,
+  getWindow: () => window.__TAURI__.window.getCurrentWindow(),
+  page: document,
 });
 
 /* ---------- ошибки ---------- */
