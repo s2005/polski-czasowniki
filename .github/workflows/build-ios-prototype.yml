@@ -1,0 +1,74 @@
+name: Build Polish trainer iPhone test package
+on:
+  push:
+    branches: [mobile/ios-prototype]
+permissions:
+  contents: read
+concurrency:
+  group: polish-trainer-ios-prototype
+  cancel-in-progress: true
+jobs:
+  ios:
+    name: Unsigned arm64 iPhone IPA
+    runs-on: macos-26
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+      - name: Test JavaScript and storage lifecycle
+        run: |
+          node --check ui/trainer.js
+          node --check ui/native-progress.js
+          node --test tests/storage.test.cjs
+      - name: Generate the Xcode project
+        run: |
+          xcodebuild -version
+          command -v xcodegen >/dev/null || HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          npm --prefix src-tauri install --no-package-lock --no-audit --no-fund
+          npm --prefix src-tauri run tauri -- ios init --ci
+          npm --prefix src-tauri run tauri -- icon icons/macos-source.svg --output icons/ios-test
+          test -s src-tauri/icons/ios-test/32x32.png
+          printf '%s\n' '{"bundle":{"targets":"all","icon":["icons/ios-test/32x32.png","icons/ios-test/128x128.png"]}}' > src-tauri/tauri.ios.conf.json
+      - name: Build an unsigned IPA for a real iPhone
+        run: npm --prefix src-tauri run tauri -- ios build --target aarch64 --no-sign --ci
+      - name: Verify the iPhone package and stage the download
+        run: |
+          shopt -s nullglob
+          ipas=()
+          while IFS= read -r -d '' ipa; do ipas+=("$ipa"); done < <(find src-tauri/gen/apple -type f -name '*.ipa' -print0)
+          [[ ${#ipas[@]} == 1 && -s "${ipas[0]}" ]]
+          tmp=$(mktemp -d)
+          unzip -q "${ipas[0]}" -d "$tmp"
+          apps=("$tmp"/Payload/*.app)
+          [[ ${#apps[@]} == 1 ]]
+          plist="${apps[0]}/Info.plist"
+          name=$(/usr/libexec/PlistBuddy -c 'Print CFBundleExecutable' "$plist")
+          identifier=$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$plist")
+          platform=$(/usr/libexec/PlistBuddy -c 'Print DTPlatformName' "$plist")
+          minimum=$(/usr/libexec/PlistBuddy -c 'Print MinimumOSVersion' "$plist")
+          [[ "$platform" == iphoneos && "$identifier" == io.github.s2005.polskiczasowniki ]]
+          lipo "${apps[0]}/$name" -verify_arch arm64
+          echo "Device platform: $platform; architecture: arm64; minimum iOS: $minimum"
+          mkdir -p dist-installer
+          filename=Polish-Trainer_0.1.0_iPhone-unsigned-test.ipa
+          cp "${ipas[0]}" "dist-installer/$filename"
+          cd dist-installer
+          shasum -a 256 "$filename" | tee SHA256SUMS.txt
+          shasum -a 256 -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polish-trainer-iphone-unsigned
+          path: desktop/dist-installer/
+          if-no-files-found: error
+          retention-days: 30
