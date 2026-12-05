@@ -43,10 +43,12 @@ jobs:
           "$sdkmanager" --install 'platforms;android-35' 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
           echo "NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
           echo "$ANDROID_HOME/build-tools/36.0.0" >> "$GITHUB_PATH"
+      - name: Install the pinned Tauri CLI for Gradle
+        run: npm --prefix src-tauri install --no-package-lock --no-audit --no-fund
       - name: Generate the Android project and icon
         run: |
-          npx --yes --package '@tauri-apps/cli@2' -- tauri android init
-          npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/android
+          npm --prefix src-tauri run tauri -- android init --ci
+          npm --prefix src-tauri run tauri -- icon icons/macos-source.svg --output icons/android
           test -s src-tauri/icons/android/32x32.png
           if [[ -d src-tauri/icons/android/android ]]; then
             cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
@@ -61,7 +63,7 @@ jobs:
           path.write_text(source)
           PY
       - name: Build a test-signed ARM64 APK with bundled assets
-        run: npx --yes --package '@tauri-apps/cli@2' -- tauri android build --target aarch64 --apk --debug
+        run: npm --prefix src-tauri run tauri -- android build --target aarch64 --apk --debug
       - name: Verify the APK and stage the download
         run: |
           mapfile -d '' apks < <(find src-tauri/gen/android/app/build/outputs/apk -type f -name '*.apk' -print0)
