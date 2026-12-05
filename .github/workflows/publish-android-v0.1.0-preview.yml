@@ -1,0 +1,55 @@
+name: Publish Android v0.1.0 preview
+on:
+  push:
+    branches: [release/android-v0.1.0-preview]
+    paths: [.github/workflows/publish-android-v0.1.0-preview.yml]
+permissions:
+  actions: read
+  contents: write
+concurrency: publish-android-v0.1.0-preview
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: s2005/polski-czasowniki
+      RELEASE_TARGET: 8cadd1e4b8a4600b82d273606ebe92bf89623616
+      RELEASE_TAG: v0.1.0-android-preview
+      EXPECTED_SHA256: 89216a042c0d4302ce093dfa110974a39f55db30ea9b388c6adcfa25a706160c
+    steps:
+      - name: Download and verify the phone-tested APK
+        run: |
+          set -euo pipefail
+          gh run download 47555831928 --name polish-trainer-android-arm64-compact --dir dist
+          cd dist
+          original=Polish-Trainer_0.1.0_Android-arm64-test.apk
+          published=Polish-Trainer_0.1.0_Android-arm64.apk
+          test -s "$original"
+          sha256sum --strict --check SHA256SUMS.txt
+          printf '%s  %s\n' "$EXPECTED_SHA256" "$original" | sha256sum --strict --check
+          mv "$original" "$published"
+          sha256sum "$published" > SHA256SUMS.txt
+      - name: Publish the Russian-language prerelease
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/notes.md" <<'NOTES'
+          ## Тренажёр польского для Android
+          
+          Предварительная версия для тех, кто учит польский с русского. В приложении есть упражнения на спряжение глаголов и падежи, а также повторение ошибок. На узком экране вкладки переносятся на следующую строку, поэтому «Шпаргалка» больше не обрезается.
+          
+          ### Как установить
+          
+          1. Скачайте `Polish-Trainer_0.1.0_Android-arm64.apk`. Нужны Android 7.0 или новее и устройство с процессором ARM64.
+          2. Откройте скачанный APK в приложении «Файлы» или «Мои файлы» и нажмите «Установить». Архив распаковывать не нужно.
+          
+          Прогресс сохраняется на устройстве. Аккаунт не нужен, прогресс из браузера и других версий не переносится.
+          
+          **Если уже установлена другая тестовая сборка:** у неё может быть другая подпись. Если Android не даёт обновить приложение, понадобится удалить старую сборку и установить эту заново. При удалении локальный прогресс сбрасывается.
+          
+          Это тестовая сборка, не версия из Google Play. Контрольная сумма APK находится в `SHA256SUMS.txt`.
+          NOTES
+          gh release create "$RELEASE_TAG" dist/Polish-Trainer_0.1.0_Android-arm64.apk dist/SHA256SUMS.txt --draft --prerelease --target "$RELEASE_TARGET" --title "Тренажёр польского 0.1.0 для Android (предварительная версия)" --notes-file "$RUNNER_TEMP/notes.md"
+          gh release view "$RELEASE_TAG" --json isDraft,isPrerelease,assets | jq -e '.isDraft and .isPrerelease and ([.assets[] | select(.size > 0) | .name] | sort == ["Polish-Trainer_0.1.0_Android-arm64.apk","SHA256SUMS.txt"])'
+          gh release edit "$RELEASE_TAG" --draft=false
+          gh release view "$RELEASE_TAG" --json url,isDraft,isPrerelease,tagName,assets
