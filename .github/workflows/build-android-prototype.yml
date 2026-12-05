@@ -38,7 +38,9 @@ jobs:
           node --test tests/storage.test.cjs
       - name: Install Android SDK and NDK
         run: |
-          sdkmanager --install 'platforms;android-35' 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$sdkmanager"
+          "$sdkmanager" --install 'platforms;android-35' 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
           echo "NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
           echo "$ANDROID_HOME/build-tools/36.0.0" >> "$GITHUB_PATH"
       - name: Generate the Android project and icon
@@ -46,7 +48,9 @@ jobs:
           npx --yes --package '@tauri-apps/cli@2' -- tauri android init
           npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/android
           test -s src-tauri/icons/android/32x32.png
-          cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
+          if [[ -d src-tauri/icons/android/android ]]; then
+            cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
+          fi
           python3 - <<'PY'
           from pathlib import Path
           import re
@@ -66,7 +70,7 @@ jobs:
           apksigner verify --verbose --print-certs "$file"
           aapt dump badging "$file" | tee /tmp/polish-apk-badging.txt
           grep -F "package: name='io.github.s2005.polskiczasowniki'" /tmp/polish-apk-badging.txt
-          grep -Fx "native-code: 'arm64-v8a'" /tmp/polish-apk-badging.txt
+          grep -Ex "native-code:[[:space:]]+'arm64-v8a'[[:space:]]*" /tmp/polish-apk-badging.txt
           mkdir -p dist-installer
           filename=Polish-Trainer_0.1.0_Android-arm64-test.apk
           cp "$file" "dist-installer/$filename"
