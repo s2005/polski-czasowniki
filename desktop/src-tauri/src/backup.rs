@@ -113,6 +113,9 @@ pub async fn export_progress_backup(app: tauri::AppHandle) -> Result<bool, Strin
         .blocking_save_file() else { return Ok(false); };
     #[cfg(target_os = "android")]
     {
+        if crate::android_shared::configured(&app)?.as_deref() == Some(target.to_string().as_str()) {
+            return Err("Для резервной копии выберите другой файл.".into());
+        }
         let mut file = app.fs().open(target, OpenOptions::new().write(true).truncate(true).to_owned())
             .map_err(|e| e.to_string())?;
         file.write_all(&bytes).and_then(|_| file.flush()).map_err(|e| e.to_string())?;
@@ -156,6 +159,10 @@ pub async fn choose_progress_backup(app: tauri::AppHandle) -> Result<Option<Prog
 
 #[tauri::command]
 pub fn restore_progress_backup(app: tauri::AppHandle, data: Progress) -> Result<(), String> {
+    #[cfg(target_os = "android")]
+    if crate::android_shared::configured(&app)?.is_some() {
+        return Err("Для восстановления сначала выберите хранение на этом устройстве.".into());
+    }
     #[cfg(desktop)]
     if crate::configured_folder(&app)?.is_some() {
         return Err("Для восстановления сначала выберите хранение на этом устройстве.".into());
@@ -170,6 +177,10 @@ pub fn has_restore_undo(app: tauri::AppHandle) -> Result<bool, String> {
 
 #[tauri::command]
 pub fn undo_progress_restore(app: tauri::AppHandle) -> Result<bool, String> {
+    #[cfg(target_os = "android")]
+    if crate::android_shared::configured(&app)?.is_some() {
+        return Err("Для восстановления сначала выберите хранение на этом устройстве.".into());
+    }
     #[cfg(desktop)]
     if crate::configured_folder(&app)?.is_some() {
         return Err("Для восстановления сначала выберите хранение на этом устройстве.".into());

@@ -24,13 +24,20 @@
         await requireSave();
         const folder = await invoke('choose_progress_folder');
         if (folder === null) return;
-        const message = folder.exists
+        const message = folder.document
+          ? 'Подключить общий файл? Его данные заменят прогресс на телефоне. Текущий прогресс останется в копии для восстановления.'
+          : folder.exists
           ? 'В этой папке уже есть прогресс. Открыть его вместо текущего? Текущий прогресс останется в копии для восстановления.'
           : 'Сохранять текущий прогресс в выбранной папке?';
-        if (!await confirm(message, folder.exists ? 'Открыть прогресс из папки' : 'Использовать папку')) return;
+        if (!await confirm(message, folder.document ? 'Подключить файл' : folder.exists ? 'Открыть прогресс из папки' : 'Использовать папку')) return;
         await invoke('use_progress_folder', {existing: folder.exists});
         restart();
       }, e => folderNotify(typeof e === 'string' ? e : 'Не удалось выбрать папку прогресса.')),
+      refreshDocument: (folderNotify) => run(async () => {
+        await requireSave();
+        await invoke('refresh_progress_document');
+        restart();
+      }, e => folderNotify(typeof e === 'string' ? e : 'Не удалось обновить общий файл.')),
       useLocal: (folderNotify) => run(async () => {
         await requireSave();
         await invoke('clear_progress_folder');

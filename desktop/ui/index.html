@@ -226,11 +226,12 @@ details summary span{color:var(--muted);font-weight:400}
 <section id="v-settings" class="view settings hidden" aria-labelledby="settingsHeading">
   <h2 id="settingsHeading">Настройки</h2>
   <div class="card" id="progressFolder" hidden>
-    <h3>Папка прогресса</h3>
+    <h3 id="folderHeading">Папка прогресса</h3>
     <p id="folderPath" style="overflow-wrap:anywhere">На этом устройстве</p>
     <p class="muted" id="folderHint">Можно выбрать папку OneDrive или другую папку на компьютере. Синхронизацию выполняет облачный сервис, а не тренажёр.</p>
     <div class="backup-buttons">
       <button type="button" class="btn ghost" id="folderChoose">Выбрать папку</button>
+      <button type="button" class="btn ghost" id="folderRefresh" hidden>Обновить прогресс</button>
       <button type="button" class="btn ghost" id="folderLocal" hidden>Хранить на этом устройстве</button>
     </div>
     <p id="folderStatus" role="status"></p>

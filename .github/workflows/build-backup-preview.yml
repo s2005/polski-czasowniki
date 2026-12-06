@@ -38,7 +38,7 @@ jobs:
           $files = @(Get-ChildItem src-tauri/target/release/bundle/nsis -Filter '*-setup.exe' -File)
           if ($files.Count -ne 1 -or $files[0].Length -le 0) { throw 'Expected exactly one nonempty installer' }
           New-Item -ItemType Directory -Path dist-installer
-          $filename = 'Polish-Trainer-Backup-Preview_0.1.3_x64-setup.exe'
+          $filename = 'Polish-Trainer-Backup-Preview_0.1.4_x64-setup.exe'
           $target = Join-Path dist-installer $filename
           Copy-Item -LiteralPath $files[0].FullName -Destination $target
           $hash = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
@@ -90,6 +90,8 @@ jobs:
         run: |
           npm --prefix src-tauri run tauri -- android init --ci
           npm --prefix src-tauri run tauri -- icon icons/macos-source.svg --output icons/android
+          mkdir -p src-tauri/gen/android/app/src/main/java/io/github/s2005/polskitrainer/shared
+          cp src-tauri/android/SharedProgressPlugin.kt src-tauri/gen/android/app/src/main/java/io/github/s2005/polskitrainer/shared/
           test -s src-tauri/icons/android/32x32.png
           if [[ -d src-tauri/icons/android/android ]]; then
             cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
@@ -118,7 +120,7 @@ jobs:
             -dname "CN=Polish Trainer Test"
           zipalign -f -P 16 4 "${apks[0]}" "$RUNNER_TEMP/polish-aligned.apk"
           mkdir -p dist-installer
-          filename=Polish-Trainer-Backup-Preview_0.1.3_Android-arm64.apk
+          filename=Polish-Trainer-Backup-Preview_0.1.4_Android-arm64.apk
           file="dist-installer/$filename"
           apksigner sign --ks "$RUNNER_TEMP/polish-test.p12" --ks-key-alias polish-test \
             --ks-pass pass:android --key-pass pass:android --out "$file" "$RUNNER_TEMP/polish-aligned.apk"

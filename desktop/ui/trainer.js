@@ -147,7 +147,15 @@ const desktopLifecycle = await invoke('uses_desktop_window_lifecycle');
 let folderConnected = false, folderSettingsReady = false;
 async function updateFolder() {
   const info = await invoke('progress_folder_info');
+  if (!info) return;
   folderConnected = Boolean(info.path);
+  $('#progressFolder').hidden = false;
+  $('#folderRefresh').hidden = !info.document || !folderConnected;
+  if (info.document) {
+    $('#folderHeading').textContent = 'Общий файл прогресса';
+    $('#folderChoose').textContent = 'Подключить файл';
+    $('#folderHint').textContent = 'Выберите файл из облака, а не скачанную копию. Сохраняйте прогресс на одном устройстве за раз.';
+  }
   $('#folderPath').textContent = info.path || 'На этом устройстве';
   $('#folderLocal').hidden = !folderConnected;
   $('#folderRestoreHint').hidden = !folderConnected;
@@ -156,7 +164,7 @@ async function updateFolder() {
   $('#backupUndo').disabled = folderConnected || backup.busy();
   if (info.warning) {
     syncStatus.hidden = false;
-    syncStatus.replaceChildren('Общая папка не обновлена. ', Object.assign(document.createElement('a'), {
+    syncStatus.replaceChildren('Проверьте общий прогресс. ', Object.assign(document.createElement('a'), {
       href:'#settings', textContent:'Настройки'
     }));
   }
@@ -164,7 +172,7 @@ async function updateFolder() {
 const store = await window.nativeProgress(invoke, (state) => {
   syncStatus.hidden = state !== 'failed';
   syncStatus.replaceChildren();
-  if (state === 'saved' && desktopLifecycle) queueMicrotask(() => {
+  if (state === 'saved' && folderSettingsReady) queueMicrotask(() => {
     // The initial notification fires before the settings controls are bound.
     if (folderSettingsReady) void updateFolder().catch(() => {});
   });
@@ -191,7 +199,7 @@ const backup = window.progressBackup({
     // Keep an exercise from writing stale state during restore, without
     // disabling the separate modal or hiding the operation's status text.
     document.querySelectorAll('.view:not(#v-settings)').forEach(view => { view.inert = busy; });
-    for (const id of ['backupExport','folderChoose','folderLocal']) $('#'+id).disabled = busy;
+    for (const id of ['backupExport','folderChoose','folderLocal','folderRefresh']) $('#'+id).disabled = busy;
     for (const id of ['backupRestore','backupUndo']) $('#'+id).disabled = busy || folderConnected;
     $('#v-settings').setAttribute('aria-busy',String(busy));
   },
@@ -200,10 +208,10 @@ $('#backupExport').onclick = () => backup.export();
 $('#backupRestore').onclick = () => backup.restore();
 $('#backupUndo').onclick = () => backup.undo();
 void invoke('has_restore_undo').then(show => { $('#backupUndo').hidden = !show; }).catch(() => {});
-if (desktopLifecycle) {
-  $('#progressFolder').hidden = false;
+{
   const folderNotify = msg => { $('#folderStatus').textContent = msg; };
   $('#folderChoose').onclick = () => backup.chooseFolder(folderNotify);
+  $('#folderRefresh').onclick = () => backup.refreshDocument(folderNotify);
   $('#folderLocal').onclick = () => backup.useLocal(folderNotify);
   folderSettingsReady = true;
   await updateFolder().catch(() => folderNotify('Не удалось прочитать настройки папки.'));

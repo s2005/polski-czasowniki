@@ -66,3 +66,25 @@ test('chooses a fresh folder only after local saves are flushed and the user con
     ['use_progress_folder',{existing:false}], ['restart']
   ]);
 });
+test('Android connects the original document with confirmation; it is not a restore', async () => {
+  const calls = [];
+  const {flow} = harness({
+    invoke: async (name,args) => { calls.push([name,args]); return {document:true, exists:true}; },
+    confirm: async (_, action) => { calls.push([action]); return true; },
+    restart: () => calls.push(['restart']),
+  });
+  await flow.chooseFolder(() => {});
+  assert.deepEqual(calls, [
+    ['choose_progress_folder',undefined], ['Подключить файл'],
+    ['use_progress_folder',{existing:true}], ['restart']
+  ]);
+});
+test('a failed refresh leaves the phone state loaded and shows a warning', async () => {
+  const calls = [];
+  const {flow} = harness({
+    invoke: async name => { calls.push(name); throw 'Конфликт'; },
+    restart: () => calls.push('restart'),
+  });
+  await flow.refreshDocument(msg => calls.push(msg));
+  assert.deepEqual(calls, ['refresh_progress_document', 'Конфликт']);
+});

@@ -1,4 +1,6 @@
 mod backup;
+#[cfg(target_os = "android")]
+mod android_shared;
 #[cfg(desktop)]
 mod folder;
 
@@ -61,12 +63,12 @@ fn configured_folder(app: &tauri::AppHandle) -> Result<Option<PathBuf>, String> 
     }
 }
 
-#[cfg(desktop)]
+#[cfg(any(desktop, target_os = "android"))]
 fn pending_path(path: &Path) -> PathBuf {
     path.with_file_name("progress-not-synced")
 }
 
-#[cfg(desktop)]
+#[cfg(any(desktop, target_os = "android"))]
 fn clear_pending(path: &Path) -> Result<(), String> {
     match fs::remove_file(pending_path(path)) {
         Ok(()) => Ok(()),
@@ -76,7 +78,7 @@ fn clear_pending(path: &Path) -> Result<(), String> {
 }
 
 #[tauri::command]
-fn load_progress(app: tauri::AppHandle) -> Result<Progress, String> {
+async fn load_progress(app: tauri::AppHandle) -> Result<Progress, String> {
     let path = progress_path(&app)?;
     let local = read_progress(&path)?;
     #[cfg(desktop)]
@@ -101,12 +103,14 @@ fn load_progress(app: tauri::AppHandle) -> Result<Progress, String> {
         }
         Ok(local)
     }
-    #[cfg(not(desktop))]
+    #[cfg(target_os = "android")]
+    return android_shared::load(&app, local);
+    #[cfg(not(any(desktop, target_os = "android")))]
     Ok(local)
 }
 
 #[tauri::command]
-fn save_progress(app: tauri::AppHandle, data: Progress) -> Result<(), String> {
+async fn save_progress(app: tauri::AppHandle, data: Progress) -> Result<(), String> {
     let path = progress_path(&app)?;
     #[cfg(desktop)]
     {
@@ -123,7 +127,9 @@ fn save_progress(app: tauri::AppHandle, data: Progress) -> Result<(), String> {
         }
         Ok(())
     }
-    #[cfg(not(desktop))]
+    #[cfg(target_os = "android")]
+    return android_shared::save(&app, &data);
+    #[cfg(not(any(desktop, target_os = "android")))]
     write_progress(&path, &data)
 }
 
@@ -137,14 +143,16 @@ struct Runtime {
 type FolderLock = std::sync::Mutex<Runtime>;
 
 #[tauri::command]
-fn progress_folder_info(app: tauri::AppHandle) -> Result<Value, String> {
+async fn progress_folder_info(app: tauri::AppHandle) -> Result<Value, String> {
     #[cfg(desktop)]
     {
         let state = app.state::<FolderLock>();
         let state = state.lock().map_err(|e| e.to_string())?;
         Ok(serde_json::json!({"path": configured_folder(&app)?, "warning": state.folder.warning}))
     }
-    #[cfg(not(desktop))]
+    #[cfg(target_os = "android")]
+    return android_shared::info(&app);
+    #[cfg(not(any(desktop, target_os = "android")))]
     { let _ = app; Ok(Value::Null) }
 }
 
@@ -164,7 +172,7 @@ async fn choose_progress_folder(app: tauri::AppHandle) -> Result<Option<Value>, 
 
 #[cfg(desktop)]
 #[tauri::command]
-fn use_progress_folder(app: tauri::AppHandle, existing: bool) -> Result<(), String> {
+async fn use_progress_folder(app: tauri::AppHandle, existing: bool) -> Result<(), String> {
     let state = app.state::<FolderLock>();
     let mut state = state.lock().map_err(|e| e.to_string())?;
     let dir = state.folder.pending.take().ok_or("Сначала выберите папку.")?;
@@ -191,13 +199,32 @@ fn use_progress_folder(app: tauri::AppHandle, existing: bool) -> Result<(), Stri
 
 #[cfg(desktop)]
 #[tauri::command]
-fn clear_progress_folder(app: tauri::AppHandle) -> Result<(), String> {
+async fn clear_progress_folder(app: tauri::AppHandle) -> Result<(), String> {
     let state = app.state::<FolderLock>();
     let mut state = state.lock().map_err(|e| e.to_string())?;
     write_bytes(&folder_config(&app)?, b"null", true)?;
     let _ = clear_pending(&progress_path(&app)?);
     state.folder = FolderState::default();
     Ok(())
+}
+
+#[cfg(target_os = "android")]
+#[tauri::command]
+async fn choose_progress_folder(app: tauri::AppHandle) -> Result<Option<Value>, String> {
+    android_shared::choose(&app)
+}
+
+#[cfg(target_os = "android")]
+#[tauri::command]
+async fn use_progress_folder(app: tauri::AppHandle, existing: bool) -> Result<(), String> {
+    if !existing { return Err("Выберите существующий файл прогресса.".into()); }
+    android_shared::connect(&app)
+}
+
+#[cfg(target_os = "android")]
+#[tauri::command]
+async fn clear_progress_folder(app: tauri::AppHandle) -> Result<(), String> {
+    android_shared::disconnect(&app)
 }
 
 #[tauri::command]
@@ -209,7 +236,7 @@ fn uses_desktop_window_lifecycle() -> bool {
 pub fn run() {
     let builder = tauri::Builder::default().plugin(tauri_plugin_dialog::init());
     #[cfg(target_os = "android")]
-    let builder = builder.plugin(tauri_plugin_fs::init());
+    let builder = builder.plugin(tauri_plugin_fs::init()).plugin(android_shared::init());
     #[cfg(desktop)]
     let builder = builder.plugin(tauri_plugin_single_instance::init(|app, _, _| {
             if let Some(window) = app.get_webview_window("main") {
@@ -224,7 +251,15 @@ pub fn run() {
         backup::restore_progress_backup, backup::has_restore_undo, backup::undo_progress_restore,
         choose_progress_folder, use_progress_folder, clear_progress_folder
     ]);
-    #[cfg(not(desktop))]
+    #[cfg(target_os = "android")]
+    let builder = builder.invoke_handler(tauri::generate_handler![
+        load_progress, save_progress, uses_desktop_window_lifecycle, progress_folder_info,
+        backup::export_progress_backup, backup::choose_progress_backup,
+        backup::restore_progress_backup, backup::has_restore_undo, backup::undo_progress_restore,
+        choose_progress_folder, use_progress_folder, clear_progress_folder,
+        android_shared::refresh_progress_document
+    ]);
+    #[cfg(not(any(desktop, target_os = "android")))]
     let builder = builder.invoke_handler(tauri::generate_handler![load_progress, save_progress, uses_desktop_window_lifecycle, progress_folder_info,
         backup::export_progress_backup, backup::choose_progress_backup,
         backup::restore_progress_backup, backup::has_restore_undo, backup::undo_progress_restore]);
