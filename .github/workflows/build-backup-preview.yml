@@ -92,6 +92,7 @@ jobs:
           npm --prefix src-tauri run tauri -- icon icons/macos-source.svg --output icons/android
           mkdir -p src-tauri/gen/android/app/src/main/java/io/github/s2005/polskitrainer/shared
           cp src-tauri/android/SharedProgressPlugin.kt src-tauri/gen/android/app/src/main/java/io/github/s2005/polskitrainer/shared/
+          cp src-tauri/android/shared-progress.pro src-tauri/gen/android/app/
           test -s src-tauri/icons/android/32x32.png
           if [[ -d src-tauri/icons/android/android ]]; then
             cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
