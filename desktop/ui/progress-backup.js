@@ -1,15 +1,15 @@
 (function (root) {
   function progressBackup({invoke, flush, confirm, restart, notify, controls}) {
     let running = false;
-    async function run(task) {
+    async function run(task, onError = () => notify('Не удалось выполнить операцию. Проверьте файл и попробуйте снова.')) {
       if (running) return;
       running = true;
       controls(true);
       try {
         notify('');
         await task();
-      } catch {
-        notify('Не удалось выполнить операцию. Проверьте файл и попробуйте снова.');
+      } catch (error) {
+        onError(error);
       } finally {
         running = false;
         controls(false);
@@ -20,6 +20,23 @@
     }
     return {
       busy: () => running,
+      chooseFolder: (folderNotify) => run(async () => {
+        await requireSave();
+        const folder = await invoke('choose_progress_folder');
+        if (folder === null) return;
+        const message = folder.exists
+          ? 'В этой папке уже есть прогресс. Открыть его вместо текущего? Текущий прогресс останется в копии для восстановления.'
+          : 'Сохранять текущий прогресс в выбранной папке?';
+        if (!await confirm(message, folder.exists ? 'Открыть прогресс из папки' : 'Использовать папку')) return;
+        await invoke('use_progress_folder', {existing: folder.exists});
+        restart();
+      }, e => folderNotify(typeof e === 'string' ? e : 'Не удалось выбрать папку прогресса.')),
+      useLocal: (folderNotify) => run(async () => {
+        await requireSave();
+        await invoke('clear_progress_folder');
+        restart();
+      }, () => folderNotify('Не удалось перейти на хранение на этом устройстве.')),
+
       export: () => run(async () => {
         await requireSave();
         if (await invoke('export_progress_backup')) notify('Копия сохранена.');

@@ -47,7 +47,7 @@ fn validate(data: &Progress) -> Result<(), String> {
     if valid { Ok(()) } else { Err(INVALID.into()) }
 }
 
-fn encode(data: &Progress) -> Result<Vec<u8>, String> {
+pub(crate) fn encode(data: &Progress) -> Result<Vec<u8>, String> {
     validate(data)?;
     let bytes = serde_json::to_vec_pretty(&json!({"format": FORMAT, "version": 1, "progress": data}))
         .map_err(|e| e.to_string())?;
@@ -55,7 +55,7 @@ fn encode(data: &Progress) -> Result<Vec<u8>, String> {
     Ok(bytes)
 }
 
-fn decode(input: impl Read) -> Result<Progress, String> {
+pub(crate) fn decode(input: impl Read) -> Result<Progress, String> {
     let mut bytes = Vec::new();
     input.take((LIMIT + 1) as u64).read_to_end(&mut bytes).map_err(|e| e.to_string())?;
     if bytes.len() > LIMIT { return Err("Копия слишком большая.".into()); }
@@ -69,6 +69,16 @@ fn decode(input: impl Read) -> Result<Progress, String> {
     Ok(data)
 }
 
+pub(crate) fn learning(data: &Progress) -> Progress {
+    data.iter().filter(|(key, _)| LEARNING_KEYS.contains(&key.as_str()))
+        .map(|(key, value)| (key.clone(), value.clone())).collect()
+}
+
+pub(crate) fn replace_learning(target: &mut Progress, data: Progress) {
+    target.retain(|key, _| !LEARNING_KEYS.contains(&key.as_str()));
+    target.extend(data);
+}
+
 fn safety_file(path: &std::path::Path) -> std::path::PathBuf {
     path.with_file_name("progress-before-restore.json")
 }
@@ -77,8 +87,7 @@ fn restore(path: &std::path::Path, data: &Progress) -> Result<(), String> {
     encode(data)?;
     let existing = read_progress(path)?;
     let mut next = existing.clone();
-    next.retain(|key, _| !LEARNING_KEYS.contains(&key.as_str()));
-    next.extend(data.clone());
+    replace_learning(&mut next, data.clone());
     write_progress(&safety_file(path), &existing)?;
     write_progress(path, &next)
 }
@@ -112,7 +121,16 @@ pub async fn export_progress_backup(app: tauri::AppHandle) -> Result<bool, Strin
     {
         let path = target.into_path().map_err(|e| e.to_string())?;
         let normalized = path.canonicalize().unwrap_or_else(|_| path.clone());
-        for protected in [&live, &safety_file(&live)] {
+        let mut protected_paths = vec![live.clone(), safety_file(&live)];
+        #[cfg(desktop)]
+        {
+            protected_paths.push(crate::folder_config(&app)?);
+            protected_paths.push(crate::pending_path(&live));
+            if let Some(dir) = crate::configured_folder(&app)? {
+                protected_paths.push(dir.join("polish-trainer-progress.json"));
+            }
+        }
+        for protected in &protected_paths {
             if &path == protected || protected.canonicalize().ok().as_ref() == Some(&normalized) {
                 return Err("Выберите другое имя для копии.".into());
             }
@@ -138,6 +156,10 @@ pub async fn choose_progress_backup(app: tauri::AppHandle) -> Result<Option<Prog
 
 #[tauri::command]
 pub fn restore_progress_backup(app: tauri::AppHandle, data: Progress) -> Result<(), String> {
+    #[cfg(desktop)]
+    if crate::configured_folder(&app)?.is_some() {
+        return Err("Для восстановления сначала выберите хранение на этом устройстве.".into());
+    }
     restore(&progress_path(&app)?, &data)
 }
 
@@ -148,6 +170,10 @@ pub fn has_restore_undo(app: tauri::AppHandle) -> Result<bool, String> {
 
 #[tauri::command]
 pub fn undo_progress_restore(app: tauri::AppHandle) -> Result<bool, String> {
+    #[cfg(desktop)]
+    if crate::configured_folder(&app)?.is_some() {
+        return Err("Для восстановления сначала выберите хранение на этом устройстве.".into());
+    }
     undo(&progress_path(&app)?)
 }
 

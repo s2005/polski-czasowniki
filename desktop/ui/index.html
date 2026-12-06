@@ -225,6 +225,16 @@ details summary span{color:var(--muted);font-weight:400}
 
 <section id="v-settings" class="view settings hidden" aria-labelledby="settingsHeading">
   <h2 id="settingsHeading">Настройки</h2>
+  <div class="card" id="progressFolder" hidden>
+    <h3>Папка прогресса</h3>
+    <p id="folderPath" style="overflow-wrap:anywhere">На этом устройстве</p>
+    <p class="muted" id="folderHint">Можно выбрать папку OneDrive или другую папку на компьютере. Синхронизацию выполняет облачный сервис, а не тренажёр.</p>
+    <div class="backup-buttons">
+      <button type="button" class="btn ghost" id="folderChoose">Выбрать папку</button>
+      <button type="button" class="btn ghost" id="folderLocal" hidden>Хранить на этом устройстве</button>
+    </div>
+    <p id="folderStatus" role="status"></p>
+  </div>
   <div class="card">
     <h3>Резервная копия прогресса</h3>
     <p>Копия включает выполненные упражнения, ошибки и статистику.</p>
@@ -234,6 +244,7 @@ details summary span{color:var(--muted);font-weight:400}
       <button type="button" class="btn ghost" id="backupRestore">Восстановить из копии</button>
     </div>
     <button type="button" class="chip backup-undo" id="backupUndo" hidden>Отменить последнее восстановление</button>
+    <p class="muted" id="folderRestoreHint" hidden>Чтобы восстановить копию, сначала выберите «Хранить на этом устройстве».</p>
     <p class="muted backup-undo" id="backupStatus" role="status"></p>
   </div>
   <div class="card" id="eStats"></div>

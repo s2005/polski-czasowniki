@@ -43,3 +43,26 @@ test('one backup operation at a time; it remains busy while a picker is open', a
   assert.deepEqual(calls,['choose_progress_backup']);
   assert.equal(flow.busy(),false);
 });
+test('selecting a folder with existing progress asks before replacing local progress', async () => {
+  const calls = [];
+  const {flow} = harness({
+    invoke: async name => { calls.push(name); return {path:'OneDrive/Trainer', exists:true}; },
+    confirm: async (message, action) => { calls.push(action); return false; }
+  });
+  await flow.chooseFolder(() => {});
+  assert.deepEqual(calls, ['choose_progress_folder', 'Открыть прогресс из папки']);
+});
+test('chooses a fresh folder only after local saves are flushed and the user confirms', async () => {
+  const calls = [];
+  const {flow} = harness({
+    invoke: async (name,args) => { calls.push([name,args]); return {path:'OneDrive/Trainer', exists:false}; },
+    flush: async () => { calls.push(['flush']); return true; },
+    confirm: async (_, action) => { calls.push([action]); return true; },
+    restart: () => calls.push(['restart']),
+  });
+  await flow.chooseFolder(() => {});
+  assert.deepEqual(calls, [
+    ['flush'], ['choose_progress_folder',undefined], ['Использовать папку'],
+    ['use_progress_folder',{existing:false}], ['restart']
+  ]);
+});
