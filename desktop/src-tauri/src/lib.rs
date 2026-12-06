@@ -1,4 +1,6 @@
 mod backup;
+#[cfg(any(test, target_os = "android"))]
+mod shared_errors;
 #[cfg(target_os = "android")]
 mod android_shared;
 #[cfg(desktop)]

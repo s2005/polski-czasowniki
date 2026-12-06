@@ -5,7 +5,6 @@ use tauri::{plugin::{Builder, PluginHandle, TauriPlugin}, AppHandle, Manager, Wr
 
 const NO_ACCESS: &str = "Нет доступа на запись. Выберите исходный файл в облачном хранилище, а не скачанную копию.";
 const NOT_SAVED: &str = "Ответы сохранены на телефоне. Не удалось подтвердить запись в общий файл.";
-const CONFLICT: &str = "Общий файл изменился. Ответы сохранены на телефоне, общий файл не перезаписан.";
 
 #[derive(Default)]
 struct Session {
@@ -33,7 +32,13 @@ pub fn init() -> TauriPlugin<Wry> {
 }
 
 fn call(shared: &SharedAndroid, cmd: &str, data: Value, error: &str) -> Result<Value, String> {
-    shared.plugin.run_mobile_plugin(cmd, data).map_err(|_| error.into())
+    let value: Value = shared.plugin.run_mobile_plugin(cmd, data).map_err(|_| {
+        crate::shared_errors::message("native_unavailable").unwrap_or(error).to_owned()
+    })?;
+    if let Some(code) = value.get("failure").and_then(Value::as_str) {
+        return Err(crate::shared_errors::message(code).unwrap_or(error).to_owned());
+    }
+    Ok(value)
 }
 
 fn config_path(app: &AppHandle) -> Result<std::path::PathBuf, String> {
@@ -64,7 +69,7 @@ fn send(shared: &SharedAndroid, doc: &str, baseline: Option<&str>, local: &Progr
     let v = call(shared, "writeChecked", json!({"uri":doc,"expected":baseline,"next":next}), NOT_SAVED)?;
     match v["status"].as_str() {
         Some("saved") => Ok(next),
-        Some("changed") => Err(CONFLICT.into()),
+        Some(code) => Err(crate::shared_errors::message(code).unwrap_or(NOT_SAVED).into()),
         _ => Err(NOT_SAVED.into()),
     }
 }

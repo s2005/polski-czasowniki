@@ -1,6 +1,6 @@
 {
   "productName": "Polish Trainer Backup Preview",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "identifier": "io.github.s2005.polskiczasowniki.backuppreview",
   "build": {
     "frontendDist": "../ui"

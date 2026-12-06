@@ -38,7 +38,7 @@ jobs:
           $files = @(Get-ChildItem src-tauri/target/release/bundle/nsis -Filter '*-setup.exe' -File)
           if ($files.Count -ne 1 -or $files[0].Length -le 0) { throw 'Expected exactly one nonempty installer' }
           New-Item -ItemType Directory -Path dist-installer
-          $filename = 'Polish-Trainer-Backup-Preview_0.1.4_x64-setup.exe'
+          $filename = 'Polish-Trainer-Backup-Preview_0.1.5_x64-setup.exe'
           $target = Join-Path dist-installer $filename
           Copy-Item -LiteralPath $files[0].FullName -Destination $target
           $hash = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
@@ -88,6 +88,8 @@ jobs:
         run: npm --prefix src-tauri install --no-package-lock --no-audit --no-fund
       - name: Generate the Android project and icon
         run: |
+          # Install alongside the earlier previews. This job uses an ephemeral test key.
+          node -e 'const fs=require("fs"), p="src-tauri/tauri.conf.json", c=JSON.parse(fs.readFileSync(p)); c.identifier="io.github.s2005.polskiczasowniki.syncdiagnostic"; c.productName="Polish Trainer Sync Test"; fs.writeFileSync(p,JSON.stringify(c,null,2));'
           npm --prefix src-tauri run tauri -- android init --ci
           npm --prefix src-tauri run tauri -- icon icons/macos-source.svg --output icons/android
           mkdir -p src-tauri/gen/android/app/src/main/java/io/github/s2005/polskitrainer/shared
@@ -121,7 +123,7 @@ jobs:
             -dname "CN=Polish Trainer Test"
           zipalign -f -P 16 4 "${apks[0]}" "$RUNNER_TEMP/polish-aligned.apk"
           mkdir -p dist-installer
-          filename=Polish-Trainer-Backup-Preview_0.1.4_Android-arm64.apk
+          filename=Polish-Trainer-Backup-Preview_0.1.5_Android-arm64.apk
           file="dist-installer/$filename"
           apksigner sign --ks "$RUNNER_TEMP/polish-test.p12" --ks-key-alias polish-test \
             --ks-pass pass:android --key-pass pass:android --out "$file" "$RUNNER_TEMP/polish-aligned.apk"
@@ -129,7 +131,7 @@ jobs:
           apksigner verify --verbose --print-certs "$file"
           stat -c 'APK size: %s bytes' "$file"
           aapt dump badging "$file" | tee /tmp/polish-apk-badging.txt
-          grep -F "package: name='io.github.s2005.polskiczasowniki.backuppreview'" /tmp/polish-apk-badging.txt
+          grep -F "package: name='io.github.s2005.polskiczasowniki.syncdiagnostic'" /tmp/polish-apk-badging.txt
           grep -Ex "native-code:[[:space:]]+'arm64-v8a'[[:space:]]*" /tmp/polish-apk-badging.txt
           cd dist-installer
           sha256sum "$filename" | tee SHA256SUMS.txt
