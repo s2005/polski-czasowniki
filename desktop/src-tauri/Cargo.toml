@@ -1,6 +1,6 @@
 [package]
 name = "polski-czasowniki-desktop"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 
 [lib]
@@ -14,6 +14,10 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 serde_json = "1"
 tempfile = "3"
+tauri-plugin-dialog = "2"
+
+[target.'cfg(target_os = "android")'.dependencies]
+tauri-plugin-fs = "2"
 
 [target.'cfg(any(target_os = "macos", target_os = "windows", target_os = "linux"))'.dependencies]
 tauri-plugin-single-instance = "2"

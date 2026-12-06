@@ -1,3 +1,5 @@
+mod backup;
+
 use serde_json::{Map, Value};
 use std::{fs, io::{self, Write}, path::{Path, PathBuf}};
 use tauri::Manager;
@@ -46,7 +48,9 @@ fn uses_desktop_window_lifecycle() -> bool {
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
-    let builder = tauri::Builder::default();
+    let builder = tauri::Builder::default().plugin(tauri_plugin_dialog::init());
+    #[cfg(target_os = "android")]
+    let builder = builder.plugin(tauri_plugin_fs::init());
     #[cfg(desktop)]
     let builder = builder.plugin(tauri_plugin_single_instance::init(|app, _, _| {
             if let Some(window) = app.get_webview_window("main") {
@@ -55,7 +59,9 @@ pub fn run() {
             }
         }));
     builder
-        .invoke_handler(tauri::generate_handler![load_progress, save_progress, uses_desktop_window_lifecycle])
+        .invoke_handler(tauri::generate_handler![load_progress, save_progress, uses_desktop_window_lifecycle,
+            backup::export_progress_backup, backup::choose_progress_backup,
+            backup::restore_progress_backup, backup::has_restore_undo, backup::undo_progress_restore])
         .run(tauri::generate_context!())
         .expect("Could not start the Polish trainer");
 }

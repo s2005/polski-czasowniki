@@ -1,0 +1,139 @@
+name: Build Polish Trainer backup preview
+on:
+  push:
+    branches: [prototype/progress-backup]
+permissions:
+  contents: read
+concurrency:
+  group: polish-trainer-backup-preview
+  cancel-in-progress: true
+jobs:
+  windows:
+    name: Windows x64 installer
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Check trainer and test progress storage bridge
+        run: |
+          node --check ui/trainer.js
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node --test tests/storage.test.cjs tests/progress-backup.test.cjs
+      - name: Test native progress file
+        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Build unsigned NSIS installer
+        run: npx --yes --package "@tauri-apps/cli@2.13.0" -- tauri build --bundles nsis
+      - name: Stage installer and checksum
+        run: |
+          $files = @(Get-ChildItem src-tauri/target/release/bundle/nsis -Filter '*-setup.exe' -File)
+          if ($files.Count -ne 1 -or $files[0].Length -le 0) { throw 'Expected exactly one nonempty installer' }
+          New-Item -ItemType Directory -Path dist-installer
+          $filename = 'Polish-Trainer-Backup-Preview_0.1.1_x64-setup.exe'
+          $target = Join-Path dist-installer $filename
+          Copy-Item -LiteralPath $files[0].FullName -Destination $target
+          $hash = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $filename" | Set-Content -Encoding ascii dist-installer/SHA256SUMS.txt
+          "$hash  $filename" >> $env:GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: backup-preview-windows-x64
+          path: desktop/dist-installer/*
+          if-no-files-found: error
+          retention-days: 30
+  android:
+    name: Android ARM64 test APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+      - name: Test JavaScript and storage lifecycle
+        run: |
+          node --check ui/trainer.js
+          node --check ui/native-progress.js
+          node --test tests/storage.test.cjs tests/progress-backup.test.cjs
+      - name: Install Android SDK and NDK
+        run: |
+          sdkmanager="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$sdkmanager"
+          "$sdkmanager" --install 'platforms;android-35' 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358'
+          echo "NDK_HOME=$ANDROID_HOME/ndk/28.2.13676358" >> "$GITHUB_ENV"
+          echo "$ANDROID_HOME/build-tools/36.0.0" >> "$GITHUB_PATH"
+      - name: Install the pinned Tauri CLI for Gradle
+        run: npm --prefix src-tauri install --no-package-lock --no-audit --no-fund
+      - name: Generate the Android project and icon
+        run: |
+          npm --prefix src-tauri run tauri -- android init --ci
+          npm --prefix src-tauri run tauri -- icon icons/macos-source.svg --output icons/android
+          test -s src-tauri/icons/android/32x32.png
+          if [[ -d src-tauri/icons/android/android ]]; then
+            cp -r src-tauri/icons/android/android/. src-tauri/gen/android/app/src/main/res/
+          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          path = Path('src-tauri/gen/android/app/src/main/AndroidManifest.xml')
+          source = path.read_text()
+          source, count = re.subn(r'(<application\b)([^>]*>)', lambda m: m[1] + ' android:allowBackup="false"' + re.sub(r'\s+android:allowBackup="[^"]*"', '', m[2]), source)
+          assert count == 1
+          path.write_text(source)
+          PY
+      - name: Build a size-optimized ARM64 APK with bundled assets
+        env:
+          CARGO_PROFILE_RELEASE_STRIP: symbols
+          CARGO_PROFILE_RELEASE_OPT_LEVEL: s
+          CARGO_PROFILE_RELEASE_LTO: thin
+        run: npm --prefix src-tauri run tauri -- android build --target aarch64 --apk
+      - name: Sign, verify, and stage the test APK
+        run: |
+          mapfile -d '' apks < <(find src-tauri/gen/android/app/build/outputs/apk -type f -name '*.apk' -print0)
+          [[ ${#apks[@]} == 1 && -s "${apks[0]}" ]]
+          keytool -genkeypair -noprompt -keystore "$RUNNER_TEMP/polish-test.p12" -storetype PKCS12 \
+            -storepass android -keypass android -alias polish-test -keyalg RSA -keysize 2048 -validity 3650 \
+            -dname "CN=Polish Trainer Test"
+          zipalign -f -P 16 4 "${apks[0]}" "$RUNNER_TEMP/polish-aligned.apk"
+          mkdir -p dist-installer
+          filename=Polish-Trainer-Backup-Preview_0.1.1_Android-arm64.apk
+          file="dist-installer/$filename"
+          apksigner sign --ks "$RUNNER_TEMP/polish-test.p12" --ks-key-alias polish-test \
+            --ks-pass pass:android --key-pass pass:android --out "$file" "$RUNNER_TEMP/polish-aligned.apk"
+          zipalign -c -P 16 4 "$file"
+          apksigner verify --verbose --print-certs "$file"
+          stat -c 'APK size: %s bytes' "$file"
+          aapt dump badging "$file" | tee /tmp/polish-apk-badging.txt
+          grep -F "package: name='io.github.s2005.polskiczasowniki.backuppreview'" /tmp/polish-apk-badging.txt
+          grep -Ex "native-code:[[:space:]]+'arm64-v8a'[[:space:]]*" /tmp/polish-apk-badging.txt
+          cd dist-installer
+          sha256sum "$filename" | tee SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: backup-preview-android-arm64
+          path: desktop/dist-installer/
+          if-no-files-found: error
+          retention-days: 30

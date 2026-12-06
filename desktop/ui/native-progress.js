@@ -30,12 +30,12 @@
       }
     };
   }
-  nativeProgress.bindLifecycle = async function (store, {desktop, getWindow, page}) {
+  nativeProgress.bindLifecycle = async function (store, {desktop, getWindow, page, canClose = () => true}) {
     if (desktop) {
       const win = getWindow();
       await win.onCloseRequested(async event => {
         event.preventDefault();
-        if (await store.flush()) await win.destroy();
+        if (canClose() && await store.flush() && canClose()) await win.destroy();
       });
       return;
     }

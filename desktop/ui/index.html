@@ -199,6 +199,16 @@ details summary span{color:var(--muted);font-weight:400}
 <!-- ============ BLEDY ============ -->
 <section id="v-bledy" class="view">
   <p class="score" id="syncState" style="margin:4px 2px"></p>
+  <div class="card">
+    <p class="label">Резервная копия прогресса</p>
+    <p class="muted">Сохраните файл на устройстве или в облачном диске, если он доступен в меню выбора файла.</p>
+    <div class="chips">
+      <button type="button" class="chip" id="backupExport">Сохранить копию</button>
+      <button type="button" class="chip" id="backupRestore">Восстановить из копии</button>
+      <button type="button" class="chip" id="backupUndo" hidden>Отменить восстановление</button>
+    </div>
+    <p class="muted" id="backupStatus" role="status"></p>
+  </div>
   <div class="card hidden" id="eKind"><p class="label">Что повторять</p><div class="chips" id="eKinds"></div></div>
   <div class="card" id="eCard"></div>
   <div class="card" id="eList"></div>
@@ -212,6 +222,14 @@ details summary span{color:var(--muted);font-weight:400}
 
 <div class="kbd" id="kbd"></div>
 
+<dialog id="backupConfirm">
+  <form method="dialog">
+    <p id="backupConfirmMessage"></p>
+    <button type="submit" class="chip" value="cancel" autofocus>Отмена</button>
+    <button type="submit" class="chip" value="confirm">Продолжить</button>
+  </form>
+</dialog>
+<script src="progress-backup.js"></script>
 <script src="native-progress.js"></script>
 <script src="trainer.js"></script>
 

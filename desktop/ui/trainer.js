@@ -152,9 +152,31 @@ const store = await window.nativeProgress(invoke, (state) => {
   }[state];
 });
 syncStatus.addEventListener('click', () => { if(store.failed()) store.retry(); });
+const backupDialog = $('#backupConfirm');
+const backup = window.progressBackup({
+  invoke, flush: () => store.flush(),
+  confirm: message => new Promise(resolve => {
+    $('#backupConfirmMessage').textContent = message;
+    backupDialog.returnValue = 'cancel';
+    backupDialog.addEventListener('close', () => resolve(backupDialog.returnValue === 'confirm'), {once:true});
+    backupDialog.showModal();
+  }),
+  restart: () => location.reload(),
+  notify: message => { $('#backupStatus').textContent = message; },
+  controls: busy => {
+    // Keep an exercise from writing stale state during restore, without
+    // disabling the separate modal or hiding the operation's status text.
+    document.querySelectorAll('.view').forEach(view => { view.inert = busy; });
+  },
+});
+$('#backupExport').onclick = () => backup.export();
+$('#backupRestore').onclick = () => backup.restore();
+$('#backupUndo').onclick = () => backup.undo();
+void invoke('has_restore_undo').then(show => { $('#backupUndo').hidden = !show; }).catch(() => {});
 const desktopLifecycle = await invoke('uses_desktop_window_lifecycle');
 await window.nativeProgress.bindLifecycle(store, {
   desktop: desktopLifecycle,
+  canClose: () => !backup.busy(),
   getWindow: () => window.__TAURI__.window.getCurrentWindow(),
   page: document,
 });

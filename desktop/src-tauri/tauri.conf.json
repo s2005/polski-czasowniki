@@ -1,7 +1,7 @@
 {
-  "productName": "Ćwiczenia z polskiego",
-  "version": "0.1.0",
-  "identifier": "io.github.s2005.polskiczasowniki",
+  "productName": "Polish Trainer Backup Preview",
+  "version": "0.1.1",
+  "identifier": "io.github.s2005.polskiczasowniki.backuppreview",
   "build": {
     "frontendDist": "../ui"
   },
@@ -10,7 +10,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Ćwiczenia z polskiego",
+        "title": "Тренажёр польского (тест копирования)",
         "width": 1000,
         "height": 760,
         "minWidth": 390,
