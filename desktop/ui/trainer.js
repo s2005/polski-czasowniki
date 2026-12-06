@@ -144,19 +144,21 @@ const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.flo
 const syncStatus = $('#syncState');
 const invoke = window.__TAURI__.core.invoke;
 const store = await window.nativeProgress(invoke, (state) => {
-  syncStatus.textContent = {
-    loading: 'Загружаю прогресс с диска…',
-    saved: 'Прогресс сохранён на диске',
-    saving: 'Сохраняю прогресс…',
-    failed: 'Не удалось сохранить прогресс. Нажмите здесь, чтобы повторить.'
-  }[state];
+  syncStatus.hidden = state !== 'failed';
+  syncStatus.replaceChildren();
+  if (state === 'failed') {
+    syncStatus.append('Не удалось сохранить прогресс. ');
+    const retry = Object.assign(document.createElement('button'), {type:'button', className:'chip', textContent:'Повторить'});
+    retry.onclick = () => store.retry();
+    syncStatus.append(retry);
+  }
 });
-syncStatus.addEventListener('click', () => { if(store.failed()) store.retry(); });
 const backupDialog = $('#backupConfirm');
 const backup = window.progressBackup({
   invoke, flush: () => store.flush(),
-  confirm: message => new Promise(resolve => {
+  confirm: (message, action) => new Promise(resolve => {
     $('#backupConfirmMessage').textContent = message;
+    backupDialog.querySelector('[value=confirm]').textContent = action;
     backupDialog.returnValue = 'cancel';
     backupDialog.addEventListener('close', () => resolve(backupDialog.returnValue === 'confirm'), {once:true});
     backupDialog.showModal();
@@ -166,7 +168,9 @@ const backup = window.progressBackup({
   controls: busy => {
     // Keep an exercise from writing stale state during restore, without
     // disabling the separate modal or hiding the operation's status text.
-    document.querySelectorAll('.view').forEach(view => { view.inert = busy; });
+    document.querySelectorAll('.view:not(#v-settings)').forEach(view => { view.inert = busy; });
+    for (const id of ['backupExport','backupRestore','backupUndo']) $('#'+id).disabled = busy;
+    $('#v-settings').setAttribute('aria-busy',String(busy));
   },
 });
 $('#backupExport').onclick = () => backup.export();
@@ -846,14 +850,21 @@ function renderStats() {
 }
 
 /* ---------- навигация ---------- */
-const VIEWS=['zdania','formy','tabela','biernik','bledy','sciaga'];
+const VIEWS=['zdania','formy','tabela','biernik','bledy','sciaga','settings'];
 function route(){
   const h=location.hash.slice(1);
   const v=VIEWS.includes(h)?h:'zdania';
   VIEWS.forEach(x=>$('#v-'+x).classList.toggle('hidden',x!==v));
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+  document.querySelectorAll('#nav a').forEach(a => {
+    const active = a.dataset.v === v;
+    a.classList.toggle('on', active);
+    if (active) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+  });
+  const settings = $('#settingsLink');
+  if (v === 'settings') settings.setAttribute('aria-current','page'); else settings.removeAttribute('aria-current');
   const on=document.querySelector('#nav a.on');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'});
-  if(v==='bledy'){renderE();renderStats()}
+  if(v==='bledy')renderE();
+  if(v==='settings'){renderStats();window.scrollTo(0,0)}
   if(v==='formy'&&!D.cur)nextD();
   if(v==='biernik'&&!Z.cur)nextZ();
 }
@@ -877,6 +888,7 @@ route();
 })().catch(err => {
   console.error(err);
   const el=document.querySelector('#syncState');
+  el.hidden=false;
   el.textContent='Не удалось открыть хранилище прогресса. Данные не перезаписаны.';
   document.querySelectorAll('button,input,textarea').forEach(node => node.disabled=true);
 });

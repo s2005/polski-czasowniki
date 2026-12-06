@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
@@ -28,8 +28,23 @@
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
 .wrap{max-width:720px;margin:0 auto;padding:16px 14px 32px}
 body.has-kbd .wrap{padding-bottom:110px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap}
 header h1{font-family:Fraunces,Georgia,serif;font-size:1.7rem;margin:6px 0 2px;letter-spacing:-.01em}
 header p{margin:0;color:var(--muted);font-size:.92rem}
+.settings-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:var(--card);text-decoration:none;font-size:.88rem;font-weight:600;white-space:nowrap}
+.settings-link[aria-current="page"]{background:var(--accent-soft)}
+.settings h2{margin:10px 0 0;font-size:1.35rem}
+.settings h3{margin:0 0 6px;font-size:1.06rem}
+.settings p{margin:0 0 10px}
+.settings p[role="status"]:empty{display:none}
+.backup-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.backup-buttons .btn{flex:1 1 190px}
+.backup-undo{margin-top:12px}
+.backup-dialog{max-width:min(440px,calc(100% - 32px));border:1px solid var(--line);border-radius:var(--radius);background:var(--card);color:var(--ink);padding:16px}
+.backup-dialog::backdrop{background:#0007}
+.backup-dialog p{margin:0}
+.storage-alert{margin:6px 0;color:var(--bad)}
+
 nav{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;margin:10px 0 6px;display:flex;flex-wrap:wrap;gap:6px}
 nav a{flex:0 0 auto;max-width:100%;text-decoration:none;color:var(--ink);background:var(--chip);padding:9px 14px;border-radius:999px;font-weight:600;font-size:.92rem;overflow-wrap:anywhere}
 nav a.on{background:var(--ink);color:var(--bg)}
@@ -107,10 +122,12 @@ details summary span{color:var(--muted);font-weight:400}
 <body>
 <div class="wrap">
 <header>
-  <h1>Ćwiczenia z polskiego</h1>
+  <h1 lang="pl">Ćwiczenia z polskiego</h1>
+  <a href="#settings" id="settingsLink" class="settings-link"><span aria-hidden="true">⚙</span> Настройки</a>
   <button class="install hidden" id="installBtn">⤓ Установить как приложение</button>
 </header>
-<nav id="nav">
+<p class="score storage-alert" id="syncState" role="status" hidden></p>
+<nav id="nav" aria-label="Упражнения">
   <a href="#zdania" data-v="zdania">Предложения</a>
   <a href="#formy" data-v="formy">Формы</a>
   <a href="#tabela" data-v="tabela">Таблица</a>
@@ -198,35 +215,41 @@ details summary span{color:var(--muted);font-weight:400}
 
 <!-- ============ BLEDY ============ -->
 <section id="v-bledy" class="view">
-  <p class="score" id="syncState" style="margin:4px 2px"></p>
-  <div class="card">
-    <p class="label">Резервная копия прогресса</p>
-    <p class="muted">Сохраните файл на устройстве или в облачном диске, если он доступен в меню выбора файла.</p>
-    <div class="chips">
-      <button type="button" class="chip" id="backupExport">Сохранить копию</button>
-      <button type="button" class="chip" id="backupRestore">Восстановить из копии</button>
-      <button type="button" class="chip" id="backupUndo" hidden>Отменить восстановление</button>
-    </div>
-    <p class="muted" id="backupStatus" role="status"></p>
-  </div>
   <div class="card hidden" id="eKind"><p class="label">Что повторять</p><div class="chips" id="eKinds"></div></div>
   <div class="card" id="eCard"></div>
   <div class="card" id="eList"></div>
-  <div class="card" id="eStats"></div>
 </section>
 
 <!-- ============ SCIAGA ============ -->
 <section id="v-sciaga" class="view"><div id="ref"></div></section>
 
+<section id="v-settings" class="view settings hidden" aria-labelledby="settingsHeading">
+  <h2 id="settingsHeading">Настройки</h2>
+  <div class="card">
+    <h3>Резервная копия прогресса</h3>
+    <p>Копия включает выполненные упражнения, ошибки и статистику.</p>
+    <p class="muted">Сохраните файл на устройстве или в облачной папке. Чтобы перенести прогресс на другое устройство, откройте на нём этот файл.</p>
+    <div class="backup-buttons">
+      <button type="button" class="btn primary" id="backupExport">Сохранить копию</button>
+      <button type="button" class="btn ghost" id="backupRestore">Восстановить из копии</button>
+    </div>
+    <button type="button" class="chip backup-undo" id="backupUndo" hidden>Отменить последнее восстановление</button>
+    <p class="muted backup-undo" id="backupStatus" role="status"></p>
+  </div>
+  <div class="card" id="eStats"></div>
+</section>
+
 </div>
 
 <div class="kbd" id="kbd"></div>
 
-<dialog id="backupConfirm">
+<dialog id="backupConfirm" class="backup-dialog" aria-describedby="backupConfirmMessage">
   <form method="dialog">
     <p id="backupConfirmMessage"></p>
-    <button type="submit" class="chip" value="cancel" autofocus>Отмена</button>
-    <button type="submit" class="chip" value="confirm">Продолжить</button>
+    <div class="actions">
+      <button type="submit" class="btn ghost" value="cancel" autofocus>Отмена</button>
+      <button type="submit" class="btn primary" value="confirm">Восстановить прогресс</button>
+    </div>
   </form>
 </dialog>
 <script src="progress-backup.js"></script>

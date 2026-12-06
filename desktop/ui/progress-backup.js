@@ -26,13 +26,13 @@
       }),
       restore: () => run(async () => {
         const data = await invoke('choose_progress_backup');
-        if (data === null || !await confirm('Заменить текущий прогресс данными из этой копии? Текущий прогресс можно будет вернуть.')) return;
+        if (data === null || !await confirm('Копия заменит текущий прогресс на этом устройстве. Последнее восстановление можно отменить.', 'Восстановить прогресс')) return;
         await requireSave();
         await invoke('restore_progress_backup', {data});
         restart();
       }),
       undo: () => run(async () => {
-        if (!await confirm('Вернуть прогресс, который был до восстановления? Изменения после восстановления будут потеряны.')) return;
+        if (!await confirm('Вернуть прогресс, который был до восстановления? Изменения после восстановления будут потеряны.', 'Вернуть прежний прогресс')) return;
         await requireSave();
         if (await invoke('undo_progress_restore')) restart();
         else notify('Предыдущей копии больше нет.');
