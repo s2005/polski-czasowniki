@@ -1,0 +1,56 @@
+name: Build OneDrive Raffle Test APK
+on:
+  push:
+    branches: [prototype/onedrive-raffle-test]
+permissions:
+  contents: read
+jobs:
+  apk:
+    name: Android test APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: bash
+        working-directory: experiments/onedrive-raffle
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Test safely appending timestamped records
+        run: |
+          mkdir -p build/test
+          javac -d build/test src/io/github/s2005/raffle/RaffleLog.java test/RaffleLogTest.java
+          java -cp build/test io.github.s2005.raffle.RaffleLogTest
+      - name: Install Android SDK
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"'
+      - name: Compile and package standalone APK
+        run: |
+          tools="$ANDROID_HOME/build-tools/35.0.0"
+          platform="$ANDROID_HOME/platforms/android-35/android.jar"
+          mkdir -p build/classes build/dex dist
+          javac --release 8 -classpath "$platform" -d build/classes $(find src -name '*.java' -print)
+          jar cf build/classes.jar -C build/classes .
+          "$tools/d8" --release --min-api 26 --lib "$platform" --output build/dex build/classes.jar
+          "$tools/aapt2" link -I "$platform" --manifest AndroidManifest.xml --min-sdk-version 26 --target-sdk-version 34 --version-code 1 --version-name 0.1.0 -o build/unaligned.apk
+          zip -j -q build/unaligned.apk build/dex/classes.dex
+          "$tools/zipalign" -f -P 16 4 build/unaligned.apk build/aligned.apk
+          keytool -genkeypair -noprompt -keystore build/test.p12 -storetype PKCS12 -storepass android -keypass android -alias raffle -keyalg RSA -keysize 2048 -validity 3650 -dname "CN=OneDrive Raffle Test"
+          apk="dist/OneDrive-Raffle-Test_0.1.0.apk"
+          "$tools/apksigner" sign --ks build/test.p12 --ks-pass pass:android --key-pass pass:android --out "$apk" build/aligned.apk
+          "$tools/apksigner" verify --verbose "$apk"
+          "$tools/aapt" dump badging "$apk" | grep -F "package: name='io.github.s2005.onedriveraffle'"
+          ! "$tools/aapt" dump permissions "$apk" | grep -q 'android.permission.INTERNET'
+          (cd dist && sha256sum OneDrive-Raffle-Test_0.1.0.apk > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: onedrive-raffle-android-test
+          path: |
+            experiments/onedrive-raffle/dist/*.apk
+            experiments/onedrive-raffle/dist/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
