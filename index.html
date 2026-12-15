@@ -122,6 +122,7 @@ details summary span{color:var(--muted);font-weight:400}
   <a href="#formy" data-v="formy">Формы</a>
   <a href="#tabela" data-v="tabela">Таблица</a>
   <a href="#biernik" data-v="biernik">Винительный</a>
+  <a href="#godziny" data-v="godziny">Который час?</a>
   <a href="#bledy" data-v="bledy">Ошибки <span id="errCount"></span></a>
   <a href="#sciaga" data-v="sciaga">Шпаргалка</a>
 </nav>
@@ -201,6 +202,42 @@ details summary span{color:var(--muted);font-weight:400}
     </details>
   </div>
   <div class="card" id="zCard"></div>
+</section>
+
+<section id="v-godziny" class="view hidden">
+  <div class="card">
+    <h2>Который час? <span lang="pl">Która godzina?</span></h2>
+    <p>Напиши время словами: официально (в 24-часовом формате) и разговорно.</p>
+    <details>
+      <summary>Как сказать по-польски</summary>
+      <ul class="list">
+        <li><span lang="pl">15:15: piętnasta piętnaście.</span> В официальной речи часы от 0 до 23.</li>
+        <li><span lang="pl">15:15: kwadrans po trzeciej.</span> Четверть четвёртого.</li>
+        <li><span lang="pl">08:30: wpół do dziewiątej.</span> Половина девятого.</li>
+        <li><span lang="pl">20:45: za kwadrans dziewiąta.</span> Без четверти девять.</li>
+      </ul>
+    </details>
+  </div>
+  <div class="card">
+    <p class="score" id="clock-pos"></p>
+    <p class="sentence"><span lang="pl">Jest</span> <strong id="clock-time"></strong></p>
+    <form id="clock-form">
+      <label class="label" for="clock-official">Официально · <span lang="pl">oficjalnie</span></label>
+      <input id="clock-official" class="ans" lang="pl" autocomplete="off" spellcheck="false" aria-describedby="clock-official-feedback">
+      <div id="clock-official-feedback" role="status"></div>
+      <label class="label" for="clock-informal">Разговорно · <span lang="pl">nieoficjalnie</span></label>
+      <input id="clock-informal" class="ans" lang="pl" autocomplete="off" spellcheck="false" aria-describedby="clock-informal-feedback">
+      <div id="clock-informal-feedback" role="status"></div>
+      <div class="actions">
+        <button class="btn primary" type="submit">Проверить</button>
+        <button class="btn ghost" type="button" id="clock-show">Показать ответ</button>
+        <button class="btn ghost" type="button" id="clock-audio">Послушать</button>
+        <button class="btn ghost" type="button" id="clock-next">Дальше →</button>
+      </div>
+      <p class="muted" id="clock-audio-status" role="status"></p>
+      <p class="fb ok" id="clock-solution" lang="pl" role="status" hidden></p>
+    </form>
+  </div>
 </section>
 
 <!-- ============ BLEDY ============ -->
@@ -1092,7 +1129,7 @@ async function renderStats(){
 })();
 
 /* ---------- навигация ---------- */
-const VIEWS=['zdania','formy','tabela','biernik','bledy','sciaga'];
+const VIEWS=['zdania','formy','tabela','biernik','godziny','bledy','sciaga'];
 function route(){
   const h=location.hash.slice(1);
   if(h==='slowa'){location.replace('slowa/');return} // вкладка «Слова» переехала в отдельное приложение
@@ -1142,5 +1179,6 @@ function appIcon(){
 })();
 if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
 </script>
+<script src="desktop/ui/clock.js"></script>
 </body>
 </html>

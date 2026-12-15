@@ -823,7 +823,7 @@ function renderStats() {
 }
 
 /* ---------- навигация ---------- */
-const VIEWS=['zdania','formy','tabela','biernik','bledy','sciaga'];
+const VIEWS=['zdania','formy','tabela','biernik','godziny','bledy','sciaga'];
 function route(){
   const h=location.hash.slice(1);
   const v=VIEWS.includes(h)?h:'zdania';
