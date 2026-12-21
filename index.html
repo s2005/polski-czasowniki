@@ -109,6 +109,20 @@ details summary span{color:var(--muted);font-weight:400}
 .empty{color:var(--muted);text-align:center;padding:18px 0}
 .hidden{display:none!important}
 .install{margin-top:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 .88rem Inter,sans-serif;cursor:pointer}
+#prepTranslation{display:flex;align-items:center;gap:8px;margin-left:auto;padding:6px 0;border:0;background:transparent;color:var(--ink);font:600 .88rem Inter,sans-serif;cursor:pointer}
+#prepTranslation::before{content:"";width:36px;height:20px;border-radius:12px;background:radial-gradient(circle at 10px 50%,var(--card) 7px,transparent 8px) var(--muted)}
+#prepTranslation[aria-checked=true]::before{background:radial-gradient(circle at 26px 50%,var(--on-accent) 7px,transparent 8px) var(--accent)}
+@media(max-width:480px){#prepTranslation{margin-left:0}}
+@media(min-width:720px){
+  nav{gap:4px}
+  nav a{font-size:.87rem;padding:9px 8px}
+}
+@media(max-width:480px){
+  #v-przyimki .card{padding:12px;margin:8px 0}
+  #v-przyimki .chip{padding:7px 10px}
+  #v-przyimki .choices button{padding:12px 4px;font-size:1rem}
+  #v-przyimki .actions{margin-top:8px}
+}
 </style>
 </head>
 <body>
@@ -120,6 +134,7 @@ details summary span{color:var(--muted);font-weight:400}
 <nav id="nav">
   <a href="#zdania" data-v="zdania">Предложения</a>
   <a href="#formy" data-v="formy">Формы</a>
+  <a href="#przyimki" data-v="przyimki">Предлоги</a>
   <a href="#tabela" data-v="tabela">Таблица</a>
   <a href="#biernik" data-v="biernik">Винительный</a>
   <a href="#bledy" data-v="bledy">Ошибки <span id="errCount"></span></a>
@@ -172,6 +187,8 @@ details summary span{color:var(--muted);font-weight:400}
   </div>
 </section>
 
+<section id="v-przyimki" class="view hidden" data-poster="desktop/ui/przyimki.webp"></section>
+
 <!-- ============ BIERNIK ============ -->
 <section id="v-biernik" class="view">
   <div class="card">
@@ -219,6 +236,7 @@ details summary span{color:var(--muted);font-weight:400}
 
 <div class="kbd" id="kbd"></div>
 
+<script src="desktop/ui/przyimki.js"></script>
 <script>
 /* ---------- данные ---------- */
 const P = ['ja','ty','on / ona','my','wy','oni / one'];
@@ -1092,7 +1110,8 @@ async function renderStats(){
 })();
 
 /* ---------- навигация ---------- */
-const VIEWS=['zdania','formy','tabela','biernik','bledy','sciaga'];
+initPrepositions({store, shuffle, strip, twoClick, logResult});
+const VIEWS=['zdania','formy','przyimki','tabela','biernik','bledy','sciaga'];
 function route(){
   const h=location.hash.slice(1);
   if(h==='slowa'){location.replace('slowa/');return} // вкладка «Слова» переехала в отдельное приложение

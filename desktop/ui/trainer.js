@@ -823,7 +823,8 @@ function renderStats() {
 }
 
 /* ---------- навигация ---------- */
-const VIEWS=['zdania','formy','tabela','biernik','bledy','sciaga'];
+initPrepositions({store, shuffle, strip, twoClick, logResult});
+const VIEWS=['zdania','formy','przyimki','tabela','biernik','bledy','sciaga'];
 function route(){
   const h=location.hash.slice(1);
   const v=VIEWS.includes(h)?h:'zdania';
