@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f3ee">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Ćwiczenia">
@@ -14,7 +13,22 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <title>Ćwiczenia z polskiego</title>
 <script>
-// Звук включён, пока его не выключили переключателем внизу страницы или адресом ?bez-dzwieku
+// Тема: как в системе, пока её не переключили кнопкой в шапке. Выбор, совпадающий с системой, не хранится
+const THEME={
+  sys:matchMedia('(prefers-color-scheme: dark)'),
+  get dark(){let v=null;try{v=JSON.parse(localStorage.getItem('plc-theme'))}catch(e){}return v?v==='dark':this.sys.matches},
+  apply(){
+    const d=this.dark;document.documentElement.dataset.theme=d?'dark':'light';
+    document.querySelector('meta[name=theme-color]').content=d?'#16130f':'#f6f3ee';
+  },
+  toggle(){
+    const d=!this.dark;
+    try{d===this.sys.matches?localStorage.removeItem('plc-theme'):localStorage.setItem('plc-theme',JSON.stringify(d?'dark':'light'))}catch(e){}
+    this.apply();
+  }
+};
+THEME.apply();THEME.sys.addEventListener('change',()=>THEME.apply());
+// Звук включён, пока его не выключили кнопкой в шапке или адресом ?bez-dzwieku
 // (короткий адрес - bez-dzwieku/). Выбор хранится рядом с прогрессом: приложение и прогресс одни.
 const NO_AUDIO=(()=>{
   const link=new URLSearchParams(location.search).has('bez-dzwieku');
@@ -36,12 +50,11 @@ const NO_AUDIO=(()=>{
   --warn:#a15c00; --warn-soft:#fdf0dc; --bad:#b3261e; --bad-soft:#fbe6e4;
   --chip:#efe9e0; --radius:14px;
 }
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#16130f; --card:#211d18; --ink:#f1ece4; --muted:#a79e92; --line:#3a332b;
-    --accent:#9db9ea; --accent-soft:#1f2b3f; --on-accent:#10213d; --ok:#5cc98f; --ok-soft:#173326;
-    --warn:#f0b25a; --warn-soft:#3a2b14; --bad:#ff7b72; --bad-soft:#3b1d1b; --chip:#2c2620;
-  }
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#16130f; --card:#211d18; --ink:#f1ece4; --muted:#a79e92; --line:#3a332b;
+  --accent:#9db9ea; --accent-soft:#1f2b3f; --on-accent:#10213d; --ok:#5cc98f; --ok-soft:#173326;
+  --warn:#f0b25a; --warn-soft:#3a2b14; --bad:#ff7b72; --bad-soft:#3b1d1b; --chip:#2c2620;
 }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.45;-webkit-text-size-adjust:100%}
@@ -90,8 +103,12 @@ input.ans.bad{border-color:var(--bad);background:var(--bad-soft)}
 .fb b{font-weight:700}
 .fb .ink{color:var(--ink)}
 .audio-switch:empty{display:none}
-#version{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;font-size:.85rem;margin:16px 2px 0}
-#version .switch{margin-left:0}
+header{position:relative}
+header h1{padding-right:96px}
+.tools{position:absolute;top:2px;right:0;display:flex;gap:6px}
+.tools button{display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
+.tools svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tools .off{color:var(--muted)}
 #voiceCredit a{color:var(--accent)}
 .listen{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-left:8px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);vertical-align:middle;cursor:pointer}
 .listen.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
@@ -161,6 +178,7 @@ details.pane{border:0;padding:0}
 <div class="wrap">
 <header>
   <h1>Ćwiczenia z polskiego</h1>
+  <div class="tools"><button id="soundBtn" class="hidden"></button><button id="themeBtn"></button></div>
   <button class="install hidden" id="installBtn">⤓ Установить как приложение</button>
 </header>
 <nav id="nav">
@@ -270,7 +288,6 @@ details.pane{border:0;padding:0}
   <p class="muted" id="voiceCredit" style="font-size:.85rem;margin:14px 2px">Озвучка: синтетический голос <a href="https://huggingface.co/lion-ai/wilga-1.5">Wilga 1.5</a> (lion-ai), <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
 </section>
 
-<div class="muted" id="version"></div>
 </div>
 
 <div class="kbd" id="kbd"></div>
@@ -522,10 +539,23 @@ if(AUDIO){
   sentenceAudio.init();
 }else $('#voiceCredit').remove();
 if(NO_AUDIO&&'caches' in window)caches.delete('czasowniki-audio').catch(()=>{}); // освобождаем место
+const icon=(btn,path,label)=>{btn.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${path}</svg>`;btn.title=label;btn.setAttribute('aria-label',label)};
 if(typeof sentenceAudio!=='undefined'){
-  $('#version').innerHTML=`<button class="switch" role="switch" aria-checked="${!NO_AUDIO}">Звук</button><span>${NO_AUDIO?'Записи не загружаются. Если включить, загрузится около 19 МБ.':'Записи (около 19 МБ) хранятся на устройстве. Если выключить, они удалятся.'}</span>`;
-  $('#version button').onclick=()=>{store.set('plc-audio',NO_AUDIO);history.replaceState(null,'',location.pathname+location.hash);location.reload()};
+  const b=$('#soundBtn'),speaker='<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>';
+  icon(b,speaker+(NO_AUDIO?'<path d="M16 9.5l5 5M21 9.5l-5 5"/>':'<path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a7.8 7.8 0 0 1 0 11"/>'),NO_AUDIO?'Включить звук':'Выключить звук');
+  b.classList.remove('hidden');b.classList.toggle('off',NO_AUDIO);
+  // Спрашиваем, потому что нажатие загружает или удаляет все записи
+  b.onclick=()=>{
+    if(!confirm(NO_AUDIO?'Включить звук? Загрузится 19 МБ.':'Выключить звук? Записи удалятся.'))return;
+    store.set('plc-audio',NO_AUDIO);history.replaceState(null,'',location.pathname+location.hash);location.reload();
+  };
 }
+// На кнопке - тема, которая включится
+const themeIcon=()=>THEME.dark
+  ?icon($('#themeBtn'),'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>','Светлая тема')
+  :icon($('#themeBtn'),'<path d="M20 14.5A8.3 8.3 0 0 1 9.5 4 8.3 8.3 0 1 0 20 14.5z"/>','Тёмная тема');
+themeIcon();$('#themeBtn').onclick=()=>{THEME.toggle();themeIcon()};
+THEME.sys.addEventListener('change',themeIcon);
 
 /* ---------- ПРЕДЛОЖЕНИЯ ---------- */
 const S={set:null,queue:[],i:0,ok:0,done:0,checked:false};
