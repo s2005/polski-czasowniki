@@ -1,16 +1,44 @@
-# Ćwiczenia z polskiego: standalone desktop app
+# Ćwiczenia z polskiego: программа для компьютера
 
-The Tauri 2 trainer bundles its interface and saves mistakes, completed exercises, settings, and daily counts in `progress.json` in the OS-local app data directory. No Claude Desktop, browser storage, or Google sign-in is required. The first launch starts with a fresh profile. The separate Ile słów? web app is not included.
+Отдельная версия тренажёра на Tauri 2: весь интерфейс внутри программы. Ошибки, выученные задания, настройки и счёт по дням сохраняются в файле `progress.json` в локальной папке данных приложения. Claude Desktop, браузер и аккаунт Google не нужны. При первом запуске прогресс пустой. «Ile słów?» в программу не входит, звука в ней пока нет.
 
-## Downloads
+## Загрузка
 
-See [GitHub Releases](https://github.com/s2005/polski-czasowniki/releases) for the unsigned Windows x64 installer and the macOS preview. The universal DMG targets macOS 13.0 or later on Intel and Apple silicon. The preview is ad-hoc signed, not notarized, and Gatekeeper may block first launch. Exercise and quit/reopen checks passed on Intel macOS 13.7.8; an Applications install, an actually disconnected session, and Apple silicon usage have not been tested manually. Compare downloads against the accompanying `SHA256SUMS.txt`; this verifies integrity, not publisher identity.
+Установщик для Windows x64 и предварительная версия для macOS лежат в [GitHub Releases](https://github.com/s2005/polski-czasowniki/releases).
 
-## Build and test
+- **Windows:** установщик не подписан.
+- **macOS:** универсальный DMG для macOS 13.0 и новее, Intel и Apple silicon. Сборка подписана ad-hoc, без нотариального заверения Apple, поэтому Gatekeeper может заблокировать первый запуск.
+- **Что проверено на macOS:** упражнения и сохранение прогресса после перезапуска, на Intel с macOS 13.7.8. Установка в «Программы», работа с отключённой сетью и Apple silicon вручную не проверялись.
+- **Контрольная сумма:** сравните файл с `SHA256SUMS.txt`. Это подтверждает, что файл не повреждён и не изменён, но не подтверждает, кто его выпустил.
 
-Run commands from `desktop/` with the [Tauri 2 platform prerequisites](https://v2.tauri.app/start/prerequisites/).
+## Сборка и проверка
 
-- JavaScript storage tests: `node --test tests/*.test.cjs`
-- Native storage tests: `cargo test --manifest-path src-tauri/Cargo.toml`
-- Windows: `npx --yes --package '@tauri-apps/cli@2' -- tauri build --bundles nsis`
-- macOS: install both Rust targets with `rustup target add aarch64-apple-darwin x86_64-apple-darwin`. Generate the icon with `npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/macos` before building. Run `npx --yes --package '@tauri-apps/cli@2' -- tauri build --target universal-apple-darwin --bundles dmg`, or manually run the macOS workflow in GitHub Actions once it is on the default branch.
+Команды запускаются из папки `desktop/`. Сначала установите [всё необходимое для Tauri 2](https://v2.tauri.app/start/prerequisites/).
+
+Тесты хранения на JavaScript:
+
+```sh
+node --test tests/*.test.cjs
+```
+
+Тесты хранения на Rust:
+
+```sh
+cargo test --manifest-path src-tauri/Cargo.toml
+```
+
+Сборка для Windows:
+
+```sh
+npx --yes --package '@tauri-apps/cli@2' -- tauri build --bundles nsis
+```
+
+Сборка для macOS (сначала добавляются обе платформы Rust и создаётся иконка):
+
+```sh
+rustup target add aarch64-apple-darwin x86_64-apple-darwin
+npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/macos
+npx --yes --package '@tauri-apps/cli@2' -- tauri build --target universal-apple-darwin --bundles dmg
+```
+
+Вместо этого DMG можно собрать в GitHub Actions: запустите вручную workflow для macOS, когда он появится в основной ветке.
