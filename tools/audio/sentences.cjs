@@ -16,12 +16,17 @@ function sentences() {
   const from = page.indexOf('const SETS = [');
   const sets = vm.runInNewContext(page.slice(from, page.indexOf('\n];', from) + 3) + 'SETS');
   const tasks = vm.runInNewContext(read('desktop/ui/przyimki.js') + '\nprepositionTasks');
-  const {text} = vm.runInNewContext(read('audio/audio.js') + '\nsentenceAudio');
+  const {text, form} = vm.runInNewContext(read('audio/audio.js') + '\nsentenceAudio');
+  const cut = (a, b) => { const i = page.indexOf(a); return page.slice(i, page.indexOf(b, i) + b.length); };
+  const verbs = vm.runInNewContext(cut('const sie = ', '\n') + cut('const A = ', '\n];') + 'VERBS');
+  const ascii = s => s.replaceAll('ł', 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll(' ', '-');
   const two = n => String(n).padStart(2, '0');
+  const seen = new Set();
   return [
     ...sets.flatMap(s => s.items.map(([t,, a], i) => ({id: `${s.id}-${two(i + 1)}`, text: text(t, a.split(' / '))}))),
     ...tasks.map((q, i) => ({id: `P${two((i >> 1) + 1)}-${i % 2 + 1}`, text: text(q.sentence, [q.answer], '_')})),
-  ];
+    ...verbs.flatMap(v => v.f.map((f, p) => ({id: `F-${ascii(v.inf)}-${p + 1}`, text: form(p, f)}))),
+  ].filter(s => !seen.has(s.text) && seen.add(s.text)); // одинаковый текст озвучиваем один раз
 }
 
 const quote = s => /[",]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;

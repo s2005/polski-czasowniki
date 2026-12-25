@@ -78,6 +78,8 @@ input.ans.bad{border-color:var(--bad);background:var(--bad-soft)}
 .fb .ink{color:var(--ink)}
 .listen{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-left:8px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);vertical-align:middle;cursor:pointer}
 .listen.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+table.conj td.play{width:52px;padding:3px 0;text-align:right}
+.play .listen{width:38px;height:38px;margin:0}
 .listen.err{border-color:var(--bad);color:var(--bad)}
 table.conj{border-collapse:collapse;width:100%;margin-top:10px;font-size:.98rem}
 table.conj td{padding:6px 8px;border-top:1px solid var(--line)}
@@ -236,7 +238,7 @@ details summary span{color:var(--muted);font-weight:400}
 
 <!-- ============ SCIAGA ============ -->
 <section id="v-sciaga" class="view"><div id="ref"></div>
-  <p class="muted" style="font-size:.85rem;margin:14px 2px">Озвучка предложений: синтетический голос <a href="https://huggingface.co/lion-ai/wilga-1.5">Wilga 1.5</a> (lion-ai), <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+  <p class="muted" style="font-size:.85rem;margin:14px 2px">Озвучка: синтетический голос <a href="https://huggingface.co/lion-ai/wilga-1.5">Wilga 1.5</a> (lion-ai), <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
 </section>
 
 </div>
@@ -1034,7 +1036,7 @@ const R=store.get('plc-ref',{sec:'how',verb:{}});
 function lcp(a){let x=a[0];for(const y of a)while(!y.startsWith(x))x=x.slice(0,-1);return x}
 function refTable(v){
   const stem=lcp(v.f);
-  return '<table class="conj">'+v.f.map((f,i)=>`<tr><td>${P[i]}</td><td>${stem?esc(stem)+'<span class="end">'+esc(f.slice(stem.length))+'</span>':esc(f)}</td></tr>`).join('')+'</table>';
+  return '<table class="conj">'+v.f.map((f,i)=>`<tr><td>${P[i]}</td><td>${stem?esc(stem)+'<span class="end">'+esc(f.slice(stem.length))+'</span>':esc(f)}</td>${AUDIO?'<td class="play"><span class="audio-slot"></span></td>':''}</tr>`).join('')+'</table>';
 }
 function renderRef(){
   const secs=[['how','Как выбрать'],...Object.entries(G).map(([k,g])=>[k,g.name.split(' (')[0]])];
@@ -1054,6 +1056,11 @@ function renderRef(){
       <div style="margin-top:14px"><h3>${esc(cur.inf)} <span class="muted" style="font-weight:400">— ${esc(cur.ru)}</span></h3>${refTable(cur)}</div>`;
   }
   $('#ref').innerHTML=`<div class="card"><p class="label">Раздел</p><div class="chips" id="refSecs">${secs.map(([k,t])=>`<button class="chip ${R.sec===k?'on':''}" data-r="${k}">${esc(t)}</button>`).join('')}</div></div><div class="card">${body}</div>`;
+  if(AUDIO){
+    sentenceAudio.stop();
+    const v=V[$('#refVerbs .on')?.dataset.v];
+    $('#ref').querySelectorAll('.audio-slot').forEach((s,p)=>sentenceAudio.mount(s,sentenceAudio.form(p,v.f[p]),`Послушать: ${P[p]} ${v.f[p]}`));
+  }
 }
 $('#ref').addEventListener('click',e=>{
   const b=e.target.closest('.chip');if(!b)return;

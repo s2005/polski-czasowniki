@@ -964,5 +964,3148 @@
   "voice": "marta",
   "speed": 1.0,
   "seed": 0
+ },
+ "F-ladowac-1": {
+  "text": "Ja ląduję.",
+  "file": "F-ladowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-ladowac-2": {
+  "text": "Ty lądujesz.",
+  "file": "F-ladowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ladowac-3": {
+  "text": "On ląduje.",
+  "file": "F-ladowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ladowac-4": {
+  "text": "My lądujemy.",
+  "file": "F-ladowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ladowac-5": {
+  "text": "Wy lądujecie.",
+  "file": "F-ladowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ladowac-6": {
+  "text": "Oni lądują.",
+  "file": "F-ladowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-parkowac-1": {
+  "text": "Ja parkuję.",
+  "file": "F-parkowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-parkowac-2": {
+  "text": "Ty parkujesz.",
+  "file": "F-parkowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-parkowac-3": {
+  "text": "On parkuje.",
+  "file": "F-parkowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-parkowac-4": {
+  "text": "My parkujemy.",
+  "file": "F-parkowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-parkowac-5": {
+  "text": "Wy parkujecie.",
+  "file": "F-parkowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-parkowac-6": {
+  "text": "Oni parkują.",
+  "file": "F-parkowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-studiowac-1": {
+  "text": "Ja studiuję.",
+  "file": "F-studiowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-studiowac-2": {
+  "text": "Ty studiujesz.",
+  "file": "F-studiowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-studiowac-3": {
+  "text": "On studiuje.",
+  "file": "F-studiowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-studiowac-4": {
+  "text": "My studiujemy.",
+  "file": "F-studiowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-studiowac-5": {
+  "text": "Wy studiujecie.",
+  "file": "F-studiowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-studiowac-6": {
+  "text": "Oni studiują.",
+  "file": "F-studiowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-pracowac-1": {
+  "text": "Ja pracuję.",
+  "file": "F-pracowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pracowac-2": {
+  "text": "Ty pracujesz.",
+  "file": "F-pracowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pracowac-3": {
+  "text": "On pracuje.",
+  "file": "F-pracowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pracowac-4": {
+  "text": "My pracujemy.",
+  "file": "F-pracowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pracowac-5": {
+  "text": "Wy pracujecie.",
+  "file": "F-pracowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pracowac-6": {
+  "text": "Oni pracują.",
+  "file": "F-pracowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-surfowac-1": {
+  "text": "Ja surfuję.",
+  "file": "F-surfowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-surfowac-2": {
+  "text": "Ty surfujesz.",
+  "file": "F-surfowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-surfowac-3": {
+  "text": "On surfuje.",
+  "file": "F-surfowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-surfowac-4": {
+  "text": "My surfujemy.",
+  "file": "F-surfowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-surfowac-5": {
+  "text": "Wy surfujecie.",
+  "file": "F-surfowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-surfowac-6": {
+  "text": "Oni surfują.",
+  "file": "F-surfowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mailowac-1": {
+  "text": "Ja mailuję.",
+  "file": "F-mailowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-mailowac-2": {
+  "text": "Ty mailujesz.",
+  "file": "F-mailowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mailowac-3": {
+  "text": "On mailuje.",
+  "file": "F-mailowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-mailowac-4": {
+  "text": "My mailujemy.",
+  "file": "F-mailowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-mailowac-5": {
+  "text": "Wy mailujecie.",
+  "file": "F-mailowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mailowac-6": {
+  "text": "Oni mailują.",
+  "file": "F-mailowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-interesowac-sie-1": {
+  "text": "Ja interesuję się.",
+  "file": "F-interesowac-sie-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-interesowac-sie-2": {
+  "text": "Ty interesujesz się.",
+  "file": "F-interesowac-sie-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-interesowac-sie-3": {
+  "text": "On interesuje się.",
+  "file": "F-interesowac-sie-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-interesowac-sie-4": {
+  "text": "My interesujemy się.",
+  "file": "F-interesowac-sie-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-interesowac-sie-5": {
+  "text": "Wy interesujecie się.",
+  "file": "F-interesowac-sie-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-interesowac-sie-6": {
+  "text": "Oni interesują się.",
+  "file": "F-interesowac-sie-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kupowac-1": {
+  "text": "Ja kupuję.",
+  "file": "F-kupowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kupowac-2": {
+  "text": "Ty kupujesz.",
+  "file": "F-kupowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kupowac-3": {
+  "text": "On kupuje.",
+  "file": "F-kupowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kupowac-4": {
+  "text": "My kupujemy.",
+  "file": "F-kupowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kupowac-5": {
+  "text": "Wy kupujecie.",
+  "file": "F-kupowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kupowac-6": {
+  "text": "Oni kupują.",
+  "file": "F-kupowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-gotowac-1": {
+  "text": "Ja gotuję.",
+  "file": "F-gotowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-gotowac-2": {
+  "text": "Ty gotujesz.",
+  "file": "F-gotowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-gotowac-3": {
+  "text": "On gotuje.",
+  "file": "F-gotowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-gotowac-4": {
+  "text": "My gotujemy.",
+  "file": "F-gotowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-gotowac-5": {
+  "text": "Wy gotujecie.",
+  "file": "F-gotowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-gotowac-6": {
+  "text": "Oni gotują.",
+  "file": "F-gotowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-malowac-1": {
+  "text": "Ja maluję.",
+  "file": "F-malowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-malowac-2": {
+  "text": "Ty malujesz.",
+  "file": "F-malowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-malowac-3": {
+  "text": "On maluje.",
+  "file": "F-malowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-malowac-4": {
+  "text": "My malujemy.",
+  "file": "F-malowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-malowac-5": {
+  "text": "Wy malujecie.",
+  "file": "F-malowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-malowac-6": {
+  "text": "Oni malują.",
+  "file": "F-malowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dziekowac-1": {
+  "text": "Ja dziękuję.",
+  "file": "F-dziekowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dziekowac-2": {
+  "text": "Ty dziękujesz.",
+  "file": "F-dziekowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dziekowac-3": {
+  "text": "On dziękuje.",
+  "file": "F-dziekowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dziekowac-4": {
+  "text": "My dziękujemy.",
+  "file": "F-dziekowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dziekowac-5": {
+  "text": "Wy dziękujecie.",
+  "file": "F-dziekowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dziekowac-6": {
+  "text": "Oni dziękują.",
+  "file": "F-dziekowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-podrozowac-1": {
+  "text": "Ja podróżuję.",
+  "file": "F-podrozowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-podrozowac-2": {
+  "text": "Ty podróżujesz.",
+  "file": "F-podrozowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-podrozowac-3": {
+  "text": "On podróżuje.",
+  "file": "F-podrozowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-podrozowac-4": {
+  "text": "My podróżujemy.",
+  "file": "F-podrozowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-podrozowac-5": {
+  "text": "Wy podróżujecie.",
+  "file": "F-podrozowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-podrozowac-6": {
+  "text": "Oni podróżują.",
+  "file": "F-podrozowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rysowac-1": {
+  "text": "Ja rysuję.",
+  "file": "F-rysowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-rysowac-2": {
+  "text": "Ty rysujesz.",
+  "file": "F-rysowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-rysowac-3": {
+  "text": "On rysuje.",
+  "file": "F-rysowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rysowac-4": {
+  "text": "My rysujemy.",
+  "file": "F-rysowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rysowac-5": {
+  "text": "Wy rysujecie.",
+  "file": "F-rysowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-rysowac-6": {
+  "text": "Oni rysują.",
+  "file": "F-rysowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-planowac-1": {
+  "text": "Ja planuję.",
+  "file": "F-planowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-planowac-2": {
+  "text": "Ty planujesz.",
+  "file": "F-planowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-planowac-3": {
+  "text": "On planuje.",
+  "file": "F-planowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-planowac-4": {
+  "text": "My planujemy.",
+  "file": "F-planowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-planowac-5": {
+  "text": "Wy planujecie.",
+  "file": "F-planowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-planowac-6": {
+  "text": "Oni planują.",
+  "file": "F-planowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-potrzebowac-1": {
+  "text": "Ja potrzebuję.",
+  "file": "F-potrzebowac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-potrzebowac-2": {
+  "text": "Ty potrzebujesz.",
+  "file": "F-potrzebowac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-potrzebowac-3": {
+  "text": "On potrzebuje.",
+  "file": "F-potrzebowac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-potrzebowac-4": {
+  "text": "My potrzebujemy.",
+  "file": "F-potrzebowac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-potrzebowac-5": {
+  "text": "Wy potrzebujecie.",
+  "file": "F-potrzebowac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-potrzebowac-6": {
+  "text": "Oni potrzebują.",
+  "file": "F-potrzebowac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czytac-1": {
+  "text": "Ja czytam.",
+  "file": "F-czytac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czytac-2": {
+  "text": "Ty czytasz.",
+  "file": "F-czytac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czytac-3": {
+  "text": "On czyta.",
+  "file": "F-czytac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czytac-4": {
+  "text": "My czytamy.",
+  "file": "F-czytac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czytac-5": {
+  "text": "Wy czytacie.",
+  "file": "F-czytac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czytac-6": {
+  "text": "Oni czytają.",
+  "file": "F-czytac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-plywac-1": {
+  "text": "Ja pływam.",
+  "file": "F-plywac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-plywac-2": {
+  "text": "Ty pływasz.",
+  "file": "F-plywac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-plywac-4": {
+  "text": "My pływamy.",
+  "file": "F-plywac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-plywac-5": {
+  "text": "Wy pływacie.",
+  "file": "F-plywac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-plywac-6": {
+  "text": "Oni pływają.",
+  "file": "F-plywac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sluchac-1": {
+  "text": "Ja słucham.",
+  "file": "F-sluchac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sluchac-2": {
+  "text": "Ty słuchasz.",
+  "file": "F-sluchac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sluchac-3": {
+  "text": "On słucha.",
+  "file": "F-sluchac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sluchac-4": {
+  "text": "My słuchamy.",
+  "file": "F-sluchac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sluchac-5": {
+  "text": "Wy słuchacie.",
+  "file": "F-sluchac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sluchac-6": {
+  "text": "Oni słuchają.",
+  "file": "F-sluchac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spiewac-1": {
+  "text": "Ja śpiewam.",
+  "file": "F-spiewac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spiewac-2": {
+  "text": "Ty śpiewasz.",
+  "file": "F-spiewac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spiewac-3": {
+  "text": "On śpiewa.",
+  "file": "F-spiewac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-spiewac-4": {
+  "text": "My śpiewamy.",
+  "file": "F-spiewac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spiewac-5": {
+  "text": "Wy śpiewacie.",
+  "file": "F-spiewac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spiewac-6": {
+  "text": "Oni śpiewają.",
+  "file": "F-spiewac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-biegac-1": {
+  "text": "Ja biegam.",
+  "file": "F-biegac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-biegac-2": {
+  "text": "Ty biegasz.",
+  "file": "F-biegac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-biegac-3": {
+  "text": "On biega.",
+  "file": "F-biegac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-biegac-4": {
+  "text": "My biegamy.",
+  "file": "F-biegac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-biegac-5": {
+  "text": "Wy biegacie.",
+  "file": "F-biegac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-biegac-6": {
+  "text": "Oni biegają.",
+  "file": "F-biegac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-grac-1": {
+  "text": "Ja gram.",
+  "file": "F-grac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-grac-2": {
+  "text": "Ty grasz.",
+  "file": "F-grac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-grac-3": {
+  "text": "On gra.",
+  "file": "F-grac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-grac-4": {
+  "text": "My gramy.",
+  "file": "F-grac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-grac-5": {
+  "text": "Wy gracie.",
+  "file": "F-grac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-grac-6": {
+  "text": "Oni grają.",
+  "file": "F-grac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ogladac-1": {
+  "text": "Ja oglądam.",
+  "file": "F-ogladac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ogladac-2": {
+  "text": "Ty oglądasz.",
+  "file": "F-ogladac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ogladac-3": {
+  "text": "On ogląda.",
+  "file": "F-ogladac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ogladac-4": {
+  "text": "My oglądamy.",
+  "file": "F-ogladac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-ogladac-5": {
+  "text": "Wy oglądacie.",
+  "file": "F-ogladac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-ogladac-6": {
+  "text": "Oni oglądają.",
+  "file": "F-ogladac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mieszkac-1": {
+  "text": "Ja mieszkam.",
+  "file": "F-mieszkac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mieszkac-2": {
+  "text": "Ty mieszkasz.",
+  "file": "F-mieszkac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mieszkac-3": {
+  "text": "On mieszka.",
+  "file": "F-mieszkac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mieszkac-4": {
+  "text": "My mieszkamy.",
+  "file": "F-mieszkac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mieszkac-5": {
+  "text": "Wy mieszkacie.",
+  "file": "F-mieszkac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mieszkac-6": {
+  "text": "Oni mieszkają.",
+  "file": "F-mieszkac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-znac-1": {
+  "text": "Ja znam.",
+  "file": "F-znac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-znac-2": {
+  "text": "Ty znasz.",
+  "file": "F-znac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-znac-3": {
+  "text": "On zna.",
+  "file": "F-znac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-znac-4": {
+  "text": "My znamy.",
+  "file": "F-znac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-znac-5": {
+  "text": "Wy znacie.",
+  "file": "F-znac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-znac-6": {
+  "text": "Oni znają.",
+  "file": "F-znac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-przepraszac-1": {
+  "text": "Ja przepraszam.",
+  "file": "F-przepraszac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-przepraszac-2": {
+  "text": "Ty przepraszasz.",
+  "file": "F-przepraszac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-przepraszac-3": {
+  "text": "On przeprasza.",
+  "file": "F-przepraszac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-przepraszac-4": {
+  "text": "My przepraszamy.",
+  "file": "F-przepraszac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-przepraszac-5": {
+  "text": "Wy przepraszacie.",
+  "file": "F-przepraszac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-przepraszac-6": {
+  "text": "Oni przepraszają.",
+  "file": "F-przepraszac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pytac-1": {
+  "text": "Ja pytam.",
+  "file": "F-pytac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pytac-2": {
+  "text": "Ty pytasz.",
+  "file": "F-pytac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pytac-3": {
+  "text": "On pyta.",
+  "file": "F-pytac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pytac-4": {
+  "text": "My pytamy.",
+  "file": "F-pytac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pytac-5": {
+  "text": "Wy pytacie.",
+  "file": "F-pytac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pytac-6": {
+  "text": "Oni pytają.",
+  "file": "F-pytac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czekac-1": {
+  "text": "Ja czekam.",
+  "file": "F-czekac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czekac-2": {
+  "text": "Ty czekasz.",
+  "file": "F-czekac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czekac-3": {
+  "text": "On czeka.",
+  "file": "F-czekac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czekac-4": {
+  "text": "My czekamy.",
+  "file": "F-czekac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czekac-5": {
+  "text": "Wy czekacie.",
+  "file": "F-czekac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-czekac-6": {
+  "text": "Oni czekają.",
+  "file": "F-czekac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kochac-1": {
+  "text": "Ja kocham.",
+  "file": "F-kochac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kochac-2": {
+  "text": "Ty kochasz.",
+  "file": "F-kochac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kochac-3": {
+  "text": "On kocha.",
+  "file": "F-kochac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "F-kochac-4": {
+  "text": "My kochamy.",
+  "file": "F-kochac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kochac-5": {
+  "text": "Wy kochacie.",
+  "file": "F-kochac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-kochac-6": {
+  "text": "Oni kochają.",
+  "file": "F-kochac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-szukac-1": {
+  "text": "Ja szukam.",
+  "file": "F-szukac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-szukac-2": {
+  "text": "Ty szukasz.",
+  "file": "F-szukac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-szukac-3": {
+  "text": "On szuka.",
+  "file": "F-szukac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-szukac-4": {
+  "text": "My szukamy.",
+  "file": "F-szukac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-szukac-5": {
+  "text": "Wy szukacie.",
+  "file": "F-szukac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-szukac-6": {
+  "text": "Oni szukają.",
+  "file": "F-szukac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wracac-1": {
+  "text": "Ja wracam.",
+  "file": "F-wracac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wracac-2": {
+  "text": "Ty wracasz.",
+  "file": "F-wracac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wracac-3": {
+  "text": "On wraca.",
+  "file": "F-wracac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wracac-4": {
+  "text": "My wracamy.",
+  "file": "F-wracac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wracac-5": {
+  "text": "Wy wracacie.",
+  "file": "F-wracac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wracac-6": {
+  "text": "Oni wracają.",
+  "file": "F-wracac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pamietac-1": {
+  "text": "Ja pamiętam.",
+  "file": "F-pamietac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pamietac-2": {
+  "text": "Ty pamiętasz.",
+  "file": "F-pamietac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pamietac-3": {
+  "text": "On pamięta.",
+  "file": "F-pamietac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pamietac-4": {
+  "text": "My pamiętamy.",
+  "file": "F-pamietac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pamietac-5": {
+  "text": "Wy pamiętacie.",
+  "file": "F-pamietac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pamietac-6": {
+  "text": "Oni pamiętają.",
+  "file": "F-pamietac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zamykac-1": {
+  "text": "Ja zamykam.",
+  "file": "F-zamykac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zamykac-2": {
+  "text": "Ty zamykasz.",
+  "file": "F-zamykac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zamykac-3": {
+  "text": "On zamyka.",
+  "file": "F-zamykac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zamykac-4": {
+  "text": "My zamykamy.",
+  "file": "F-zamykac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zamykac-5": {
+  "text": "Wy zamykacie.",
+  "file": "F-zamykac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zamykac-6": {
+  "text": "Oni zamykają.",
+  "file": "F-zamykac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-otwierac-1": {
+  "text": "Ja otwieram.",
+  "file": "F-otwierac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-otwierac-2": {
+  "text": "Ty otwierasz.",
+  "file": "F-otwierac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-otwierac-3": {
+  "text": "On otwiera.",
+  "file": "F-otwierac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-otwierac-4": {
+  "text": "My otwieramy.",
+  "file": "F-otwierac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-otwierac-5": {
+  "text": "Wy otwieracie.",
+  "file": "F-otwierac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-otwierac-6": {
+  "text": "Oni otwierają.",
+  "file": "F-otwierac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-odpoczywac-1": {
+  "text": "Ja odpoczywam.",
+  "file": "F-odpoczywac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-odpoczywac-2": {
+  "text": "Ty odpoczywasz.",
+  "file": "F-odpoczywac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-odpoczywac-3": {
+  "text": "On odpoczywa.",
+  "file": "F-odpoczywac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-odpoczywac-4": {
+  "text": "My odpoczywamy.",
+  "file": "F-odpoczywac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-odpoczywac-5": {
+  "text": "Wy odpoczywacie.",
+  "file": "F-odpoczywac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-odpoczywac-6": {
+  "text": "Oni odpoczywają.",
+  "file": "F-odpoczywac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zwiedzac-1": {
+  "text": "Ja zwiedzam.",
+  "file": "F-zwiedzac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "F-zwiedzac-2": {
+  "text": "Ty zwiedzasz.",
+  "file": "F-zwiedzac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zwiedzac-3": {
+  "text": "On zwiedza.",
+  "file": "F-zwiedzac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zwiedzac-4": {
+  "text": "My zwiedzamy.",
+  "file": "F-zwiedzac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zwiedzac-5": {
+  "text": "Wy zwiedzacie.",
+  "file": "F-zwiedzac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zwiedzac-6": {
+  "text": "Oni zwiedzają.",
+  "file": "F-zwiedzac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-nazywac-sie-1": {
+  "text": "Ja nazywam się.",
+  "file": "F-nazywac-sie-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-nazywac-sie-2": {
+  "text": "Ty nazywasz się.",
+  "file": "F-nazywac-sie-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-nazywac-sie-3": {
+  "text": "On nazywa się.",
+  "file": "F-nazywac-sie-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-nazywac-sie-4": {
+  "text": "My nazywamy się.",
+  "file": "F-nazywac-sie-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-nazywac-sie-5": {
+  "text": "Wy nazywacie się.",
+  "file": "F-nazywac-sie-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-nazywac-sie-6": {
+  "text": "Oni nazywają się.",
+  "file": "F-nazywac-sie-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lubic-1": {
+  "text": "Ja lubię.",
+  "file": "F-lubic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-lubic-2": {
+  "text": "Ty lubisz.",
+  "file": "F-lubic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lubic-3": {
+  "text": "On lubi.",
+  "file": "F-lubic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lubic-4": {
+  "text": "My lubimy.",
+  "file": "F-lubic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lubic-5": {
+  "text": "Wy lubicie.",
+  "file": "F-lubic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lubic-6": {
+  "text": "Oni lubią.",
+  "file": "F-lubic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mowic-1": {
+  "text": "Ja mówię.",
+  "file": "F-mowic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mowic-2": {
+  "text": "Ty mówisz.",
+  "file": "F-mowic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mowic-3": {
+  "text": "On mówi.",
+  "file": "F-mowic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mowic-4": {
+  "text": "My mówimy.",
+  "file": "F-mowic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mowic-5": {
+  "text": "Wy mówicie.",
+  "file": "F-mowic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-mowic-6": {
+  "text": "Oni mówią.",
+  "file": "F-mowic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-robic-1": {
+  "text": "Ja robię.",
+  "file": "F-robic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-robic-2": {
+  "text": "Ty robisz.",
+  "file": "F-robic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-robic-3": {
+  "text": "On robi.",
+  "file": "F-robic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-robic-4": {
+  "text": "My robimy.",
+  "file": "F-robic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-robic-5": {
+  "text": "Wy robicie.",
+  "file": "F-robic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-robic-6": {
+  "text": "Oni robią.",
+  "file": "F-robic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chodzic-1": {
+  "text": "Ja chodzę.",
+  "file": "F-chodzic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chodzic-2": {
+  "text": "Ty chodzisz.",
+  "file": "F-chodzic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chodzic-3": {
+  "text": "On chodzi.",
+  "file": "F-chodzic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chodzic-4": {
+  "text": "My chodzimy.",
+  "file": "F-chodzic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chodzic-5": {
+  "text": "Wy chodzicie.",
+  "file": "F-chodzic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chodzic-6": {
+  "text": "Oni chodzą.",
+  "file": "F-chodzic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-uczyc-sie-1": {
+  "text": "Ja uczę się.",
+  "file": "F-uczyc-sie-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-uczyc-sie-2": {
+  "text": "Ty uczysz się.",
+  "file": "F-uczyc-sie-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-uczyc-sie-3": {
+  "text": "On uczy się.",
+  "file": "F-uczyc-sie-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-uczyc-sie-4": {
+  "text": "My uczymy się.",
+  "file": "F-uczyc-sie-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-uczyc-sie-5": {
+  "text": "Wy uczycie się.",
+  "file": "F-uczyc-sie-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-uczyc-sie-6": {
+  "text": "Oni uczą się.",
+  "file": "F-uczyc-sie-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-tanczyc-1": {
+  "text": "Ja tańczę.",
+  "file": "F-tanczyc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-tanczyc-2": {
+  "text": "Ty tańczysz.",
+  "file": "F-tanczyc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-tanczyc-3": {
+  "text": "On tańczy.",
+  "file": "F-tanczyc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-tanczyc-4": {
+  "text": "My tańczymy.",
+  "file": "F-tanczyc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-tanczyc-5": {
+  "text": "Wy tańczycie.",
+  "file": "F-tanczyc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-tanczyc-6": {
+  "text": "Oni tańczą.",
+  "file": "F-tanczyc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-wolec-1": {
+  "text": "Ja wolę.",
+  "file": "F-wolec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wolec-2": {
+  "text": "Ty wolisz.",
+  "file": "F-wolec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wolec-3": {
+  "text": "On woli.",
+  "file": "F-wolec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wolec-4": {
+  "text": "My wolimy.",
+  "file": "F-wolec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wolec-5": {
+  "text": "Wy wolicie.",
+  "file": "F-wolec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wolec-6": {
+  "text": "Oni wolą.",
+  "file": "F-wolec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myslec-1": {
+  "text": "Ja myślę.",
+  "file": "F-myslec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-myslec-2": {
+  "text": "Ty myślisz.",
+  "file": "F-myslec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myslec-3": {
+  "text": "On myśli.",
+  "file": "F-myslec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myslec-4": {
+  "text": "My myślimy.",
+  "file": "F-myslec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-myslec-5": {
+  "text": "Wy myślicie.",
+  "file": "F-myslec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "F-myslec-6": {
+  "text": "Oni myślą.",
+  "file": "F-myslec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-widziec-1": {
+  "text": "Ja widzę.",
+  "file": "F-widziec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-widziec-2": {
+  "text": "Ty widzisz.",
+  "file": "F-widziec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-widziec-3": {
+  "text": "On widzi.",
+  "file": "F-widziec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-widziec-4": {
+  "text": "My widzimy.",
+  "file": "F-widziec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-widziec-5": {
+  "text": "Wy widzicie.",
+  "file": "F-widziec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-widziec-6": {
+  "text": "Oni widzą.",
+  "file": "F-widziec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-slyszec-1": {
+  "text": "Ja słyszę.",
+  "file": "F-slyszec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-slyszec-2": {
+  "text": "Ty słyszysz.",
+  "file": "F-slyszec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-slyszec-3": {
+  "text": "On słyszy.",
+  "file": "F-slyszec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-slyszec-4": {
+  "text": "My słyszymy.",
+  "file": "F-slyszec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-slyszec-5": {
+  "text": "Wy słyszycie.",
+  "file": "F-slyszec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-slyszec-6": {
+  "text": "Oni słyszą.",
+  "file": "F-slyszec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-musiec-1": {
+  "text": "Ja muszę.",
+  "file": "F-musiec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-musiec-2": {
+  "text": "Ty musisz.",
+  "file": "F-musiec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-musiec-3": {
+  "text": "On musi.",
+  "file": "F-musiec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-musiec-4": {
+  "text": "My musimy.",
+  "file": "F-musiec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-musiec-5": {
+  "text": "Wy musicie.",
+  "file": "F-musiec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-musiec-6": {
+  "text": "Oni muszą.",
+  "file": "F-musiec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-placic-1": {
+  "text": "Ja płacę.",
+  "file": "F-placic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-placic-2": {
+  "text": "Ty płacisz.",
+  "file": "F-placic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-placic-3": {
+  "text": "On płaci.",
+  "file": "F-placic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-placic-4": {
+  "text": "My płacimy.",
+  "file": "F-placic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-placic-5": {
+  "text": "Wy płacicie.",
+  "file": "F-placic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-placic-6": {
+  "text": "Oni płacą.",
+  "file": "F-placic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-prosic-1": {
+  "text": "Ja proszę.",
+  "file": "F-prosic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-prosic-2": {
+  "text": "Ty prosisz.",
+  "file": "F-prosic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-prosic-3": {
+  "text": "On prosi.",
+  "file": "F-prosic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-prosic-4": {
+  "text": "My prosimy.",
+  "file": "F-prosic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-prosic-5": {
+  "text": "Wy prosicie.",
+  "file": "F-prosic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-prosic-6": {
+  "text": "Oni proszą.",
+  "file": "F-prosic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-konczyc-1": {
+  "text": "Ja kończę.",
+  "file": "F-konczyc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-konczyc-2": {
+  "text": "Ty kończysz.",
+  "file": "F-konczyc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-konczyc-3": {
+  "text": "On kończy.",
+  "file": "F-konczyc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-konczyc-4": {
+  "text": "My kończymy.",
+  "file": "F-konczyc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-konczyc-5": {
+  "text": "Wy kończycie.",
+  "file": "F-konczyc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-konczyc-6": {
+  "text": "Oni kończą.",
+  "file": "F-konczyc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dzwonic-1": {
+  "text": "Ja dzwonię.",
+  "file": "F-dzwonic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dzwonic-2": {
+  "text": "Ty dzwonisz.",
+  "file": "F-dzwonic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dzwonic-3": {
+  "text": "On dzwoni.",
+  "file": "F-dzwonic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dzwonic-4": {
+  "text": "My dzwonimy.",
+  "file": "F-dzwonic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dzwonic-5": {
+  "text": "Wy dzwonicie.",
+  "file": "F-dzwonic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dzwonic-6": {
+  "text": "Oni dzwonią.",
+  "file": "F-dzwonic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-palic-1": {
+  "text": "Ja palę.",
+  "file": "F-palic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-palic-2": {
+  "text": "Ty palisz.",
+  "file": "F-palic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-palic-3": {
+  "text": "On pali.",
+  "file": "F-palic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-palic-4": {
+  "text": "My palimy.",
+  "file": "F-palic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-palic-5": {
+  "text": "Wy palicie.",
+  "file": "F-palic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-palic-6": {
+  "text": "Oni palą.",
+  "file": "F-palic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-jezdzic-1": {
+  "text": "Ja jeżdżę.",
+  "file": "F-jezdzic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jezdzic-2": {
+  "text": "Ty jeździsz.",
+  "file": "F-jezdzic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jezdzic-3": {
+  "text": "On jeździ.",
+  "file": "F-jezdzic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jezdzic-4": {
+  "text": "My jeździmy.",
+  "file": "F-jezdzic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jezdzic-5": {
+  "text": "Wy jeździcie.",
+  "file": "F-jezdzic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jezdzic-6": {
+  "text": "Oni jeżdżą.",
+  "file": "F-jezdzic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wierzyc-1": {
+  "text": "Ja wierzę.",
+  "file": "F-wierzyc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wierzyc-2": {
+  "text": "Ty wierzysz.",
+  "file": "F-wierzyc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wierzyc-3": {
+  "text": "On wierzy.",
+  "file": "F-wierzyc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wierzyc-4": {
+  "text": "My wierzymy.",
+  "file": "F-wierzyc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wierzyc-5": {
+  "text": "Wy wierzycie.",
+  "file": "F-wierzyc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wierzyc-6": {
+  "text": "Oni wierzą.",
+  "file": "F-wierzyc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spac-1": {
+  "text": "Ja śpię.",
+  "file": "F-spac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spac-2": {
+  "text": "Ty śpisz.",
+  "file": "F-spac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spac-3": {
+  "text": "On śpi.",
+  "file": "F-spac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spac-4": {
+  "text": "My śpimy.",
+  "file": "F-spac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-spac-5": {
+  "text": "Wy śpicie.",
+  "file": "F-spac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-spac-6": {
+  "text": "Oni śpią.",
+  "file": "F-spac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lezec-1": {
+  "text": "Ja leżę.",
+  "file": "F-lezec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lezec-2": {
+  "text": "Ty leżysz.",
+  "file": "F-lezec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lezec-3": {
+  "text": "On leży.",
+  "file": "F-lezec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-lezec-4": {
+  "text": "My leżymy.",
+  "file": "F-lezec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lezec-5": {
+  "text": "Wy leżycie.",
+  "file": "F-lezec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-lezec-6": {
+  "text": "Oni leżą.",
+  "file": "F-lezec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-siedziec-1": {
+  "text": "Ja siedzę.",
+  "file": "F-siedziec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-siedziec-2": {
+  "text": "Ty siedzisz.",
+  "file": "F-siedziec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-siedziec-3": {
+  "text": "On siedzi.",
+  "file": "F-siedziec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-siedziec-4": {
+  "text": "My siedzimy.",
+  "file": "F-siedziec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-siedziec-5": {
+  "text": "Wy siedzicie.",
+  "file": "F-siedziec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-siedziec-6": {
+  "text": "Oni siedzą.",
+  "file": "F-siedziec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pisac-1": {
+  "text": "Ja piszę.",
+  "file": "F-pisac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pisac-2": {
+  "text": "Ty piszesz.",
+  "file": "F-pisac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pisac-3": {
+  "text": "On pisze.",
+  "file": "F-pisac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pisac-4": {
+  "text": "My piszemy.",
+  "file": "F-pisac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pisac-5": {
+  "text": "Wy piszecie.",
+  "file": "F-pisac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pisac-6": {
+  "text": "Oni piszą.",
+  "file": "F-pisac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-moc-1": {
+  "text": "Ja mogę.",
+  "file": "F-moc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-moc-2": {
+  "text": "Ty możesz.",
+  "file": "F-moc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-moc-3": {
+  "text": "On może.",
+  "file": "F-moc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-moc-4": {
+  "text": "My możemy.",
+  "file": "F-moc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-moc-5": {
+  "text": "Wy możecie.",
+  "file": "F-moc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-moc-6": {
+  "text": "Oni mogą.",
+  "file": "F-moc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chciec-1": {
+  "text": "Ja chcę.",
+  "file": "F-chciec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chciec-2": {
+  "text": "Ty chcesz.",
+  "file": "F-chciec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chciec-3": {
+  "text": "On chce.",
+  "file": "F-chciec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chciec-4": {
+  "text": "My chcemy.",
+  "file": "F-chciec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chciec-5": {
+  "text": "Wy chcecie.",
+  "file": "F-chciec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-chciec-6": {
+  "text": "Oni chcą.",
+  "file": "F-chciec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-isc-1": {
+  "text": "Ja idę.",
+  "file": "F-isc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-isc-2": {
+  "text": "Ty idziesz.",
+  "file": "F-isc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-isc-3": {
+  "text": "On idzie.",
+  "file": "F-isc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-isc-4": {
+  "text": "My idziemy.",
+  "file": "F-isc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-isc-5": {
+  "text": "Wy idziecie.",
+  "file": "F-isc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-isc-6": {
+  "text": "Oni idą.",
+  "file": "F-isc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jechac-1": {
+  "text": "Ja jadę.",
+  "file": "F-jechac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jechac-2": {
+  "text": "Ty jedziesz.",
+  "file": "F-jechac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jechac-3": {
+  "text": "On jedzie.",
+  "file": "F-jechac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jechac-4": {
+  "text": "My jedziemy.",
+  "file": "F-jechac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-jechac-5": {
+  "text": "Wy jedziecie.",
+  "file": "F-jechac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jechac-6": {
+  "text": "Oni jadą.",
+  "file": "F-jechac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-brac-1": {
+  "text": "Ja biorę.",
+  "file": "F-brac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-brac-2": {
+  "text": "Ty bierzesz.",
+  "file": "F-brac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-brac-3": {
+  "text": "On bierze.",
+  "file": "F-brac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-brac-4": {
+  "text": "My bierzemy.",
+  "file": "F-brac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-brac-5": {
+  "text": "Wy bierzecie.",
+  "file": "F-brac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-brac-6": {
+  "text": "Oni biorą.",
+  "file": "F-brac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pic-1": {
+  "text": "Ja piję.",
+  "file": "F-pic-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-pic-2": {
+  "text": "Ty pijesz.",
+  "file": "F-pic-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pic-3": {
+  "text": "On pije.",
+  "file": "F-pic-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pic-4": {
+  "text": "My pijemy.",
+  "file": "F-pic-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pic-5": {
+  "text": "Wy pijecie.",
+  "file": "F-pic-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-pic-6": {
+  "text": "Oni piją.",
+  "file": "F-pic-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myc-1": {
+  "text": "Ja myję.",
+  "file": "F-myc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myc-2": {
+  "text": "Ty myjesz.",
+  "file": "F-myc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myc-3": {
+  "text": "On myje.",
+  "file": "F-myc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myc-4": {
+  "text": "My myjemy.",
+  "file": "F-myc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myc-5": {
+  "text": "Wy myjecie.",
+  "file": "F-myc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-myc-6": {
+  "text": "Oni myją.",
+  "file": "F-myc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zyc-1": {
+  "text": "Ja żyję.",
+  "file": "F-zyc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zyc-2": {
+  "text": "Ty żyjesz.",
+  "file": "F-zyc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zyc-3": {
+  "text": "On żyje.",
+  "file": "F-zyc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zyc-4": {
+  "text": "My żyjemy.",
+  "file": "F-zyc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zyc-5": {
+  "text": "Wy żyjecie.",
+  "file": "F-zyc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-zyc-6": {
+  "text": "Oni żyją.",
+  "file": "F-zyc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dawac-1": {
+  "text": "Ja daję.",
+  "file": "F-dawac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dawac-2": {
+  "text": "Ty dajesz.",
+  "file": "F-dawac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dawac-3": {
+  "text": "On daje.",
+  "file": "F-dawac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dawac-4": {
+  "text": "My dajemy.",
+  "file": "F-dawac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dawac-5": {
+  "text": "Wy dajecie.",
+  "file": "F-dawac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-dawac-6": {
+  "text": "Oni dają.",
+  "file": "F-dawac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wstawac-1": {
+  "text": "Ja wstaję.",
+  "file": "F-wstawac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wstawac-2": {
+  "text": "Ty wstajesz.",
+  "file": "F-wstawac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wstawac-3": {
+  "text": "On wstaje.",
+  "file": "F-wstawac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wstawac-4": {
+  "text": "My wstajemy.",
+  "file": "F-wstawac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wstawac-5": {
+  "text": "Wy wstajecie.",
+  "file": "F-wstawac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wstawac-6": {
+  "text": "Oni wstają.",
+  "file": "F-wstawac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sprzedawac-1": {
+  "text": "Ja sprzedaję.",
+  "file": "F-sprzedawac-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sprzedawac-2": {
+  "text": "Ty sprzedajesz.",
+  "file": "F-sprzedawac-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sprzedawac-3": {
+  "text": "On sprzedaje.",
+  "file": "F-sprzedawac-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sprzedawac-4": {
+  "text": "My sprzedajemy.",
+  "file": "F-sprzedawac-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sprzedawac-5": {
+  "text": "Wy sprzedajecie.",
+  "file": "F-sprzedawac-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-sprzedawac-6": {
+  "text": "Oni sprzedają.",
+  "file": "F-sprzedawac-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-byc-1": {
+  "text": "Ja jestem.",
+  "file": "F-byc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-byc-2": {
+  "text": "Ty jesteś.",
+  "file": "F-byc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-byc-3": {
+  "text": "On jest.",
+  "file": "F-byc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-byc-4": {
+  "text": "My jesteśmy.",
+  "file": "F-byc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-byc-5": {
+  "text": "Wy jesteście.",
+  "file": "F-byc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-byc-6": {
+  "text": "Oni są.",
+  "file": "F-byc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-miec-1": {
+  "text": "Ja mam.",
+  "file": "F-miec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-miec-2": {
+  "text": "Ty masz.",
+  "file": "F-miec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-miec-3": {
+  "text": "On ma.",
+  "file": "F-miec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-miec-4": {
+  "text": "My mamy.",
+  "file": "F-miec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "F-miec-5": {
+  "text": "Wy macie.",
+  "file": "F-miec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-miec-6": {
+  "text": "Oni mają.",
+  "file": "F-miec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jesc-1": {
+  "text": "Ja jem.",
+  "file": "F-jesc-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jesc-2": {
+  "text": "Ty jesz.",
+  "file": "F-jesc-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jesc-3": {
+  "text": "On je.",
+  "file": "F-jesc-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jesc-4": {
+  "text": "My jemy.",
+  "file": "F-jesc-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-jesc-5": {
+  "text": "Wy jecie.",
+  "file": "F-jesc-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "F-jesc-6": {
+  "text": "Oni jedzą.",
+  "file": "F-jesc-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wiedziec-1": {
+  "text": "Ja wiem.",
+  "file": "F-wiedziec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wiedziec-2": {
+  "text": "Ty wiesz.",
+  "file": "F-wiedziec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wiedziec-3": {
+  "text": "On wie.",
+  "file": "F-wiedziec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wiedziec-4": {
+  "text": "My wiemy.",
+  "file": "F-wiedziec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 3
+ },
+ "F-wiedziec-5": {
+  "text": "Wy wiecie.",
+  "file": "F-wiedziec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-wiedziec-6": {
+  "text": "Oni wiedzą.",
+  "file": "F-wiedziec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rozumiec-1": {
+  "text": "Ja rozumiem.",
+  "file": "F-rozumiec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rozumiec-2": {
+  "text": "Ty rozumiesz.",
+  "file": "F-rozumiec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rozumiec-3": {
+  "text": "On rozumie.",
+  "file": "F-rozumiec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rozumiec-4": {
+  "text": "My rozumiemy.",
+  "file": "F-rozumiec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rozumiec-5": {
+  "text": "Wy rozumiecie.",
+  "file": "F-rozumiec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-rozumiec-6": {
+  "text": "Oni rozumieją.",
+  "file": "F-rozumiec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-umiec-1": {
+  "text": "Ja umiem.",
+  "file": "F-umiec-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-umiec-2": {
+  "text": "Ty umiesz.",
+  "file": "F-umiec-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-umiec-3": {
+  "text": "On umie.",
+  "file": "F-umiec-3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-umiec-4": {
+  "text": "My umiemy.",
+  "file": "F-umiec-4.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-umiec-5": {
+  "text": "Wy umiecie.",
+  "file": "F-umiec-5.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "F-umiec-6": {
+  "text": "Oni umieją.",
+  "file": "F-umiec-6.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
  }
 }

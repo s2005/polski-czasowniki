@@ -15,6 +15,9 @@ const sentenceAudio = (() => {
     return s[0].toUpperCase() + s.slice(1);
   }
 
+  // Форма глагола читается с местоимением: «Ja otwieram.»
+  const form = (person, f) => `${['Ja', 'Ty', 'On', 'My', 'Wy', 'Oni'][person]} ${f}.`;
+
   function stop() {
     if (!player) return;
     player.pause();
@@ -24,7 +27,7 @@ const sentenceAudio = (() => {
 
   // Значок в slot, если для предложения есть звук. Файл загружается сразу, поэтому
   // play() вызывается прямо в обработчике нажатия - иначе iPhone его не разрешит.
-  async function mount(slot, sentence) {
+  async function mount(slot, sentence, name = 'Послушать предложение') {
     slot.dataset.want = sentence;
     await listed;
     // Пока список загружался, задание могло смениться; готовый значок не трогаем, чтобы не оборвать звук
@@ -46,7 +49,7 @@ const sentenceAudio = (() => {
       button.setAttribute('aria-label', text);
       button.classList.toggle('err', !!failed);
     };
-    label('Послушать предложение');
+    label(name);
     button.onmousedown = e => e.preventDefault(); // курсор остаётся в поле ответа
     button.onclick = async () => {
       try {
@@ -58,7 +61,7 @@ const sentenceAudio = (() => {
         player.src = url;
         playing = button;
         button.classList.add('on');
-        label('Послушать предложение');
+        label(name);
         await player.play();
       } catch (e) {
         if (e.name === 'AbortError') return; // нажали ещё раз во время запуска
@@ -97,5 +100,5 @@ const sentenceAudio = (() => {
     } catch (e) {} // без звука тренажёр работает как раньше
   }
 
-  return {text, mount, clear, init};
+  return {text, form, mount, clear, stop, init};
 })();
