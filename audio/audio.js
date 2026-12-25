@@ -1,9 +1,10 @@
 // Озвучка предложений: готовые MP3 из audio/zdania/, список - в index.json.
-// Файл ищется по тексту предложения: если текст изменили, а звук нет, кнопки просто не будет.
+// Файл ищется по тексту предложения: если текст изменили, а звук нет, значка просто не будет.
 const sentenceAudio = (() => {
   const BASE = 'audio/zdania/';
   const CACHE = 'czasowniki-audio'; // то же имя в sw.js
-  let index = {}, player, playing;
+  let index = {}, player, playing, listedDone;
+  const listed = new Promise(r => { listedDone = r; });
 
   // Предложение с пропусками -> текст, который читает диктор
   function text(template, answers, gap = '___') {
@@ -21,11 +22,13 @@ const sentenceAudio = (() => {
     playing = null;
   }
 
-  // Кнопка в slot, если для предложения есть звук. Файл загружается сразу, поэтому
+  // Значок в slot, если для предложения есть звук. Файл загружается сразу, поэтому
   // play() вызывается прямо в обработчике нажатия - иначе iPhone его не разрешит.
-  function mount(slot, sentence) {
-    stop();
-    slot.innerHTML = '';
+  async function mount(slot, sentence) {
+    slot.dataset.want = sentence;
+    await listed;
+    // Пока список загружался, задание могло смениться; готовый значок не трогаем, чтобы не оборвать звук
+    if (slot.dataset.want !== sentence || slot.firstChild) return;
     const file = Object.hasOwn(index, sentence) && index[sentence];
     if (!file) return;
     let url;
@@ -36,29 +39,40 @@ const sentenceAudio = (() => {
     let ready = load().catch(() => {});
     const button = document.createElement('button');
     button.type = 'button';
-    button.className = 'btn ghost listen';
-    button.textContent = '▶ Послушать';
-    const start = () => {
-      stop();
-      player ||= new Audio();
-      player.onended = stop;
-      player.src = url;
-      playing = button;
-      button.classList.add('on');
-      return player.play();
+    button.className = 'listen';
+    button.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
+    const label = (text, failed) => {
+      button.title = text;
+      button.setAttribute('aria-label', text);
+      button.classList.toggle('err', !!failed);
     };
+    label('Послушать предложение');
+    button.onmousedown = e => e.preventDefault(); // курсор остаётся в поле ответа
     button.onclick = async () => {
       try {
         if (!url) { await ready; if (!url) await (ready = load()); }
         if (!button.isConnected) return;
-        await start();
+        stop();
+        player ||= new Audio();
+        player.onended = stop;
+        player.src = url;
+        playing = button;
+        button.classList.add('on');
+        label('Послушать предложение');
+        await player.play();
       } catch (e) {
         if (e.name === 'AbortError') return; // нажали ещё раз во время запуска
         stop();
-        button.textContent = e.name === 'NotAllowedError' ? '▶ Нажми ещё раз' : '▶ Звук не загрузился, повторить';
+        label('Не удалось включить звук. Нажми ещё раз', true);
       }
     };
     slot.append(button);
+  }
+
+  function clear(slot) {
+    stop();
+    delete slot.dataset.want;
+    slot.innerHTML = '';
   }
 
   // Докачать весь звук для работы без интернета и убрать устаревшие файлы
@@ -78,9 +92,10 @@ const sentenceAudio = (() => {
       const r = await fetch(BASE + 'index.json');
       if (!r.ok) return;
       index = await r.json();
+      listedDone();
       await saveOffline();
     } catch (e) {} // без звука тренажёр работает как раньше
   }
 
-  return {text, mount, stop, init};
+  return {text, mount, clear, init};
 })();
