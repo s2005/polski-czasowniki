@@ -542,11 +542,11 @@ if(NO_AUDIO&&'caches' in window)caches.delete('czasowniki-audio').catch(()=>{});
 const icon=(btn,path,label)=>{btn.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${path}</svg>`;btn.title=label;btn.setAttribute('aria-label',label)};
 if(typeof sentenceAudio!=='undefined'){
   const b=$('#soundBtn'),speaker='<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/>';
-  icon(b,speaker+(NO_AUDIO?'<path d="M16 9.5l5 5M21 9.5l-5 5"/>':'<path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a7.8 7.8 0 0 1 0 11"/>'),NO_AUDIO?'Включить звук':'Выключить звук');
+  icon(b,speaker+(NO_AUDIO?'<path d="M16 9.5l5 5M21 9.5l-5 5"/>':'<path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.2 6.5a7.8 7.8 0 0 1 0 11"/>'),NO_AUDIO?'Включить звук: загрузится 19 МБ':'Выключить звук: удалится 19 МБ записей');
   b.classList.remove('hidden');b.classList.toggle('off',NO_AUDIO);
   // Спрашиваем, потому что нажатие загружает или удаляет все записи
   b.onclick=()=>{
-    if(!confirm(NO_AUDIO?'Включить звук? Загрузится 19 МБ.':'Выключить звук? Записи удалятся.'))return;
+    if(!confirm(NO_AUDIO?'Включить звук? Загрузится 19 МБ.':'Выключить звук? Записи (19 МБ) удалятся.'))return;
     store.set('plc-audio',NO_AUDIO);history.replaceState(null,'',location.pathname+location.hash);location.reload();
   };
 }
