@@ -14,12 +14,17 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <title>Ćwiczenia z polskiego</title>
 <script>
-// Версия без звука: ?bez-dzwieku (короткий адрес - bez-dzwieku/). Записи и их список не загружаются
-const NO_AUDIO=new URLSearchParams(location.search).has('bez-dzwieku');
-if(NO_AUDIO){
-  document.querySelector('link[rel=manifest]').href='manifest-bez-dzwieku.webmanifest';
-  document.title='Ćwiczenia z polskiego (bez dźwięku)';
-}
+// Звук включён, пока его не выключили переключателем внизу страницы или адресом ?bez-dzwieku
+// (короткий адрес - bez-dzwieku/). Выбор хранится рядом с прогрессом: приложение и прогресс одни.
+const NO_AUDIO=(()=>{
+  const link=new URLSearchParams(location.search).has('bez-dzwieku');
+  let on=null;try{on=JSON.parse(localStorage.getItem('plc-audio'))}catch(e){}
+  // Иконка на iPhone каждый раз открывает адрес, с которого её добавили, поэтому там важнее сохранённый выбор
+  if(link&&!(navigator.standalone&&on!==null)){on=false;try{localStorage.setItem('plc-audio','false')}catch(e){}}
+  // Без манифеста iPhone добавит на экран «Домой» именно этот адрес, и звук не начнёт загружаться
+  if(link&&'standalone' in navigator)document.querySelector('link[rel=manifest]').remove();
+  return on===false;
+})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -85,8 +90,9 @@ input.ans.bad{border-color:var(--bad);background:var(--bad-soft)}
 .fb b{font-weight:700}
 .fb .ink{color:var(--ink)}
 .audio-switch:empty{display:none}
-#version{font-size:.85rem;margin:18px 2px 0}
-#version a,#voiceCredit a{color:var(--accent)}
+#version{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;font-size:.85rem;margin:16px 2px 0}
+#version .switch{margin-left:0}
+#voiceCredit a{color:var(--accent)}
 .listen{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-left:8px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);vertical-align:middle;cursor:pointer}
 .listen.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 table.conj td.play{width:52px;padding:3px 0;text-align:right}
@@ -257,7 +263,7 @@ details summary span{color:var(--muted);font-weight:400}
   <p class="muted" id="voiceCredit" style="font-size:.85rem;margin:14px 2px">Озвучка: синтетический голос <a href="https://huggingface.co/lion-ai/wilga-1.5">Wilga 1.5</a> (lion-ai), <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
 </section>
 
-<p class="muted" id="version"></p>
+<div class="muted" id="version"></div>
 </div>
 
 <div class="kbd" id="kbd"></div>
@@ -508,10 +514,11 @@ if(AUDIO){
   document.addEventListener('click',e=>{if(e.target.closest('[data-audio-early]'))AUDIO.toggle()});
   sentenceAudio.init();
 }else $('#voiceCredit').remove();
-$('#version').innerHTML=NO_AUDIO?'Версия без звука. <a href="./">Открыть со звуком</a>'
-  :'<a href="./?bez-dzwieku">Версия без звука</a>: не загружает записи (около 19 МБ)';
-// Остаёмся в том же разделе
-$('#version a').onclick=e=>{e.preventDefault();location.href=e.target.getAttribute('href')+location.hash}
+if(NO_AUDIO&&'caches' in window)caches.delete('czasowniki-audio').catch(()=>{}); // освобождаем место
+if(typeof sentenceAudio!=='undefined'){
+  $('#version').innerHTML=`<button class="switch" role="switch" aria-checked="${!NO_AUDIO}">Звук</button><span>${NO_AUDIO?'Записи не загружаются. Если включить, загрузится около 19 МБ.':'Записи (около 19 МБ) хранятся на устройстве. Если выключить, они удалятся.'}</span>`;
+  $('#version button').onclick=()=>{store.set('plc-audio',NO_AUDIO);history.replaceState(null,'',location.pathname+location.hash);location.reload()};
+}
 
 /* ---------- ПРЕДЛОЖЕНИЯ ---------- */
 const S={set:null,queue:[],i:0,ok:0,done:0,checked:false};
