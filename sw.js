@@ -1,6 +1,6 @@
-const CACHE = 'czasowniki-v15';
+const CACHE = 'czasowniki-v16';
 const AUDIO = 'czasowniki-audio'; // то же имя в audio/audio.js; не чистится при обновлении
-const CORE = ['./', './index.html', './desktop/ui/przyimki.js', './desktop/ui/przyimki.webp', './audio/audio.js', './audio/zdania/index.json', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const CORE = ['./', './index.html', './desktop/ui/przyimki.js', './desktop/ui/przyimki.webp', './audio/audio.js', './bez-dzwieku/', './manifest.webmanifest', './manifest-bez-dzwieku.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });

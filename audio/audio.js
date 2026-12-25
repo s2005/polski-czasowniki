@@ -84,6 +84,10 @@ const sentenceAudio = (() => {
     await navigator.serviceWorker.ready;
     const cache = await caches.open(CACHE);
     const want = new Set(Object.values(index).map(f => new URL(BASE + f, location.href).href));
+    // Список записей хранится вместе с ними: версии без звука он не нужен, поэтому в sw.js его нет
+    const list = new URL(BASE + 'index.json', location.href).href;
+    await cache.put(list, new Response(JSON.stringify(index), {headers: {'Content-Type': 'application/json'}}));
+    want.add(list);
     const have = new Set();
     for (const r of await cache.keys()) want.has(r.url) ? have.add(r.url) : await cache.delete(r);
     const left = [...want].filter(u => !have.has(u));
