@@ -40,5 +40,3 @@ rustup target add aarch64-apple-darwin x86_64-apple-darwin
 npx --yes --package '@tauri-apps/cli@2' -- tauri icon src-tauri/icons/macos-source.svg --output src-tauri/icons/macos
 npx --yes --package '@tauri-apps/cli@2' -- tauri build --target universal-apple-darwin --bundles dmg
 ```
-
-Вместо этого DMG можно собрать в GitHub Actions: запустите вручную workflow для macOS, когда он появится в основной ветке.
