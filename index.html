@@ -93,9 +93,11 @@ table.conj tr.yours td{text-decoration:line-through;text-decoration-color:var(--
 .kbd button{flex:1 1 0;max-width:52px;min-height:44px;font:600 1.15rem Inter,sans-serif;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:0}
 .kbd.hide{display:none}
 select{font:500 1rem Inter,sans-serif;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%;flex:1 1 200px}
-.grid6{display:grid;grid-template-columns:auto 1fr;gap:8px 10px;align-items:center;margin-top:12px}
-.grid6 .p{color:var(--muted);font-weight:600}
-.grid6 .fix{grid-column:2;font-size:.9rem;color:var(--bad);margin-top:-4px}
+.grid6{display:grid;grid-template-columns:auto 1fr auto;gap:8px 10px;align-items:center;margin-top:12px}
+.grid6 .p{grid-column:1;color:var(--muted);font-weight:600}
+.grid6 .audio-slot{min-width:38px;line-height:0}
+.grid6 .listen{width:38px;height:38px;margin:0}
+.grid6 .fix{grid-column:2/-1;font-size:.9rem;color:var(--bad);margin-top:-4px}
 .grid6 input.ans{font-size:1.1rem;padding:10px 12px}
 .progress{height:6px;background:var(--chip);border-radius:9px;overflow:hidden;margin:4px 0 14px}
 .progress i{display:block;height:100%;background:var(--accent);transition:width .25s}
@@ -152,7 +154,7 @@ details summary span{color:var(--muted);font-weight:400}
   <div class="card">
     <p class="label">Набор</p>
     <div class="chips" id="setChips"></div>
-    <div class="chips" id="sAudioSwitch" style="margin-top:8px"></div>
+    <div class="chips audio-switch" style="margin-top:8px"></div>
   </div>
   <div class="card" id="sCard">
     <div class="row" style="justify-content:space-between"><span class="score" id="sPos"></span><span class="score" id="sScore"></span></div>
@@ -179,6 +181,7 @@ details summary span{color:var(--muted);font-weight:400}
       <button class="chip on" data-m="type">Ввод</button>
       <button class="chip" data-m="choice">Выбор из 4</button>
     </div>
+    <div class="chips audio-switch" style="margin-top:12px"></div>
     <div class="actions" style="margin-top:12px"><button class="btn ghost" id="resetDone">Сбросить прогресс выбранных групп</button></div>
   </div>
   <div class="card" id="dCard"></div>
@@ -189,6 +192,7 @@ details summary span{color:var(--muted);font-weight:400}
   <div class="card">
     <p class="label">Заполни все 6 форм</p>
     <div class="row"><select id="tSel"></select><button class="btn ghost" id="tRand">Случайный</button></div>
+    <div class="chips audio-switch" style="margin-top:12px"></div>
     <div id="tBody"></div>
     <div class="actions"><button class="btn primary" id="tCheck">Проверить</button><button class="btn ghost" id="tNext">Следующий</button></div>
   </div>
@@ -207,7 +211,7 @@ details summary span{color:var(--muted);font-weight:400}
       <button class="chip" data-z="b">Винительный (biernik)</button>
       <button class="chip" data-z="m">Именительный (mianownik)</button>
     </div>
-    <div class="chips" id="zAudioSwitch" style="margin-top:12px"></div>
+    <div class="chips audio-switch" style="margin-top:12px"></div>
     <div class="actions" style="margin-top:12px"><button class="btn ghost" id="zReset">Сбросить прогресс выбранных тем</button></div>
     <details style="margin-top:12px"><summary>Правило <span>· именительный и винительный падеж</span></summary>
       <h3 style="margin-top:10px"><span class="end">Именительный</span> (mianownik) — кто? что? форма как в словаре</h3>
@@ -474,11 +478,13 @@ const AUDIO=typeof sentenceAudio==='undefined'?null:{
   early:store.get('plc-audio-early',false), // «Звук до ответа», общий для всех режимов
   switchHTML(){return `<button class="switch" role="switch" data-audio-early aria-checked="${this.early}">Звук до ответа</button>`},
   // До решения значок виден, только если включён «Звук до ответа»: звук выдаёт ответ
-  set(slot,t,ans,gap,solved){
-    slot._audio=[t,ans,gap,solved];
+  set(slot,t,ans,gap,solved,name){
+    slot._audio=[t,ans,gap,solved,name];
     if(!solved)sentenceAudio.clear(slot);
-    if(solved||this.early)sentenceAudio.mount(slot,sentenceAudio.text(t,ans,gap));
+    if(solved||this.early)sentenceAudio.mount(slot,sentenceAudio.text(t,ans,gap),name);
   },
+  // Форма глагола с местоимением; запись одна на лицо: on - и для ona, pan, pani, oni - и для one
+  setForm(slot,v,p,solved){this.set(slot,sentenceAudio.form(p,v.f[p]),[],undefined,solved,solved?`Послушать: ${P[p]} ${v.f[p]}`:`Послушать форму: ${P[p]}`)},
   toggle(){
     this.early=!this.early;store.set('plc-audio-early',this.early);
     document.querySelectorAll('[data-audio-early]').forEach(b=>b.setAttribute('aria-checked',String(this.early)));
@@ -486,7 +492,7 @@ const AUDIO=typeof sentenceAudio==='undefined'?null:{
   }
 };
 if(AUDIO){
-  $('#sAudioSwitch').innerHTML=$('#zAudioSwitch').innerHTML=AUDIO.switchHTML();
+  document.querySelectorAll('.audio-switch').forEach(d=>{d.innerHTML=AUDIO.switchHTML()});
   document.addEventListener('click',e=>{if(e.target.closest('[data-audio-early]'))AUDIO.toggle()});
   sentenceAudio.init();
 }
@@ -661,7 +667,7 @@ function renderD(){
 function renderDrill(box,st,onNext){
   const {v,p,pron}=st.cur;st.checked=false;st.solved=false;
   const head=`<div class="row" style="justify-content:space-between"><span class="score">${st===E?'Работа над ошибками':'Формы'}</span><span class="score">верно <b>${st.ok}</b> / ${st.n} · серия <b>${st.streak}</b></span></div>${st===D?progLine():''}
-   <div class="prompt"><span class="pron">${pron}</span> · ${esc(v.inf)}</div><div class="sub">${esc(v.ru)}${pron==='pan'||pron==='pani'?' · вежливое «Вы» → как on/ona':''}</div>`;
+   <div class="prompt"><span class="pron">${pron}</span> · ${esc(v.inf)}<span class="audio-slot"></span></div><div class="sub">${esc(v.ru)}${pron==='pan'||pron==='pani'?' · вежливое «Вы» → как on/ona':''}</div>`;
   if(st.mode==='choice'){
     const uniq=[...new Set(v.f)];const others=shuffle(uniq.filter(f=>f!==v.f[p])).slice(0,3);
     const opts=shuffle([v.f[p],...others]);
@@ -687,10 +693,12 @@ function renderDrill(box,st,onNext){
     box.querySelector('.ck').onclick=go;
     box.querySelector('.sw').onclick=()=>{if(st.checked)return;inp.value=v.f[p];inp.classList.add('diac');finish({r:'show'},'')};
   }
+  const sound=done=>{if(AUDIO)AUDIO.setForm(box.querySelector('.audio-slot'),v,p,done)};
+  sound(false);
   box.querySelector('.hn').onclick=()=>{if(!st.checked)box.querySelector('.fb-slot').innerHTML=hintHTML(v,p)};
   box.querySelector('.nx').onclick=()=>{onNext();focusAfter(box)};
   function setSolved(){
-    st.solved=true;const i=box.querySelector('input');if(i)i.readOnly=true;
+    st.solved=true;sound(true);const i=box.querySelector('input');if(i)i.readOnly=true;
     box.querySelectorAll('.ck,.sw,.hn').forEach(x=>x.classList.add('hidden'));
     const nx=box.querySelector('.nx');nx.classList.remove('hidden','ghost');nx.classList.add('primary');
   }
@@ -723,10 +731,16 @@ function tSel(){
 const T={first:true};
 function renderT(inf){
   const v=V[inf];$('#tSel').value=inf;T.first=true;$('#tCheck').textContent='Проверить';
-  $('#tBody').innerHTML=`<div class="grid6">${P.map((p,i)=>`<span class="p">${p}</span><input class="ans" data-i="${i}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next">`).join('')}</div><div id="tFb"></div>`;
+  $('#tBody').innerHTML=`<div class="grid6">${P.map((p,i)=>`<span class="p">${p}</span><input class="ans" data-i="${i}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next"><span class="audio-slot"></span>`).join('')}</div><div id="tFb"></div>`;
+  soundT(false);
   const ins=[...$('#tBody').querySelectorAll('input')];
   ins.forEach((inp,i)=>inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(T.first&&i<5)ins[i+1].focus();else checkT()}}));
   if(matchMedia('(hover:hover)').matches)ins[0].focus();
+}
+// После проверки видны все правильные формы, поэтому звук появляется сразу у всех
+function soundT(done){
+  const v=V[$('#tSel').value];
+  if(AUDIO)$('#tBody').querySelectorAll('.audio-slot').forEach((s,p)=>AUDIO.setForm(s,v,p,done));
 }
 function checkT(){
   const v=V[$('#tSel').value];let ok=0;
@@ -737,8 +751,9 @@ function checkT(){
     inp.classList.remove('ok','bad','diac');inp.classList.add(cls(res.r==='empty'?'bad':res.r));
     if(res.r==='ok'){ok++;if(T.first)okMist(v.inf,i);inp.readOnly=true}
     else{if(T.first)addMist(v.inf,i);const d=document.createElement('div');d.className='fix';
-      d.innerHTML=(res.r==='person'?`это форма для ${P[res.idx]} · `:'')+'правильно: <b>'+esc(v.f[i])+'</b>';inp.after(d)}
+      d.innerHTML=(res.r==='person'?`это форма для ${P[res.idx]} · `:'')+'правильно: <b>'+esc(v.f[i])+'</b>';inp.nextElementSibling.after(d)}
   });
+  soundT(true);
   T.first=false;$('#tCheck').textContent=ok===6?'Проверить':'Проверить ещё раз';
   if(ok<6){const w=$('#tBody').querySelector('input:not([readonly])');w.focus();w.select()}
   $('#tFb').innerHTML=`<div class="fb ${ok===6?'ok':'hint'}">${ok===6?'✓ Wszystko dobrze!':'Верно '+ok+' из 6. Исправь красные поля и проверь ещё раз.'} <span class="muted">${esc(G[v.g].name)}</span></div>`;
