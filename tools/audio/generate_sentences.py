@@ -21,6 +21,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = "lion-ai/wilga-1.5"
+# Words the voice misreads -> how to spell them for it. The app still shows the normal spelling.
+SAY = {"spaghetti": "spagetti"}
 REVISION = "c661db7166dda606b4bf5dff0b85667b04a1e392"  # pinned: the model brings its own code
 
 
@@ -81,6 +83,8 @@ def main():
     a.out.mkdir(parents=True, exist_ok=True)
 
     def speak(model, text, path):
+        for word, spoken in SAY.items():
+            text = text.replace(word, spoken)
         audio = model.speak(text, voice=a.voice, speed=a.speed, seed=a.seed)
         tmp = path.with_suffix(".part")
         sf.write(str(tmp), audio, 24000, format="MP3", subtype="MPEG_LAYER_III")

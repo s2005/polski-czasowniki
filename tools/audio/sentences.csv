@@ -586,3 +586,1301 @@ F-umiec-3,On umie.
 F-umiec-4,My umiemy.
 F-umiec-5,Wy umiecie.
 F-umiec-6,Oni umieją.
+B-zam-kawa-z-mlekiem-b1,Proszę kawę z mlekiem.
+B-zam-kawa-z-mlekiem-m1,Dla mnie kawa z mlekiem.
+B-zam-herbata-z-cytryna-b1,Proszę herbatę z cytryną.
+B-zam-herbata-z-cytryna-m1,Dla mnie herbata z cytryną.
+B-zam-pizza-b1,Proszę pizzę.
+B-zam-pizza-m1,Dla mnie pizza.
+B-zam-zupa-pomidorowa-b1,Proszę zupę pomidorową.
+B-zam-zupa-pomidorowa-m1,Dla mnie zupa pomidorowa.
+B-zam-woda-mineralna-b1,Proszę wodę mineralną.
+B-zam-woda-mineralna-m1,Dla mnie woda mineralna.
+B-zam-salatka-grecka-b1,Proszę sałatkę grecką.
+B-zam-salatka-grecka-m1,Dla mnie sałatka grecka.
+B-zam-szarlotka-b1,Proszę szarlotkę.
+B-zam-szarlotka-m1,Dla mnie szarlotka.
+B-zam-kanapka-z-serem-b1,Proszę kanapkę z serem.
+B-zam-kanapka-z-serem-m1,Dla mnie kanapka z serem.
+B-zam-goraca-czekolada-b1,Proszę gorącą czekoladę.
+B-zam-goraca-czekolada-m1,Dla mnie gorąca czekolada.
+B-zam-jajecznica-na-boczku-b1,Proszę jajecznicę na boczku.
+B-zam-jajecznica-na-boczku-m1,Dla mnie jajecznica na boczku.
+B-zam-lemoniada-b1,Proszę lemoniadę.
+B-zam-lemoniada-m1,Dla mnie lemoniada.
+B-zam-zapiekanka-b1,Proszę zapiekankę.
+B-zam-zapiekanka-m1,Dla mnie zapiekanka.
+B-zam-kurczak-z-frytkami-b1,Proszę kurczaka z frytkami.
+B-zam-kurczak-z-frytkami-m1,Dla mnie kurczak z frytkami.
+B-zam-pstrag-z-grilla-b1,Proszę pstrąga z grilla.
+B-zam-pstrag-z-grilla-m1,Dla mnie pstrąg z grilla.
+B-zam-losos-z-ryzem-b1,Proszę łososia z ryżem.
+B-zam-losos-z-ryzem-m1,Dla mnie łosoś z ryżem.
+B-zam-schabowy-z-ziemniakami-b1,Proszę schabowego z ziemniakami.
+B-zam-schabowy-z-ziemniakami-m1,Dla mnie schabowy z ziemniakami.
+B-zam-indyk-z-warzywami-b1,Proszę indyka z warzywami.
+B-zam-indyk-z-warzywami-m1,Dla mnie indyk z warzywami.
+B-zam-sok-pomaranczowy-b1,Proszę sok pomarańczowy.
+B-zam-sok-pomaranczowy-m1,Dla mnie sok pomarańczowy.
+B-zam-sernik-b1,Proszę sernik.
+B-zam-sernik-m1,Dla mnie sernik.
+B-zam-rosol-z-makaronem-b1,Proszę rosół z makaronem.
+B-zam-rosol-z-makaronem-m1,Dla mnie rosół z makaronem.
+B-zam-barszcz-czerwony-b1,Proszę barszcz czerwony.
+B-zam-barszcz-czerwony-m1,Dla mnie barszcz czerwony.
+B-zam-makaron-z-kurczakiem-b1,Proszę makaron z kurczakiem.
+B-zam-makaron-z-kurczakiem-m1,Dla mnie makaron z kurczakiem.
+B-zam-bigos-b1,Proszę bigos.
+B-zam-bigos-m1,Dla mnie bigos.
+B-zam-zurek-b1,Proszę żurek.
+B-zam-zurek-m1,Dla mnie żurek.
+B-zam-kompot-b1,Proszę kompot.
+B-zam-kompot-m1,Dla mnie kompot.
+B-zam-deser-b1,Proszę deser.
+B-zam-deser-m1,Dla mnie deser.
+B-zam-koktajl-b1,Proszę koktajl.
+B-zam-koktajl-m1,Dla mnie koktajl.
+B-zam-piwo-b1,Proszę piwo.
+B-zam-piwo-m1,Dla mnie piwo.
+B-zam-czerwone-wino-b1,Proszę czerwone wino.
+B-zam-czerwone-wino-m1,Dla mnie czerwone wino.
+B-zam-ciasto-czekoladowe-b1,Proszę ciasto czekoladowe.
+B-zam-ciasto-czekoladowe-m1,Dla mnie ciasto czekoladowe.
+B-zam-spaghetti-b1,Proszę spaghetti.
+B-zam-spaghetti-m1,Dla mnie spaghetti.
+B-zam-frytki-b1,Proszę frytki.
+B-zam-frytki-m1,Dla mnie frytki.
+B-zam-pierogi-ruskie-b1,Proszę pierogi ruskie.
+B-zam-pierogi-ruskie-m1,Dla mnie pierogi ruskie.
+B-zam-nalesniki-z-serem-b1,Proszę naleśniki z serem.
+B-zam-nalesniki-z-serem-m1,Dla mnie naleśniki z serem.
+B-zam-lody-waniliowe-b1,Proszę lody waniliowe.
+B-zam-lody-waniliowe-m1,Dla mnie lody waniliowe.
+B-jedz-bulka-b1,Kupuję bułkę.
+B-jedz-bulka-b2,Lubię bułkę.
+B-jedz-bulka-b3,Mam bułkę.
+B-jedz-bulka-m1,To jest bułka.
+B-jedz-bulka-m2,Gdzie jest bułka?
+B-jedz-bulka-m3,Tu jest bułka.
+B-jedz-cytryna-b1,Kupuję cytrynę.
+B-jedz-cytryna-b2,Lubię cytrynę.
+B-jedz-cytryna-b3,Mam cytrynę.
+B-jedz-cytryna-m1,To jest cytryna.
+B-jedz-cytryna-m2,Gdzie jest cytryna?
+B-jedz-cytryna-m3,Tu jest cytryna.
+B-jedz-salata-b1,Kupuję sałatę.
+B-jedz-salata-b2,Lubię sałatę.
+B-jedz-salata-b3,Mam sałatę.
+B-jedz-salata-m1,To jest sałata.
+B-jedz-salata-m2,Gdzie jest sałata?
+B-jedz-salata-m3,Tu jest sałata.
+B-jedz-szynka-b1,Kupuję szynkę.
+B-jedz-szynka-b2,Lubię szynkę.
+B-jedz-szynka-b3,Mam szynkę.
+B-jedz-szynka-m1,To jest szynka.
+B-jedz-szynka-m2,Gdzie jest szynka?
+B-jedz-szynka-m3,Tu jest szynka.
+B-jedz-herbata-b1,Kupuję herbatę.
+B-jedz-herbata-b2,Lubię herbatę.
+B-jedz-herbata-b3,Mam herbatę.
+B-jedz-herbata-m1,To jest herbata.
+B-jedz-herbata-m2,Gdzie jest herbata?
+B-jedz-herbata-m3,Tu jest herbata.
+B-jedz-kawa-b1,Kupuję kawę.
+B-jedz-kawa-b2,Lubię kawę.
+B-jedz-kawa-b3,Mam kawę.
+B-jedz-kawa-m1,To jest kawa.
+B-jedz-kawa-m2,Gdzie jest kawa?
+B-jedz-kawa-m3,Tu jest kawa.
+B-jedz-kasza-b1,Kupuję kaszę.
+B-jedz-kasza-b2,Lubię kaszę.
+B-jedz-kasza-b3,Mam kaszę.
+B-jedz-kasza-m1,To jest kasza.
+B-jedz-kasza-m2,Gdzie jest kasza?
+B-jedz-kasza-m3,Tu jest kasza.
+B-jedz-kielbasa-b1,Kupuję kiełbasę.
+B-jedz-kielbasa-b2,Lubię kiełbasę.
+B-jedz-kielbasa-b3,Mam kiełbasę.
+B-jedz-kielbasa-m1,To jest kiełbasa.
+B-jedz-kielbasa-m2,Gdzie jest kiełbasa?
+B-jedz-kielbasa-m3,Tu jest kiełbasa.
+B-jedz-margaryna-b1,Kupuję margarynę.
+B-jedz-margaryna-b2,Lubię margarynę.
+B-jedz-margaryna-b3,Mam margarynę.
+B-jedz-margaryna-m1,To jest margaryna.
+B-jedz-margaryna-m2,Gdzie jest margaryna?
+B-jedz-margaryna-m3,Tu jest margaryna.
+B-jedz-ryba-b1,Kupuję rybę.
+B-jedz-ryba-b2,Lubię rybę.
+B-jedz-ryba-b3,Mam rybę.
+B-jedz-ryba-m1,To jest ryba.
+B-jedz-ryba-m2,Gdzie jest ryba?
+B-jedz-ryba-m3,Tu jest ryba.
+B-jedz-wedlina-b1,Kupuję wędlinę.
+B-jedz-wedlina-b2,Lubię wędlinę.
+B-jedz-wedlina-b3,Mam wędlinę.
+B-jedz-wedlina-m1,To jest wędlina.
+B-jedz-wedlina-m2,Gdzie jest wędlina?
+B-jedz-wedlina-m3,Tu jest wędlina.
+B-jedz-smietana-b1,Kupuję śmietanę.
+B-jedz-smietana-b2,Lubię śmietanę.
+B-jedz-smietana-b3,Mam śmietanę.
+B-jedz-smietana-m1,To jest śmietana.
+B-jedz-smietana-m2,Gdzie jest śmietana?
+B-jedz-smietana-m3,Tu jest śmietana.
+B-jedz-brzoskwinia-b1,Kupuję brzoskwinię.
+B-jedz-brzoskwinia-b2,Lubię brzoskwinię.
+B-jedz-brzoskwinia-b3,Mam brzoskwinię.
+B-jedz-brzoskwinia-m1,To jest brzoskwinia.
+B-jedz-brzoskwinia-m2,Gdzie jest brzoskwinia?
+B-jedz-brzoskwinia-m3,Tu jest brzoskwinia.
+B-jedz-cebula-b1,Kupuję cebulę.
+B-jedz-cebula-b2,Lubię cebulę.
+B-jedz-cebula-b3,Mam cebulę.
+B-jedz-cebula-m1,To jest cebula.
+B-jedz-cebula-m2,Gdzie jest cebula?
+B-jedz-cebula-m3,Tu jest cebula.
+B-jedz-sliwka-b1,Kupuję śliwkę.
+B-jedz-sliwka-b2,Lubię śliwkę.
+B-jedz-sliwka-b3,Mam śliwkę.
+B-jedz-sliwka-m1,To jest śliwka.
+B-jedz-sliwka-m2,Gdzie jest śliwka?
+B-jedz-sliwka-m3,Tu jest śliwka.
+B-jedz-fasola-b1,Kupuję fasolę.
+B-jedz-fasola-b2,Lubię fasolę.
+B-jedz-fasola-b3,Mam fasolę.
+B-jedz-fasola-m1,To jest fasola.
+B-jedz-fasola-m2,Gdzie jest fasola?
+B-jedz-fasola-m3,Tu jest fasola.
+B-jedz-gruszka-b1,Kupuję gruszkę.
+B-jedz-gruszka-b2,Lubię gruszkę.
+B-jedz-gruszka-b3,Mam gruszkę.
+B-jedz-gruszka-m1,To jest gruszka.
+B-jedz-gruszka-m2,Gdzie jest gruszka?
+B-jedz-gruszka-m3,Tu jest gruszka.
+B-jedz-kapusta-b1,Kupuję kapustę.
+B-jedz-kapusta-b2,Lubię kapustę.
+B-jedz-kapusta-b3,Mam kapustę.
+B-jedz-kapusta-m1,To jest kapusta.
+B-jedz-kapusta-m2,Gdzie jest kapusta?
+B-jedz-kapusta-m3,Tu jest kapusta.
+B-jedz-kukurydza-b1,Kupuję kukurydzę.
+B-jedz-kukurydza-b2,Lubię kukurydzę.
+B-jedz-kukurydza-b3,Mam kukurydzę.
+B-jedz-kukurydza-m1,To jest kukurydza.
+B-jedz-kukurydza-m2,Gdzie jest kukurydza?
+B-jedz-kukurydza-m3,Tu jest kukurydza.
+B-jedz-malina-b1,Kupuję malinę.
+B-jedz-malina-b2,Lubię malinę.
+B-jedz-malina-b3,Mam malinę.
+B-jedz-malina-m1,To jest malina.
+B-jedz-malina-m2,Gdzie jest malina?
+B-jedz-malina-m3,Tu jest malina.
+B-jedz-marchewka-b1,Kupuję marchewkę.
+B-jedz-marchewka-b2,Lubię marchewkę.
+B-jedz-marchewka-b3,Mam marchewkę.
+B-jedz-marchewka-m1,To jest marchewka.
+B-jedz-marchewka-m2,Gdzie jest marchewka?
+B-jedz-marchewka-m3,Tu jest marchewka.
+B-jedz-papryka-b1,Kupuję paprykę.
+B-jedz-papryka-b2,Lubię paprykę.
+B-jedz-papryka-b3,Mam paprykę.
+B-jedz-papryka-m1,To jest papryka.
+B-jedz-papryka-m2,Gdzie jest papryka?
+B-jedz-papryka-m3,Tu jest papryka.
+B-jedz-pomarancza-b1,Kupuję pomarańczę.
+B-jedz-pomarancza-b2,Lubię pomarańczę.
+B-jedz-pomarancza-b3,Mam pomarańczę.
+B-jedz-pomarancza-m1,To jest pomarańcza.
+B-jedz-pomarancza-m2,Gdzie jest pomarańcza?
+B-jedz-pomarancza-m3,Tu jest pomarańcza.
+B-jedz-pietruszka-b1,Kupuję pietruszkę.
+B-jedz-pietruszka-b2,Lubię pietruszkę.
+B-jedz-pietruszka-b3,Mam pietruszkę.
+B-jedz-pietruszka-m1,To jest pietruszka.
+B-jedz-pietruszka-m2,Gdzie jest pietruszka?
+B-jedz-pietruszka-m3,Tu jest pietruszka.
+B-jedz-rzodkiewka-b1,Kupuję rzodkiewkę.
+B-jedz-rzodkiewka-b2,Lubię rzodkiewkę.
+B-jedz-rzodkiewka-b3,Mam rzodkiewkę.
+B-jedz-rzodkiewka-m1,To jest rzodkiewka.
+B-jedz-rzodkiewka-m2,Gdzie jest rzodkiewka?
+B-jedz-rzodkiewka-m3,Tu jest rzodkiewka.
+B-jedz-truskawka-b1,Kupuję truskawkę.
+B-jedz-truskawka-b2,Lubię truskawkę.
+B-jedz-truskawka-b3,Mam truskawkę.
+B-jedz-truskawka-m1,To jest truskawka.
+B-jedz-truskawka-m2,Gdzie jest truskawka?
+B-jedz-truskawka-m3,Tu jest truskawka.
+B-jedz-wisnia-b1,Kupuję wiśnię.
+B-jedz-wisnia-b2,Lubię wiśnię.
+B-jedz-wisnia-b3,Mam wiśnię.
+B-jedz-wisnia-m1,To jest wiśnia.
+B-jedz-wisnia-m2,Gdzie jest wiśnia?
+B-jedz-wisnia-m3,Tu jest wiśnia.
+B-jedz-czekolada-b1,Kupuję czekoladę.
+B-jedz-czekolada-b2,Lubię czekoladę.
+B-jedz-czekolada-b3,Mam czekoladę.
+B-jedz-czekolada-m1,To jest czekolada.
+B-jedz-czekolada-m2,Gdzie jest czekolada?
+B-jedz-czekolada-m3,Tu jest czekolada.
+B-jedz-sol-b1,Kupuję sól.
+B-jedz-sol-b2,Lubię sól.
+B-jedz-sol-b3,Mam sól.
+B-jedz-sol-m1,To jest sól.
+B-jedz-sol-m2,Gdzie jest sól?
+B-jedz-sol-m3,Tu jest sól.
+B-jedz-chleb-b1,Kupuję chleb.
+B-jedz-chleb-b2,Lubię chleb.
+B-jedz-chleb-b3,Mam chleb.
+B-jedz-chleb-m1,To jest chleb.
+B-jedz-chleb-m2,Gdzie jest chleb?
+B-jedz-chleb-m3,Tu jest chleb.
+B-jedz-cukier-b1,Kupuję cukier.
+B-jedz-cukier-b2,Lubię cukier.
+B-jedz-cukier-b3,Mam cukier.
+B-jedz-cukier-m1,To jest cukier.
+B-jedz-cukier-m2,Gdzie jest cukier?
+B-jedz-cukier-m3,Tu jest cukier.
+B-jedz-sok-b1,Kupuję sok.
+B-jedz-sok-b2,Lubię sok.
+B-jedz-sok-b3,Mam sok.
+B-jedz-sok-m1,To jest sok.
+B-jedz-sok-m2,Gdzie jest sok?
+B-jedz-sok-m3,Tu jest sok.
+B-jedz-bialy-ser-b1,Kupuję biały ser.
+B-jedz-bialy-ser-b2,Lubię biały ser.
+B-jedz-bialy-ser-b3,Mam biały ser.
+B-jedz-bialy-ser-m1,To jest biały ser.
+B-jedz-bialy-ser-m2,Gdzie jest biały ser?
+B-jedz-bialy-ser-m3,Tu jest biały ser.
+B-jedz-zolty-ser-b1,Kupuję żółty ser.
+B-jedz-zolty-ser-b2,Lubię żółty ser.
+B-jedz-zolty-ser-b3,Mam żółty ser.
+B-jedz-zolty-ser-m1,To jest żółty ser.
+B-jedz-zolty-ser-m2,Gdzie jest żółty ser?
+B-jedz-zolty-ser-m3,Tu jest żółty ser.
+B-jedz-dzem-b1,Kupuję dżem.
+B-jedz-dzem-b2,Lubię dżem.
+B-jedz-dzem-b3,Mam dżem.
+B-jedz-dzem-m1,To jest dżem.
+B-jedz-dzem-m2,Gdzie jest dżem?
+B-jedz-dzem-m3,Tu jest dżem.
+B-jedz-jogurt-b1,Kupuję jogurt.
+B-jedz-jogurt-b2,Lubię jogurt.
+B-jedz-jogurt-b3,Mam jogurt.
+B-jedz-jogurt-m1,To jest jogurt.
+B-jedz-jogurt-m2,Gdzie jest jogurt?
+B-jedz-jogurt-m3,Tu jest jogurt.
+B-jedz-makaron-b1,Kupuję makaron.
+B-jedz-makaron-b2,Lubię makaron.
+B-jedz-makaron-b3,Mam makaron.
+B-jedz-makaron-m1,To jest makaron.
+B-jedz-makaron-m2,Gdzie jest makaron?
+B-jedz-makaron-m3,Tu jest makaron.
+B-jedz-miod-b1,Kupuję miód.
+B-jedz-miod-b2,Lubię miód.
+B-jedz-miod-b3,Mam miód.
+B-jedz-miod-m1,To jest miód.
+B-jedz-miod-m2,Gdzie jest miód?
+B-jedz-miod-m3,Tu jest miód.
+B-jedz-pieprz-b1,Kupuję pieprz.
+B-jedz-pieprz-b2,Lubię pieprz.
+B-jedz-pieprz-b3,Mam pieprz.
+B-jedz-pieprz-m1,To jest pieprz.
+B-jedz-pieprz-m2,Gdzie jest pieprz?
+B-jedz-pieprz-m3,Tu jest pieprz.
+B-jedz-ryz-b1,Kupuję ryż.
+B-jedz-ryz-b2,Lubię ryż.
+B-jedz-ryz-b3,Mam ryż.
+B-jedz-ryz-m1,To jest ryż.
+B-jedz-ryz-m2,Gdzie jest ryż?
+B-jedz-ryz-m3,Tu jest ryż.
+B-jedz-czosnek-b1,Kupuję czosnek.
+B-jedz-czosnek-b2,Lubię czosnek.
+B-jedz-czosnek-b3,Mam czosnek.
+B-jedz-czosnek-m1,To jest czosnek.
+B-jedz-czosnek-m2,Gdzie jest czosnek?
+B-jedz-czosnek-m3,Tu jest czosnek.
+B-jedz-groszek-b1,Kupuję groszek.
+B-jedz-groszek-b2,Lubię groszek.
+B-jedz-groszek-b3,Mam groszek.
+B-jedz-groszek-m1,To jest groszek.
+B-jedz-groszek-m2,Gdzie jest groszek?
+B-jedz-groszek-m3,Tu jest groszek.
+B-jedz-szpinak-b1,Kupuję szpinak.
+B-jedz-szpinak-b2,Lubię szpinak.
+B-jedz-szpinak-b3,Mam szpinak.
+B-jedz-szpinak-m1,To jest szpinak.
+B-jedz-szpinak-m2,Gdzie jest szpinak?
+B-jedz-szpinak-m3,Tu jest szpinak.
+B-jedz-tort-b1,Kupuję tort.
+B-jedz-tort-b2,Lubię tort.
+B-jedz-tort-b3,Mam tort.
+B-jedz-tort-m1,To jest tort.
+B-jedz-tort-m2,Gdzie jest tort?
+B-jedz-tort-m3,Tu jest tort.
+B-jedz-ogorek-b1,Kupuję ogórka.
+B-jedz-ogorek-b2,Lubię ogórka.
+B-jedz-ogorek-b3,Mam ogórka.
+B-jedz-ogorek-m1,To jest ogórek.
+B-jedz-ogorek-m2,Gdzie jest ogórek?
+B-jedz-ogorek-m3,Tu jest ogórek.
+B-jedz-ziemniak-b1,Kupuję ziemniaka.
+B-jedz-ziemniak-b2,Lubię ziemniaka.
+B-jedz-ziemniak-b3,Mam ziemniaka.
+B-jedz-ziemniak-m1,To jest ziemniak.
+B-jedz-ziemniak-m2,Gdzie jest ziemniak?
+B-jedz-ziemniak-m3,Tu jest ziemniak.
+B-jedz-pomidor-b1,Kupuję pomidora.
+B-jedz-pomidor-b2,Lubię pomidora.
+B-jedz-pomidor-b3,Mam pomidora.
+B-jedz-pomidor-m1,To jest pomidor.
+B-jedz-pomidor-m2,Gdzie jest pomidor?
+B-jedz-pomidor-m3,Tu jest pomidor.
+B-jedz-grzyb-b1,Kupuję grzyba.
+B-jedz-grzyb-b2,Lubię grzyba.
+B-jedz-grzyb-b3,Mam grzyba.
+B-jedz-grzyb-m1,To jest grzyb.
+B-jedz-grzyb-m2,Gdzie jest grzyb?
+B-jedz-grzyb-m3,Tu jest grzyb.
+B-jedz-kalafior-b1,Kupuję kalafiora.
+B-jedz-kalafior-b2,Lubię kalafiora.
+B-jedz-kalafior-b3,Mam kalafiora.
+B-jedz-kalafior-m1,To jest kalafior.
+B-jedz-kalafior-m2,Gdzie jest kalafior?
+B-jedz-kalafior-m3,Tu jest kalafior.
+B-jedz-banan-b1,Kupuję banan.
+B-jedz-banan-b2,Lubię banan.
+B-jedz-banan-b3,Mam banan.
+B-jedz-banan-m1,To jest banan.
+B-jedz-banan-m2,Gdzie jest banan?
+B-jedz-banan-m3,Tu jest banan.
+B-jedz-ananas-b1,Kupuję ananas.
+B-jedz-ananas-b2,Lubię ananas.
+B-jedz-ananas-b3,Mam ananas.
+B-jedz-ananas-m1,To jest ananas.
+B-jedz-ananas-m2,Gdzie jest ananas?
+B-jedz-ananas-m3,Tu jest ananas.
+B-jedz-arbuz-b1,Kupuję arbuz.
+B-jedz-arbuz-b2,Lubię arbuz.
+B-jedz-arbuz-b3,Mam arbuz.
+B-jedz-arbuz-m1,To jest arbuz.
+B-jedz-arbuz-m2,Gdzie jest arbuz?
+B-jedz-arbuz-m3,Tu jest arbuz.
+B-jedz-kotlet-b1,Kupuję kotlet.
+B-jedz-kotlet-b2,Lubię kotlet.
+B-jedz-kotlet-b3,Mam kotlet.
+B-jedz-kotlet-m1,To jest kotlet.
+B-jedz-kotlet-m2,Gdzie jest kotlet?
+B-jedz-kotlet-m3,Tu jest kotlet.
+B-jedz-kurczak-b1,Kupuję kurczaka.
+B-jedz-kurczak-b2,Lubię kurczaka.
+B-jedz-kurczak-b3,Mam kurczaka.
+B-jedz-kurczak-m1,To jest kurczak.
+B-jedz-kurczak-m2,Gdzie jest kurczak?
+B-jedz-kurczak-m3,Tu jest kurczak.
+B-jedz-losos-b1,Kupuję łososia.
+B-jedz-losos-b2,Lubię łososia.
+B-jedz-losos-b3,Mam łososia.
+B-jedz-losos-m1,To jest łosoś.
+B-jedz-losos-m2,Gdzie jest łosoś?
+B-jedz-losos-m3,Tu jest łosoś.
+B-jedz-dorsz-b1,Kupuję dorsza.
+B-jedz-dorsz-b2,Lubię dorsza.
+B-jedz-dorsz-b3,Mam dorsza.
+B-jedz-dorsz-m1,To jest dorsz.
+B-jedz-dorsz-m2,Gdzie jest dorsz?
+B-jedz-dorsz-m3,Tu jest dorsz.
+B-jedz-pstrag-b1,Kupuję pstrąga.
+B-jedz-pstrag-b2,Lubię pstrąga.
+B-jedz-pstrag-b3,Mam pstrąga.
+B-jedz-pstrag-m1,To jest pstrąg.
+B-jedz-pstrag-m2,Gdzie jest pstrąg?
+B-jedz-pstrag-m3,Tu jest pstrąg.
+B-jedz-indyk-b1,Kupuję indyka.
+B-jedz-indyk-b2,Lubię indyka.
+B-jedz-indyk-b3,Mam indyka.
+B-jedz-indyk-m1,To jest indyk.
+B-jedz-indyk-m2,Gdzie jest indyk?
+B-jedz-indyk-m3,Tu jest indyk.
+B-jedz-jablko-b1,Kupuję jabłko.
+B-jedz-jablko-b2,Lubię jabłko.
+B-jedz-jablko-b3,Mam jabłko.
+B-jedz-jablko-m1,To jest jabłko.
+B-jedz-jablko-m2,Gdzie jest jabłko?
+B-jedz-jablko-m3,Tu jest jabłko.
+B-jedz-jajko-b1,Kupuję jajko.
+B-jedz-jajko-b2,Lubię jajko.
+B-jedz-jajko-b3,Mam jajko.
+B-jedz-jajko-m1,To jest jajko.
+B-jedz-jajko-m2,Gdzie jest jajko?
+B-jedz-jajko-m3,Tu jest jajko.
+B-jedz-maslo-b1,Kupuję masło.
+B-jedz-maslo-b2,Lubię masło.
+B-jedz-maslo-b3,Mam masło.
+B-jedz-maslo-m1,To jest masło.
+B-jedz-maslo-m2,Gdzie jest masło?
+B-jedz-maslo-m3,Tu jest masło.
+B-jedz-mleko-b1,Kupuję mleko.
+B-jedz-mleko-b2,Lubię mleko.
+B-jedz-mleko-b3,Mam mleko.
+B-jedz-mleko-m1,To jest mleko.
+B-jedz-mleko-m2,Gdzie jest mleko?
+B-jedz-mleko-m3,Tu jest mleko.
+B-jedz-mieso-b1,Kupuję mięso.
+B-jedz-mieso-b2,Lubię mięso.
+B-jedz-mieso-b3,Mam mięso.
+B-jedz-mieso-m1,To jest mięso.
+B-jedz-mieso-m2,Gdzie jest mięso?
+B-jedz-mieso-m3,Tu jest mięso.
+B-jedz-ciasto-b1,Kupuję ciasto.
+B-jedz-ciasto-b2,Lubię ciasto.
+B-jedz-ciasto-b3,Mam ciasto.
+B-jedz-ciasto-m1,To jest ciasto.
+B-jedz-ciasto-m2,Gdzie jest ciasto?
+B-jedz-ciasto-m3,Tu jest ciasto.
+B-jedz-ciastko-b1,Kupuję ciastko.
+B-jedz-ciastko-b2,Lubię ciastko.
+B-jedz-ciastko-b3,Mam ciastko.
+B-jedz-ciastko-m1,To jest ciastko.
+B-jedz-ciastko-m2,Gdzie jest ciastko?
+B-jedz-ciastko-m3,Tu jest ciastko.
+B-jedz-wino-b1,Kupuję wino.
+B-jedz-wino-b2,Lubię wino.
+B-jedz-wino-b3,Mam wino.
+B-jedz-wino-m1,To jest wino.
+B-jedz-wino-m2,Gdzie jest wino?
+B-jedz-wino-m3,Tu jest wino.
+B-jedz-lody-b1,Kupuję lody.
+B-jedz-lody-b2,Lubię lody.
+B-jedz-lody-b3,Mam lody.
+B-jedz-lody-m1,To są lody.
+B-jedz-lody-m2,Gdzie są lody?
+B-jedz-lody-m3,Tu są lody.
+B-jedz-slodycze-b1,Kupuję słodycze.
+B-jedz-slodycze-b2,Lubię słodycze.
+B-jedz-slodycze-b3,Mam słodycze.
+B-jedz-slodycze-m1,To są słodycze.
+B-jedz-slodycze-m2,Gdzie są słodycze?
+B-jedz-slodycze-m3,Tu są słodycze.
+B-ludzie-brat-b1,Mam brata.
+B-ludzie-brat-b2,Kocham brata.
+B-ludzie-brat-b3,Widzę brata.
+B-ludzie-brat-m1,To jest brat.
+B-ludzie-brat-m2,Gdzie jest brat?
+B-ludzie-syn-b1,Mam syna.
+B-ludzie-syn-b2,Kocham syna.
+B-ludzie-syn-b3,Widzę syna.
+B-ludzie-syn-m1,To jest syn.
+B-ludzie-syn-m2,Gdzie jest syn?
+B-ludzie-ojciec-b1,Mam ojca.
+B-ludzie-ojciec-b2,Kocham ojca.
+B-ludzie-ojciec-b3,Widzę ojca.
+B-ludzie-ojciec-m1,To jest ojciec.
+B-ludzie-ojciec-m2,Gdzie jest ojciec?
+B-ludzie-dziadek-b1,Mam dziadka.
+B-ludzie-dziadek-b2,Kocham dziadka.
+B-ludzie-dziadek-b3,Widzę dziadka.
+B-ludzie-dziadek-m1,To jest dziadek.
+B-ludzie-dziadek-m2,Gdzie jest dziadek?
+B-ludzie-wujek-b1,Mam wujka.
+B-ludzie-wujek-b2,Kocham wujka.
+B-ludzie-wujek-b3,Widzę wujka.
+B-ludzie-wujek-m1,To jest wujek.
+B-ludzie-wujek-m2,Gdzie jest wujek?
+B-ludzie-kuzyn-b1,Mam kuzyna.
+B-ludzie-kuzyn-b2,Kocham kuzyna.
+B-ludzie-kuzyn-b3,Widzę kuzyna.
+B-ludzie-kuzyn-m1,To jest kuzyn.
+B-ludzie-kuzyn-m2,Gdzie jest kuzyn?
+B-ludzie-maz-b1,Mam męża.
+B-ludzie-maz-b2,Kocham męża.
+B-ludzie-maz-b3,Widzę męża.
+B-ludzie-maz-m1,To jest mąż.
+B-ludzie-maz-m2,Gdzie jest mąż?
+B-ludzie-chlopak-b1,Mam chłopaka.
+B-ludzie-chlopak-b2,Kocham chłopaka.
+B-ludzie-chlopak-b3,Widzę chłopaka.
+B-ludzie-chlopak-m1,To jest chłopak.
+B-ludzie-chlopak-m2,Gdzie jest chłopak?
+B-ludzie-bratanek-b1,Mam bratanka.
+B-ludzie-bratanek-b2,Kocham bratanka.
+B-ludzie-bratanek-b3,Widzę bratanka.
+B-ludzie-bratanek-m1,To jest bratanek.
+B-ludzie-bratanek-m2,Gdzie jest bratanek?
+B-ludzie-tesc-b1,Mam teścia.
+B-ludzie-tesc-b2,Kocham teścia.
+B-ludzie-tesc-b3,Widzę teścia.
+B-ludzie-tesc-m1,To jest teść.
+B-ludzie-tesc-m2,Gdzie jest teść?
+B-ludzie-znajomy-b1,Mam znajomego.
+B-ludzie-znajomy-b2,Kocham znajomego.
+B-ludzie-znajomy-b3,Widzę znajomego.
+B-ludzie-znajomy-m1,To jest znajomy.
+B-ludzie-znajomy-m2,Gdzie jest znajomy?
+B-ludzie-przewodnik-b1,Widzę przewodnika.
+B-ludzie-przewodnik-b2,Znam przewodnika.
+B-ludzie-przewodnik-b3,Czekam na przewodnika.
+B-ludzie-przewodnik-m1,To jest przewodnik.
+B-ludzie-przewodnik-m2,Gdzie jest przewodnik?
+B-ludzie-listonosz-b1,Widzę listonosza.
+B-ludzie-listonosz-b2,Znam listonosza.
+B-ludzie-listonosz-b3,Czekam na listonosza.
+B-ludzie-listonosz-m1,To jest listonosz.
+B-ludzie-listonosz-m2,Gdzie jest listonosz?
+B-ludzie-fryzjer-b1,Mam fryzjera.
+B-ludzie-fryzjer-b2,Znam fryzjera.
+B-ludzie-fryzjer-m1,To jest fryzjer.
+B-ludzie-fryzjer-m2,Gdzie jest fryzjer?
+B-ludzie-pies-b1,Mam psa.
+B-ludzie-pies-b2,Kocham psa.
+B-ludzie-pies-b3,Widzę psa.
+B-ludzie-pies-m1,To jest pies.
+B-ludzie-pies-m2,Gdzie jest pies?
+B-ludzie-kot-b1,Mam kota.
+B-ludzie-kot-b2,Kocham kota.
+B-ludzie-kot-b3,Widzę kota.
+B-ludzie-kot-m1,To jest kot.
+B-ludzie-kot-m2,Gdzie jest kot?
+B-ludzie-kon-b1,Mam konia.
+B-ludzie-kon-b2,Kocham konia.
+B-ludzie-kon-b3,Widzę konia.
+B-ludzie-kon-m1,To jest koń.
+B-ludzie-kon-m2,Gdzie jest koń?
+B-ludzie-smok-b1,Widzę smoka.
+B-ludzie-smok-b2,Znam smoka.
+B-ludzie-smok-m1,To jest smok.
+B-ludzie-smok-m2,Gdzie jest smok?
+B-ludzie-krol-b1,Widzę króla.
+B-ludzie-krol-b2,Znam króla.
+B-ludzie-krol-m1,To jest król.
+B-ludzie-krol-m2,Gdzie jest król?
+B-ludzie-tata-b1,Mam tatę.
+B-ludzie-tata-b2,Kocham tatę.
+B-ludzie-tata-b3,Widzę tatę.
+B-ludzie-tata-m1,To jest tata.
+B-ludzie-tata-m2,Gdzie jest tata?
+B-ludzie-turysta-b1,Widzę turystę.
+B-ludzie-turysta-b2,Znam turystę.
+B-ludzie-turysta-m1,To jest turysta.
+B-ludzie-turysta-m2,Gdzie jest turysta?
+B-ludzie-mama-b1,Mam mamę.
+B-ludzie-mama-b2,Kocham mamę.
+B-ludzie-mama-b3,Widzę mamę.
+B-ludzie-mama-m1,To jest mama.
+B-ludzie-mama-m2,Gdzie jest mama?
+B-ludzie-corka-b1,Mam córkę.
+B-ludzie-corka-b2,Kocham córkę.
+B-ludzie-corka-b3,Widzę córkę.
+B-ludzie-corka-m1,To jest córka.
+B-ludzie-corka-m2,Gdzie jest córka?
+B-ludzie-siostra-b1,Mam siostrę.
+B-ludzie-siostra-b2,Kocham siostrę.
+B-ludzie-siostra-b3,Widzę siostrę.
+B-ludzie-siostra-m1,To jest siostra.
+B-ludzie-siostra-m2,Gdzie jest siostra?
+B-ludzie-babcia-b1,Mam babcię.
+B-ludzie-babcia-b2,Kocham babcię.
+B-ludzie-babcia-b3,Widzę babcię.
+B-ludzie-babcia-m1,To jest babcia.
+B-ludzie-babcia-m2,Gdzie jest babcia?
+B-ludzie-ciocia-b1,Mam ciocię.
+B-ludzie-ciocia-b2,Kocham ciocię.
+B-ludzie-ciocia-b3,Widzę ciocię.
+B-ludzie-ciocia-m1,To jest ciocia.
+B-ludzie-ciocia-m2,Gdzie jest ciocia?
+B-ludzie-zona-b1,Mam żonę.
+B-ludzie-zona-b2,Kocham żonę.
+B-ludzie-zona-b3,Widzę żonę.
+B-ludzie-zona-m1,To jest żona.
+B-ludzie-zona-m2,Gdzie jest żona?
+B-ludzie-dziewczyna-b1,Mam dziewczynę.
+B-ludzie-dziewczyna-b2,Kocham dziewczynę.
+B-ludzie-dziewczyna-b3,Widzę dziewczynę.
+B-ludzie-dziewczyna-m1,To jest dziewczyna.
+B-ludzie-dziewczyna-m2,Gdzie jest dziewczyna?
+B-ludzie-kuzynka-b1,Mam kuzynkę.
+B-ludzie-kuzynka-b2,Kocham kuzynkę.
+B-ludzie-kuzynka-b3,Widzę kuzynkę.
+B-ludzie-kuzynka-m1,To jest kuzynka.
+B-ludzie-kuzynka-m2,Gdzie jest kuzynka?
+B-ludzie-siostrzenica-b1,Mam siostrzenicę.
+B-ludzie-siostrzenica-b2,Kocham siostrzenicę.
+B-ludzie-siostrzenica-b3,Widzę siostrzenicę.
+B-ludzie-siostrzenica-m1,To jest siostrzenica.
+B-ludzie-siostrzenica-m2,Gdzie jest siostrzenica?
+B-ludzie-przyjaciolka-b1,Mam przyjaciółkę.
+B-ludzie-przyjaciolka-b2,Kocham przyjaciółkę.
+B-ludzie-przyjaciolka-b3,Widzę przyjaciółkę.
+B-ludzie-przyjaciolka-m1,To jest przyjaciółka.
+B-ludzie-przyjaciolka-m2,Gdzie jest przyjaciółka?
+B-ludzie-kolezanka-b1,Mam koleżankę.
+B-ludzie-kolezanka-b2,Kocham koleżankę.
+B-ludzie-kolezanka-b3,Widzę koleżankę.
+B-ludzie-kolezanka-m1,To jest koleżanka.
+B-ludzie-kolezanka-m2,Gdzie jest koleżanka?
+B-ludzie-matka-b1,Mam matkę.
+B-ludzie-matka-b2,Kocham matkę.
+B-ludzie-matka-b3,Widzę matkę.
+B-ludzie-matka-m1,To jest matka.
+B-ludzie-matka-m2,Gdzie jest matka?
+B-ludzie-rodzina-b1,Mam rodzinę.
+B-ludzie-rodzina-b2,Kocham rodzinę.
+B-ludzie-rodzina-b3,Widzę rodzinę.
+B-ludzie-rodzina-m1,To jest rodzina.
+B-ludzie-rodzina-m2,Gdzie jest rodzina?
+B-ludzie-szwagierka-b1,Mam szwagierkę.
+B-ludzie-szwagierka-b2,Kocham szwagierkę.
+B-ludzie-szwagierka-b3,Widzę szwagierkę.
+B-ludzie-szwagierka-m1,To jest szwagierka.
+B-ludzie-szwagierka-m2,Gdzie jest szwagierka?
+B-ludzie-krolewna-b1,Widzę królewnę.
+B-ludzie-krolewna-b2,Znam królewnę.
+B-ludzie-krolewna-m1,To jest królewna.
+B-ludzie-krolewna-m2,Gdzie jest królewna?
+B-ludzie-bratowa-b1,Mam bratową.
+B-ludzie-bratowa-b2,Kocham bratową.
+B-ludzie-bratowa-b3,Widzę bratową.
+B-ludzie-bratowa-m1,To jest bratowa.
+B-ludzie-bratowa-m2,Gdzie jest bratowa?
+B-ludzie-tesciowa-b1,Mam teściową.
+B-ludzie-tesciowa-b2,Kocham teściową.
+B-ludzie-tesciowa-b3,Widzę teściową.
+B-ludzie-tesciowa-m1,To jest teściowa.
+B-ludzie-tesciowa-m2,Gdzie jest teściowa?
+B-ludzie-synowa-b1,Mam synową.
+B-ludzie-synowa-b2,Kocham synową.
+B-ludzie-synowa-b3,Widzę synową.
+B-ludzie-synowa-m1,To jest synowa.
+B-ludzie-synowa-m2,Gdzie jest synowa?
+B-ludzie-narzeczona-b1,Mam narzeczoną.
+B-ludzie-narzeczona-b2,Kocham narzeczoną.
+B-ludzie-narzeczona-b3,Widzę narzeczoną.
+B-ludzie-narzeczona-m1,To jest narzeczona.
+B-ludzie-narzeczona-m2,Gdzie jest narzeczona?
+B-ludzie-rodzenstwo-b1,Mam rodzeństwo.
+B-ludzie-rodzenstwo-b2,Kocham rodzeństwo.
+B-ludzie-rodzenstwo-b3,Widzę rodzeństwo.
+B-ludzie-rodzenstwo-m1,To jest rodzeństwo.
+B-ludzie-rodzenstwo-m2,Gdzie jest rodzeństwo?
+B-ludzie-dzieci-b1,Mam dzieci.
+B-ludzie-dzieci-b2,Kocham dzieci.
+B-ludzie-dzieci-b3,Widzę dzieci.
+B-ludzie-dzieci-m1,To są dzieci.
+B-ludzie-dzieci-m2,Gdzie są dzieci?
+B-ludzie-rodzice-b1,Mam rodziców.
+B-ludzie-rodzice-b2,Kocham rodziców.
+B-ludzie-rodzice-b3,Widzę rodziców.
+B-ludzie-rodzice-m1,To są rodzice.
+B-ludzie-rodzice-m2,Gdzie są rodzice?
+B-ludzie-dziadkowie-b1,Mam dziadków.
+B-ludzie-dziadkowie-b2,Kocham dziadków.
+B-ludzie-dziadkowie-b3,Widzę dziadków.
+B-ludzie-dziadkowie-m1,To są dziadkowie.
+B-ludzie-dziadkowie-m2,Gdzie są dziadkowie?
+B-ubr-bluzka-b1,Kupuję bluzkę.
+B-ubr-bluzka-b2,Mam bluzkę.
+B-ubr-bluzka-b3,Biorę bluzkę.
+B-ubr-bluzka-m1,To jest bluzka.
+B-ubr-bluzka-m2,Gdzie jest bluzka?
+B-ubr-czapka-b1,Kupuję czapkę.
+B-ubr-czapka-b2,Mam czapkę.
+B-ubr-czapka-b3,Biorę czapkę.
+B-ubr-czapka-m1,To jest czapka.
+B-ubr-czapka-m2,Gdzie jest czapka?
+B-ubr-chustka-b1,Kupuję chustkę.
+B-ubr-chustka-b2,Mam chustkę.
+B-ubr-chustka-b3,Biorę chustkę.
+B-ubr-chustka-m1,To jest chustka.
+B-ubr-chustka-m2,Gdzie jest chustka?
+B-ubr-spodnica-b1,Kupuję spódnicę.
+B-ubr-spodnica-b2,Mam spódnicę.
+B-ubr-spodnica-b3,Biorę spódnicę.
+B-ubr-spodnica-m1,To jest spódnica.
+B-ubr-spodnica-m2,Gdzie jest spódnica?
+B-ubr-sukienka-b1,Kupuję sukienkę.
+B-ubr-sukienka-b2,Mam sukienkę.
+B-ubr-sukienka-b3,Biorę sukienkę.
+B-ubr-sukienka-m1,To jest sukienka.
+B-ubr-sukienka-m2,Gdzie jest sukienka?
+B-ubr-kamizelka-b1,Kupuję kamizelkę.
+B-ubr-kamizelka-b2,Mam kamizelkę.
+B-ubr-kamizelka-b3,Biorę kamizelkę.
+B-ubr-kamizelka-m1,To jest kamizelka.
+B-ubr-kamizelka-m2,Gdzie jest kamizelka?
+B-ubr-koszula-b1,Kupuję koszulę.
+B-ubr-koszula-b2,Mam koszulę.
+B-ubr-koszula-b3,Biorę koszulę.
+B-ubr-koszula-m1,To jest koszula.
+B-ubr-koszula-m2,Gdzie jest koszula?
+B-ubr-kurtka-b1,Kupuję kurtkę.
+B-ubr-kurtka-b2,Mam kurtkę.
+B-ubr-kurtka-b3,Biorę kurtkę.
+B-ubr-kurtka-m1,To jest kurtka.
+B-ubr-kurtka-m2,Gdzie jest kurtka?
+B-ubr-marynarka-b1,Kupuję marynarkę.
+B-ubr-marynarka-b2,Mam marynarkę.
+B-ubr-marynarka-b3,Biorę marynarkę.
+B-ubr-marynarka-m1,To jest marynarka.
+B-ubr-marynarka-m2,Gdzie jest marynarka?
+B-ubr-szalik-b1,Kupuję szalik.
+B-ubr-szalik-b2,Mam szalik.
+B-ubr-szalik-b3,Biorę szalik.
+B-ubr-szalik-m1,To jest szalik.
+B-ubr-szalik-m2,Gdzie jest szalik?
+B-ubr-sweter-b1,Kupuję sweter.
+B-ubr-sweter-b2,Mam sweter.
+B-ubr-sweter-b3,Biorę sweter.
+B-ubr-sweter-m1,To jest sweter.
+B-ubr-sweter-m2,Gdzie jest sweter?
+B-ubr-zakiet-b1,Kupuję żakiet.
+B-ubr-zakiet-b2,Mam żakiet.
+B-ubr-zakiet-b3,Biorę żakiet.
+B-ubr-zakiet-m1,To jest żakiet.
+B-ubr-zakiet-m2,Gdzie jest żakiet?
+B-ubr-dres-b1,Kupuję dres.
+B-ubr-dres-b2,Mam dres.
+B-ubr-dres-b3,Biorę dres.
+B-ubr-dres-m1,To jest dres.
+B-ubr-dres-m2,Gdzie jest dres?
+B-ubr-garnitur-b1,Kupuję garnitur.
+B-ubr-garnitur-b2,Mam garnitur.
+B-ubr-garnitur-b3,Biorę garnitur.
+B-ubr-garnitur-m1,To jest garnitur.
+B-ubr-garnitur-m2,Gdzie jest garnitur?
+B-ubr-kapelusz-b1,Kupuję kapelusz.
+B-ubr-kapelusz-b2,Mam kapelusz.
+B-ubr-kapelusz-b3,Biorę kapelusz.
+B-ubr-kapelusz-m1,To jest kapelusz.
+B-ubr-kapelusz-m2,Gdzie jest kapelusz?
+B-ubr-kostium-b1,Kupuję kostium.
+B-ubr-kostium-b2,Mam kostium.
+B-ubr-kostium-b3,Biorę kostium.
+B-ubr-kostium-m1,To jest kostium.
+B-ubr-kostium-m2,Gdzie jest kostium?
+B-ubr-krawat-b1,Kupuję krawat.
+B-ubr-krawat-b2,Mam krawat.
+B-ubr-krawat-b3,Biorę krawat.
+B-ubr-krawat-m1,To jest krawat.
+B-ubr-krawat-m2,Gdzie jest krawat?
+B-ubr-plaszcz-b1,Kupuję płaszcz.
+B-ubr-plaszcz-b2,Mam płaszcz.
+B-ubr-plaszcz-b3,Biorę płaszcz.
+B-ubr-plaszcz-m1,To jest płaszcz.
+B-ubr-plaszcz-m2,Gdzie jest płaszcz?
+B-ubr-podkoszulek-b1,Kupuję podkoszulek.
+B-ubr-podkoszulek-b2,Mam podkoszulek.
+B-ubr-podkoszulek-b3,Biorę podkoszulek.
+B-ubr-podkoszulek-m1,To jest podkoszulek.
+B-ubr-podkoszulek-m2,Gdzie jest podkoszulek?
+B-ubr-pasek-b1,Kupuję pasek.
+B-ubr-pasek-b2,Mam pasek.
+B-ubr-pasek-b3,Biorę pasek.
+B-ubr-pasek-m1,To jest pasek.
+B-ubr-pasek-m2,Gdzie jest pasek?
+B-ubr-ubranie-b1,Kupuję ubranie.
+B-ubr-ubranie-b2,Mam ubranie.
+B-ubr-ubranie-b3,Biorę ubranie.
+B-ubr-ubranie-m1,To jest ubranie.
+B-ubr-ubranie-m2,Gdzie jest ubranie?
+B-ubr-spodnie-b1,Kupuję spodnie.
+B-ubr-spodnie-b2,Mam spodnie.
+B-ubr-spodnie-b3,Biorę spodnie.
+B-ubr-spodnie-m1,To są spodnie.
+B-ubr-spodnie-m2,Gdzie są spodnie?
+B-ubr-szorty-b1,Kupuję szorty.
+B-ubr-szorty-b2,Mam szorty.
+B-ubr-szorty-b3,Biorę szorty.
+B-ubr-szorty-m1,To są szorty.
+B-ubr-szorty-m2,Gdzie są szorty?
+B-ubr-rajstopy-b1,Kupuję rajstopy.
+B-ubr-rajstopy-b2,Mam rajstopy.
+B-ubr-rajstopy-b3,Biorę rajstopy.
+B-ubr-rajstopy-m1,To są rajstopy.
+B-ubr-rajstopy-m2,Gdzie są rajstopy?
+B-ubr-buty-b1,Kupuję buty.
+B-ubr-buty-b2,Mam buty.
+B-ubr-buty-b3,Biorę buty.
+B-ubr-buty-m1,To są buty.
+B-ubr-buty-m2,Gdzie są buty?
+B-ubr-skarpety-b1,Kupuję skarpety.
+B-ubr-skarpety-b2,Mam skarpety.
+B-ubr-skarpety-b3,Biorę skarpety.
+B-ubr-skarpety-m1,To są skarpety.
+B-ubr-skarpety-m2,Gdzie są skarpety?
+B-ubr-rekawiczki-b1,Kupuję rękawiczki.
+B-ubr-rekawiczki-b2,Mam rękawiczki.
+B-ubr-rekawiczki-b3,Biorę rękawiczki.
+B-ubr-rekawiczki-m1,To są rękawiczki.
+B-ubr-rekawiczki-m2,Gdzie są rękawiczki?
+B-ubr-adidasy-b1,Kupuję adidasy.
+B-ubr-adidasy-b2,Mam adidasy.
+B-ubr-adidasy-b3,Biorę adidasy.
+B-ubr-adidasy-m1,To są adidasy.
+B-ubr-adidasy-m2,Gdzie są adidasy?
+B-ubr-sandaly-b1,Kupuję sandały.
+B-ubr-sandaly-b2,Mam sandały.
+B-ubr-sandaly-b3,Biorę sandały.
+B-ubr-sandaly-m1,To są sandały.
+B-ubr-sandaly-m2,Gdzie są sandały?
+B-dom-lampa-b1,Kupuję lampę.
+B-dom-lampa-b2,Mam lampę.
+B-dom-lampa-b3,Widzę lampę.
+B-dom-lampa-m1,To jest lampa.
+B-dom-lampa-m2,Gdzie jest lampa?
+B-dom-lampa-m3,Tu jest lampa.
+B-dom-lodowka-b1,Kupuję lodówkę.
+B-dom-lodowka-b2,Mam lodówkę.
+B-dom-lodowka-b3,Widzę lodówkę.
+B-dom-lodowka-m1,To jest lodówka.
+B-dom-lodowka-m2,Gdzie jest lodówka?
+B-dom-lodowka-m3,Tu jest lodówka.
+B-dom-sofa-b1,Kupuję sofę.
+B-dom-sofa-b2,Mam sofę.
+B-dom-sofa-b3,Widzę sofę.
+B-dom-sofa-m1,To jest sofa.
+B-dom-sofa-m2,Gdzie jest sofa?
+B-dom-sofa-m3,Tu jest sofa.
+B-dom-szafa-b1,Kupuję szafę.
+B-dom-szafa-b2,Mam szafę.
+B-dom-szafa-b3,Widzę szafę.
+B-dom-szafa-m1,To jest szafa.
+B-dom-szafa-m2,Gdzie jest szafa?
+B-dom-szafa-m3,Tu jest szafa.
+B-dom-szafka-b1,Kupuję szafkę.
+B-dom-szafka-b2,Mam szafkę.
+B-dom-szafka-b3,Widzę szafkę.
+B-dom-szafka-m1,To jest szafka.
+B-dom-szafka-m2,Gdzie jest szafka?
+B-dom-szafka-m3,Tu jest szafka.
+B-dom-zmywarka-b1,Kupuję zmywarkę.
+B-dom-zmywarka-b2,Mam zmywarkę.
+B-dom-zmywarka-b3,Widzę zmywarkę.
+B-dom-zmywarka-m1,To jest zmywarka.
+B-dom-zmywarka-m2,Gdzie jest zmywarka?
+B-dom-zmywarka-m3,Tu jest zmywarka.
+B-dom-komoda-b1,Kupuję komodę.
+B-dom-komoda-b2,Mam komodę.
+B-dom-komoda-b3,Widzę komodę.
+B-dom-komoda-m1,To jest komoda.
+B-dom-komoda-m2,Gdzie jest komoda?
+B-dom-komoda-m3,Tu jest komoda.
+B-dom-kuchenka-b1,Kupuję kuchenkę.
+B-dom-kuchenka-b2,Mam kuchenkę.
+B-dom-kuchenka-b3,Widzę kuchenkę.
+B-dom-kuchenka-m1,To jest kuchenka.
+B-dom-kuchenka-m2,Gdzie jest kuchenka?
+B-dom-kuchenka-m3,Tu jest kuchenka.
+B-dom-poduszka-b1,Kupuję poduszkę.
+B-dom-poduszka-b2,Mam poduszkę.
+B-dom-poduszka-b3,Widzę poduszkę.
+B-dom-poduszka-m1,To jest poduszka.
+B-dom-poduszka-m2,Gdzie jest poduszka?
+B-dom-poduszka-m3,Tu jest poduszka.
+B-dom-polka-b1,Kupuję półkę.
+B-dom-polka-b2,Mam półkę.
+B-dom-polka-b3,Widzę półkę.
+B-dom-polka-m1,To jest półka.
+B-dom-polka-m2,Gdzie jest półka?
+B-dom-polka-m3,Tu jest półka.
+B-dom-pralka-b1,Kupuję pralkę.
+B-dom-pralka-b2,Mam pralkę.
+B-dom-pralka-b3,Widzę pralkę.
+B-dom-pralka-m1,To jest pralka.
+B-dom-pralka-m2,Gdzie jest pralka?
+B-dom-pralka-m3,Tu jest pralka.
+B-dom-lyzka-b1,Kupuję łyżkę.
+B-dom-lyzka-b2,Mam łyżkę.
+B-dom-lyzka-b3,Widzę łyżkę.
+B-dom-lyzka-m1,To jest łyżka.
+B-dom-lyzka-m2,Gdzie jest łyżka?
+B-dom-lyzka-m3,Tu jest łyżka.
+B-dom-lyzeczka-b1,Kupuję łyżeczkę.
+B-dom-lyzeczka-b2,Mam łyżeczkę.
+B-dom-lyzeczka-b3,Widzę łyżeczkę.
+B-dom-lyzeczka-m1,To jest łyżeczka.
+B-dom-lyzeczka-m2,Gdzie jest łyżeczka?
+B-dom-lyzeczka-m3,Tu jest łyżeczka.
+B-dom-szklanka-b1,Kupuję szklankę.
+B-dom-szklanka-b2,Mam szklankę.
+B-dom-szklanka-b3,Widzę szklankę.
+B-dom-szklanka-m1,To jest szklanka.
+B-dom-szklanka-m2,Gdzie jest szklanka?
+B-dom-szklanka-m3,Tu jest szklanka.
+B-dom-filizanka-b1,Kupuję filiżankę.
+B-dom-filizanka-b2,Mam filiżankę.
+B-dom-filizanka-b3,Widzę filiżankę.
+B-dom-filizanka-m1,To jest filiżanka.
+B-dom-filizanka-m2,Gdzie jest filiżanka?
+B-dom-filizanka-m3,Tu jest filiżanka.
+B-dom-miska-b1,Kupuję miskę.
+B-dom-miska-b2,Mam miskę.
+B-dom-miska-b3,Widzę miskę.
+B-dom-miska-m1,To jest miska.
+B-dom-miska-m2,Gdzie jest miska?
+B-dom-miska-m3,Tu jest miska.
+B-dom-patelnia-b1,Kupuję patelnię.
+B-dom-patelnia-b2,Mam patelnię.
+B-dom-patelnia-b3,Widzę patelnię.
+B-dom-patelnia-m1,To jest patelnia.
+B-dom-patelnia-m2,Gdzie jest patelnia?
+B-dom-patelnia-m3,Tu jest patelnia.
+B-dom-dywan-b1,Kupuję dywan.
+B-dom-dywan-b2,Mam dywan.
+B-dom-dywan-b3,Widzę dywan.
+B-dom-dywan-m1,To jest dywan.
+B-dom-dywan-m2,Gdzie jest dywan?
+B-dom-dywan-m3,Tu jest dywan.
+B-dom-fotel-b1,Kupuję fotel.
+B-dom-fotel-b2,Mam fotel.
+B-dom-fotel-b3,Widzę fotel.
+B-dom-fotel-m1,To jest fotel.
+B-dom-fotel-m2,Gdzie jest fotel?
+B-dom-fotel-m3,Tu jest fotel.
+B-dom-obraz-b1,Kupuję obraz.
+B-dom-obraz-b2,Mam obraz.
+B-dom-obraz-b3,Widzę obraz.
+B-dom-obraz-m1,To jest obraz.
+B-dom-obraz-m2,Gdzie jest obraz?
+B-dom-obraz-m3,Tu jest obraz.
+B-dom-regal-b1,Kupuję regał.
+B-dom-regal-b2,Mam regał.
+B-dom-regal-b3,Widzę regał.
+B-dom-regal-m1,To jest regał.
+B-dom-regal-m2,Gdzie jest regał?
+B-dom-regal-m3,Tu jest regał.
+B-dom-telewizor-b1,Kupuję telewizor.
+B-dom-telewizor-b2,Mam telewizor.
+B-dom-telewizor-b3,Widzę telewizor.
+B-dom-telewizor-m1,To jest telewizor.
+B-dom-telewizor-m2,Gdzie jest telewizor?
+B-dom-telewizor-m3,Tu jest telewizor.
+B-dom-wieszak-b1,Kupuję wieszak.
+B-dom-wieszak-b2,Mam wieszak.
+B-dom-wieszak-b3,Widzę wieszak.
+B-dom-wieszak-m1,To jest wieszak.
+B-dom-wieszak-m2,Gdzie jest wieszak?
+B-dom-wieszak-m3,Tu jest wieszak.
+B-dom-czajnik-b1,Kupuję czajnik.
+B-dom-czajnik-b2,Mam czajnik.
+B-dom-czajnik-b3,Widzę czajnik.
+B-dom-czajnik-m1,To jest czajnik.
+B-dom-czajnik-m2,Gdzie jest czajnik?
+B-dom-czajnik-m3,Tu jest czajnik.
+B-dom-garnek-b1,Kupuję garnek.
+B-dom-garnek-b2,Mam garnek.
+B-dom-garnek-b3,Widzę garnek.
+B-dom-garnek-m1,To jest garnek.
+B-dom-garnek-m2,Gdzie jest garnek?
+B-dom-garnek-m3,Tu jest garnek.
+B-dom-noz-b1,Kupuję nóż.
+B-dom-noz-b2,Mam nóż.
+B-dom-noz-b3,Widzę nóż.
+B-dom-noz-m1,To jest nóż.
+B-dom-noz-m2,Gdzie jest nóż?
+B-dom-noz-m3,Tu jest nóż.
+B-dom-talerz-b1,Kupuję talerz.
+B-dom-talerz-b2,Mam talerz.
+B-dom-talerz-b3,Widzę talerz.
+B-dom-talerz-m1,To jest talerz.
+B-dom-talerz-m2,Gdzie jest talerz?
+B-dom-talerz-m3,Tu jest talerz.
+B-dom-widelec-b1,Kupuję widelec.
+B-dom-widelec-b2,Mam widelec.
+B-dom-widelec-b3,Widzę widelec.
+B-dom-widelec-m1,To jest widelec.
+B-dom-widelec-m2,Gdzie jest widelec?
+B-dom-widelec-m3,Tu jest widelec.
+B-dom-stol-b1,Kupuję stół.
+B-dom-stol-b2,Mam stół.
+B-dom-stol-b3,Widzę stół.
+B-dom-stol-m1,To jest stół.
+B-dom-stol-m2,Gdzie jest stół?
+B-dom-stol-m3,Tu jest stół.
+B-dom-kubek-b1,Kupuję kubek.
+B-dom-kubek-b2,Mam kubek.
+B-dom-kubek-b3,Widzę kubek.
+B-dom-kubek-m1,To jest kubek.
+B-dom-kubek-m2,Gdzie jest kubek?
+B-dom-kubek-m3,Tu jest kubek.
+B-dom-biurko-b1,Kupuję biurko.
+B-dom-biurko-b2,Mam biurko.
+B-dom-biurko-b3,Widzę biurko.
+B-dom-biurko-m1,To jest biurko.
+B-dom-biurko-m2,Gdzie jest biurko?
+B-dom-biurko-m3,Tu jest biurko.
+B-dom-lustro-b1,Kupuję lustro.
+B-dom-lustro-b2,Mam lustro.
+B-dom-lustro-b3,Widzę lustro.
+B-dom-lustro-m1,To jest lustro.
+B-dom-lustro-m2,Gdzie jest lustro?
+B-dom-lustro-m3,Tu jest lustro.
+B-dom-lozko-b1,Kupuję łóżko.
+B-dom-lozko-b2,Mam łóżko.
+B-dom-lozko-b3,Widzę łóżko.
+B-dom-lozko-m1,To jest łóżko.
+B-dom-lozko-m2,Gdzie jest łóżko?
+B-dom-lozko-m3,Tu jest łóżko.
+B-dom-krzeslo-b1,Kupuję krzesło.
+B-dom-krzeslo-b2,Mam krzesło.
+B-dom-krzeslo-b3,Widzę krzesło.
+B-dom-krzeslo-m1,To jest krzesło.
+B-dom-krzeslo-m2,Gdzie jest krzesło?
+B-dom-krzeslo-m3,Tu jest krzesło.
+B-miasto-katedra-b1,Widzę katedrę.
+B-miasto-katedra-b2,Oglądam katedrę.
+B-miasto-katedra-m1,To jest katedra.
+B-miasto-katedra-m2,Gdzie jest katedra?
+B-miasto-rzeka-b1,Widzę rzekę.
+B-miasto-rzeka-b2,Oglądam rzekę.
+B-miasto-rzeka-m1,To jest rzeka.
+B-miasto-rzeka-m2,Gdzie jest rzeka?
+B-miasto-kamienica-b1,Widzę kamienicę.
+B-miasto-kamienica-b2,Oglądam kamienicę.
+B-miasto-kamienica-m1,To jest kamienica.
+B-miasto-kamienica-m2,Gdzie jest kamienica?
+B-miasto-wieza-b1,Widzę wieżę.
+B-miasto-wieza-b2,Oglądam wieżę.
+B-miasto-wieza-m1,To jest wieża.
+B-miasto-wieza-m2,Gdzie jest wieża?
+B-miasto-wyspa-b1,Widzę wyspę.
+B-miasto-wyspa-b2,Oglądam wyspę.
+B-miasto-wyspa-m1,To jest wyspa.
+B-miasto-wyspa-m2,Gdzie jest wyspa?
+B-miasto-zamek-b1,Widzę zamek.
+B-miasto-zamek-b2,Oglądam zamek.
+B-miasto-zamek-m1,To jest zamek.
+B-miasto-zamek-m2,Gdzie jest zamek?
+B-miasto-kosciol-b1,Widzę kościół.
+B-miasto-kosciol-b2,Oglądam kościół.
+B-miasto-kosciol-m1,To jest kościół.
+B-miasto-kosciol-m2,Gdzie jest kościół?
+B-miasto-rynek-b1,Widzę rynek.
+B-miasto-rynek-b2,Oglądam rynek.
+B-miasto-rynek-m1,To jest rynek.
+B-miasto-rynek-m2,Gdzie jest rynek?
+B-miasto-ratusz-b1,Widzę ratusz.
+B-miasto-ratusz-b2,Oglądam ratusz.
+B-miasto-ratusz-m1,To jest ratusz.
+B-miasto-ratusz-m2,Gdzie jest ratusz?
+B-miasto-pomnik-b1,Widzę pomnik.
+B-miasto-pomnik-b2,Oglądam pomnik.
+B-miasto-pomnik-m1,To jest pomnik.
+B-miasto-pomnik-m2,Gdzie jest pomnik?
+B-miasto-plac-b1,Widzę plac.
+B-miasto-plac-b2,Oglądam plac.
+B-miasto-plac-m1,To jest plac.
+B-miasto-plac-m2,Gdzie jest plac?
+B-miasto-most-b1,Widzę most.
+B-miasto-most-b2,Oglądam most.
+B-miasto-most-m1,To jest most.
+B-miasto-most-m2,Gdzie jest most?
+B-miasto-dworzec-b1,Widzę dworzec.
+B-miasto-dworzec-b2,Oglądam dworzec.
+B-miasto-dworzec-m1,To jest dworzec.
+B-miasto-dworzec-m2,Gdzie jest dworzec?
+B-miasto-zabytek-b1,Widzę zabytek.
+B-miasto-zabytek-b2,Oglądam zabytek.
+B-miasto-zabytek-m1,To jest zabytek.
+B-miasto-zabytek-m2,Gdzie jest zabytek?
+B-miasto-las-b1,Widzę las.
+B-miasto-las-b2,Oglądam las.
+B-miasto-las-m1,To jest las.
+B-miasto-las-m2,Gdzie jest las?
+B-miasto-miasto-b1,Widzę miasto.
+B-miasto-miasto-b2,Oglądam miasto.
+B-miasto-miasto-m1,To jest miasto.
+B-miasto-miasto-m2,Gdzie jest miasto?
+B-miasto-jezioro-b1,Widzę jezioro.
+B-miasto-jezioro-b2,Oglądam jezioro.
+B-miasto-jezioro-m1,To jest jezioro.
+B-miasto-jezioro-m2,Gdzie jest jezioro?
+B-miasto-morze-b1,Widzę morze.
+B-miasto-morze-b2,Oglądam morze.
+B-miasto-morze-m1,To jest morze.
+B-miasto-morze-m2,Gdzie jest morze?
+B-miasto-taksowka-b1,Czekam na taksówkę.
+B-miasto-taksowka-b2,Widzę taksówkę.
+B-miasto-taksowka-m1,To jest taksówka.
+B-miasto-taksowka-m2,Gdzie jest taksówka?
+B-miasto-winda-b1,Czekam na windę.
+B-miasto-winda-b2,Widzę windę.
+B-miasto-winda-m1,To jest winda.
+B-miasto-winda-m2,Gdzie jest winda?
+B-miasto-autobus-b1,Czekam na autobus.
+B-miasto-autobus-b2,Widzę autobus.
+B-miasto-autobus-m1,To jest autobus.
+B-miasto-autobus-m2,Gdzie jest autobus?
+B-miasto-tramwaj-b1,Czekam na tramwaj.
+B-miasto-tramwaj-b2,Widzę tramwaj.
+B-miasto-tramwaj-m1,To jest tramwaj.
+B-miasto-tramwaj-m2,Gdzie jest tramwaj?
+B-miasto-pociag-b1,Czekam na pociąg.
+B-miasto-pociag-b2,Widzę pociąg.
+B-miasto-pociag-m1,To jest pociąg.
+B-miasto-pociag-m2,Gdzie jest pociąg?
+B-miasto-samochod-b1,Mam samochód.
+B-miasto-samochod-b2,Kupuję samochód.
+B-miasto-samochod-b3,Widzę samochód.
+B-miasto-samochod-m1,To jest samochód.
+B-miasto-samochod-m2,Gdzie jest samochód?
+B-miasto-rower-b1,Mam rower.
+B-miasto-rower-b2,Kupuję rower.
+B-miasto-rower-b3,Widzę rower.
+B-miasto-rower-m1,To jest rower.
+B-miasto-rower-m2,Gdzie jest rower?
+B-miasto-motocykl-b1,Mam motocykl.
+B-miasto-motocykl-b2,Kupuję motocykl.
+B-miasto-motocykl-b3,Widzę motocykl.
+B-miasto-motocykl-m1,To jest motocykl.
+B-miasto-motocykl-m2,Gdzie jest motocykl?
+B-miasto-metro-b1,Czekam na metro.
+B-miasto-metro-b2,Widzę metro.
+B-miasto-metro-m1,To jest metro.
+B-miasto-metro-m2,Gdzie jest metro?
+B-rzeczy-ksiazka-b1,Czytam książkę.
+B-rzeczy-ksiazka-b2,Mam książkę.
+B-rzeczy-ksiazka-b3,Kupuję książkę.
+B-rzeczy-ksiazka-m1,To jest książka.
+B-rzeczy-ksiazka-m2,Gdzie jest książka?
+B-rzeczy-gazeta-b1,Czytam gazetę.
+B-rzeczy-gazeta-b2,Kupuję gazetę.
+B-rzeczy-gazeta-m1,To jest gazeta.
+B-rzeczy-gazeta-m2,Gdzie jest gazeta?
+B-rzeczy-torba-b1,Mam torbę.
+B-rzeczy-torba-b2,Kupuję torbę.
+B-rzeczy-torba-b3,Widzę torbę.
+B-rzeczy-torba-m1,To jest torba.
+B-rzeczy-torba-m2,Gdzie jest torba?
+B-rzeczy-komorka-b1,Mam komórkę.
+B-rzeczy-komorka-b2,Kupuję komórkę.
+B-rzeczy-komorka-b3,Widzę komórkę.
+B-rzeczy-komorka-m1,To jest komórka.
+B-rzeczy-komorka-m2,Gdzie jest komórka?
+B-rzeczy-gumka-b1,Mam gumkę.
+B-rzeczy-gumka-b2,Kupuję gumkę.
+B-rzeczy-gumka-b3,Widzę gumkę.
+B-rzeczy-gumka-m1,To jest gumka.
+B-rzeczy-gumka-m2,Gdzie jest gumka?
+B-rzeczy-mapa-b1,Mam mapę.
+B-rzeczy-mapa-b2,Kupuję mapę.
+B-rzeczy-mapa-b3,Widzę mapę.
+B-rzeczy-mapa-m1,To jest mapa.
+B-rzeczy-mapa-m2,Gdzie jest mapa?
+B-rzeczy-koperta-b1,Mam kopertę.
+B-rzeczy-koperta-b2,Kupuję kopertę.
+B-rzeczy-koperta-b3,Widzę kopertę.
+B-rzeczy-koperta-m1,To jest koperta.
+B-rzeczy-koperta-m2,Gdzie jest koperta?
+B-rzeczy-pocztowka-b1,Piszę pocztówkę.
+B-rzeczy-pocztowka-b2,Kupuję pocztówkę.
+B-rzeczy-pocztowka-b3,Mam pocztówkę.
+B-rzeczy-pocztowka-m1,To jest pocztówka.
+B-rzeczy-pocztowka-m2,Gdzie jest pocztówka?
+B-rzeczy-paczka-b1,Mam paczkę.
+B-rzeczy-paczka-b2,Czekam na paczkę.
+B-rzeczy-paczka-m1,To jest paczka.
+B-rzeczy-paczka-m2,Gdzie jest paczka?
+B-rzeczy-butelka-b1,Mam butelkę.
+B-rzeczy-butelka-b2,Kupuję butelkę.
+B-rzeczy-butelka-b3,Widzę butelkę.
+B-rzeczy-butelka-m1,To jest butelka.
+B-rzeczy-butelka-m2,Gdzie jest butelka?
+B-rzeczy-pamiatka-b1,Mam pamiątkę.
+B-rzeczy-pamiatka-b2,Kupuję pamiątkę.
+B-rzeczy-pamiatka-b3,Widzę pamiątkę.
+B-rzeczy-pamiatka-m1,To jest pamiątka.
+B-rzeczy-pamiatka-m2,Gdzie jest pamiątka?
+B-rzeczy-legenda-b1,Czytam legendę.
+B-rzeczy-legenda-b2,Znam legendę.
+B-rzeczy-legenda-m1,To jest legenda.
+B-rzeczy-legenda-m2,Gdzie jest legenda?
+B-rzeczy-historia-b1,Czytam historię.
+B-rzeczy-historia-b2,Znam historię.
+B-rzeczy-historia-m1,To jest historia.
+B-rzeczy-historia-m2,Gdzie jest historia?
+B-rzeczy-olowek-b1,Mam ołówek.
+B-rzeczy-olowek-b2,Kupuję ołówek.
+B-rzeczy-olowek-b3,Widzę ołówek.
+B-rzeczy-olowek-m1,To jest ołówek.
+B-rzeczy-olowek-m2,Gdzie jest ołówek?
+B-rzeczy-zeszyt-b1,Mam zeszyt.
+B-rzeczy-zeszyt-b2,Kupuję zeszyt.
+B-rzeczy-zeszyt-b3,Widzę zeszyt.
+B-rzeczy-zeszyt-m1,To jest zeszyt.
+B-rzeczy-zeszyt-m2,Gdzie jest zeszyt?
+B-rzeczy-dlugopis-b1,Mam długopis.
+B-rzeczy-dlugopis-b2,Kupuję długopis.
+B-rzeczy-dlugopis-b3,Widzę długopis.
+B-rzeczy-dlugopis-m1,To jest długopis.
+B-rzeczy-dlugopis-m2,Gdzie jest długopis?
+B-rzeczy-slownik-b1,Mam słownik.
+B-rzeczy-slownik-b2,Kupuję słownik.
+B-rzeczy-slownik-b3,Widzę słownik.
+B-rzeczy-slownik-m1,To jest słownik.
+B-rzeczy-slownik-m2,Gdzie jest słownik?
+B-rzeczy-plecak-b1,Mam plecak.
+B-rzeczy-plecak-b2,Kupuję plecak.
+B-rzeczy-plecak-b3,Widzę plecak.
+B-rzeczy-plecak-m1,To jest plecak.
+B-rzeczy-plecak-m2,Gdzie jest plecak?
+B-rzeczy-portfel-b1,Mam portfel.
+B-rzeczy-portfel-b2,Kupuję portfel.
+B-rzeczy-portfel-b3,Widzę portfel.
+B-rzeczy-portfel-m1,To jest portfel.
+B-rzeczy-portfel-m2,Gdzie jest portfel?
+B-rzeczy-znaczek-b1,Mam znaczek.
+B-rzeczy-znaczek-b2,Kupuję znaczek.
+B-rzeczy-znaczek-b3,Widzę znaczek.
+B-rzeczy-znaczek-m1,To jest znaczek.
+B-rzeczy-znaczek-m2,Gdzie jest znaczek?
+B-rzeczy-bilet-b1,Mam bilet.
+B-rzeczy-bilet-b2,Kupuję bilet.
+B-rzeczy-bilet-b3,Widzę bilet.
+B-rzeczy-bilet-m1,To jest bilet.
+B-rzeczy-bilet-m2,Gdzie jest bilet?
+B-rzeczy-list-b1,Piszę list.
+B-rzeczy-list-b2,Czytam list.
+B-rzeczy-list-b3,Mam list.
+B-rzeczy-list-m1,To jest list.
+B-rzeczy-list-m2,Gdzie jest list?
+B-rzeczy-film-b1,Oglądam film.
+B-rzeczy-film-b2,Lubię film.
+B-rzeczy-film-m1,To jest film.
+B-rzeczy-film-m2,Gdzie jest film?
+B-rzeczy-mecz-b1,Oglądam mecz.
+B-rzeczy-mecz-b2,Lubię mecz.
+B-rzeczy-mecz-m1,To jest mecz.
+B-rzeczy-mecz-m2,Gdzie jest mecz?
+B-rzeczy-paszport-b1,Mam paszport.
+B-rzeczy-paszport-b2,Widzę paszport.
+B-rzeczy-paszport-m1,To jest paszport.
+B-rzeczy-paszport-m2,Gdzie jest paszport?
+B-rzeczy-pudelko-b1,Mam pudełko.
+B-rzeczy-pudelko-b2,Kupuję pudełko.
+B-rzeczy-pudelko-b3,Widzę pudełko.
+B-rzeczy-pudelko-m1,To jest pudełko.
+B-rzeczy-pudelko-m2,Gdzie jest pudełko?
+B-rzeczy-slowo-b1,Znam słowo.
+B-rzeczy-slowo-b2,Piszę słowo.
+B-rzeczy-slowo-m1,To jest słowo.
+B-rzeczy-slowo-m2,Gdzie jest słowo?
+B-rzeczy-zdanie-b1,Piszę zdanie.
+B-rzeczy-zdanie-b2,Czytam zdanie.
+B-rzeczy-zdanie-m1,To jest zdanie.
+B-rzeczy-zdanie-m2,Gdzie jest zdanie?
+B-rzeczy-okulary-przeciwsloneczne-b1,Mam okulary przeciwsłoneczne.
+B-rzeczy-okulary-przeciwsloneczne-b2,Kupuję okulary przeciwsłoneczne.
+B-rzeczy-okulary-przeciwsloneczne-b3,Widzę okulary przeciwsłoneczne.
+B-rzeczy-okulary-przeciwsloneczne-m1,To są okulary przeciwsłoneczne.
+B-rzeczy-okulary-przeciwsloneczne-m2,Gdzie są okulary przeciwsłoneczne?
+B-rzeczy-nozyczki-b1,Mam nożyczki.
+B-rzeczy-nozyczki-b2,Kupuję nożyczki.
+B-rzeczy-nozyczki-b3,Widzę nożyczki.
+B-rzeczy-nozyczki-m1,To są nożyczki.
+B-rzeczy-nozyczki-m2,Gdzie są nożyczki?
+B-rzeczy-pieniadze-b1,Mam pieniądze.
+B-rzeczy-pieniadze-b2,Widzę pieniądze.
+B-rzeczy-pieniadze-m1,To są pieniądze.
+B-rzeczy-pieniadze-m2,Gdzie są pieniądze?

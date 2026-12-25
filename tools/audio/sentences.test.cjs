@@ -9,6 +9,8 @@ test('every sentence is complete and unique', () => {
   for (const s of all) assert.match(s.text, /^[^_()]+[.?!]$/, s.id);
   assert.equal(new Set(all.map(s => s.text)).size, all.length);
   assert.equal(new Set(all.map(s => s.id)).size, all.length);
+  assert.ok(all.some(s => s.text === 'Proszę kurczaka z frytkami.'));
+  assert.ok(all.some(s => s.text === 'To są okulary przeciwsłoneczne.'));
   assert.equal(all.find(s => s.id === 'F-uczyc-sie-6').text, 'Oni uczą się.');
   assert.equal(all.find(s => s.id === '8B-13').text, 'Przepraszam, ale nie rozumiem.');
 });
