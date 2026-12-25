@@ -124,6 +124,13 @@ details{border-top:1px solid var(--line);padding:8px 0}
 details summary{cursor:pointer;font-weight:600;list-style:none}
 details summary::-webkit-details-marker{display:none}
 details summary span{color:var(--muted);font-weight:400}
+details.pane{border:0;padding:0}
+.pane>summary{display:flex;align-items:center;gap:10px;min-height:44px;margin:-10px 0}
+.pane[open]>summary{margin-bottom:2px}
+.pane>summary span{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:.88rem}
+.pane[open]>summary span{visibility:hidden}
+.pane>summary::after{content:"";flex:none;width:8px;height:8px;margin:0 4px 4px 0;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.pane[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .ends{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
 .ends div{background:var(--chip);border-radius:10px;padding:7px 8px;font-size:.88rem}
 .ends div small{display:block;color:var(--muted);font-size:.75rem}
@@ -1194,6 +1201,35 @@ async function renderStats(){
 
 /* ---------- навигация ---------- */
 initPrepositions({store, shuffle, strip, twoClick, logResult, audio:AUDIO});
+
+/* ---------- сворачиваемые настройки ---------- */
+// На телефоне настройки сначала свёрнуты, на широком экране открыты; дальше помним выбор для каждого раздела.
+// В свёрнутом виде показано, что выбрано: «Темы: 6 из 7 · Падеж: Оба падежа»
+function paneSummary(body){
+  return [...body.querySelectorAll('.label')].map(l=>{
+    const chips=[...l.nextElementSibling.querySelectorAll('.chip')],main=chips.filter(c=>!c.dataset.src),on=main.filter(c=>c.classList.contains('on'));
+    const name=c=>{const x=c.cloneNode(true);x.querySelectorAll('small,span').forEach(s=>s.remove());return x.textContent.replace('✓','').trim()};
+    const what=on.length===main.length?'все':on.length===1?name(on[0]):`${on.length} из ${main.length}`;
+    return l.textContent.trim()+': '+[what,...chips.filter(c=>c.dataset.src&&c.classList.contains('on')).map(name)].join(', ');
+  }).join(' · ');
+}
+// done - признак, что в разделе всё выучено: тогда настройки открываются, чтобы было видно, что делать дальше
+function makePane(id,done){
+  const view=$('#v-'+id),card=view.querySelector('.card'),pane=document.createElement('details'),key='plc-pane-'+id;
+  pane.className='pane';pane.innerHTML='<summary>Настройки <span></span></summary>';
+  pane.append(...card.childNodes);card.append(pane);
+  pane.open=store.get(key,!matchMedia('(max-width:480px)').matches);
+  const head=pane.firstChild,line=head.querySelector('span');let was=false;
+  head.addEventListener('click',()=>store.set(key,!pane.open)); // клик приходит до переключения
+  const update=()=>{
+    const s=paneSummary(pane);if(line.textContent!==s)line.textContent=s;
+    const now=!!view.querySelector(done);if(now&&!was)pane.open=true;was=now;
+  };
+  new MutationObserver(update).observe(view,{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+  update();
+}
+makePane('zdania','#sReset');makePane('formy','#dCard h2');makePane('przyimki','#prepCard h2');makePane('biernik','#zCard h2');
+
 const VIEWS=['zdania','formy','przyimki','tabela','biernik','bledy','sciaga'];
 function route(){
   const h=location.hash.slice(1);
