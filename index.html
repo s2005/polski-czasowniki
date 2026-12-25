@@ -76,6 +76,8 @@ input.ans.bad{border-color:var(--bad);background:var(--bad-soft)}
 .fb.hint{background:var(--chip);color:var(--ink)}
 .fb b{font-weight:700}
 .fb .ink{color:var(--ink)}
+.btn.listen{margin-top:10px}
+.btn.listen.on{border-color:var(--accent);color:var(--accent)}
 table.conj{border-collapse:collapse;width:100%;margin-top:10px;font-size:.98rem}
 table.conj td{padding:6px 8px;border-top:1px solid var(--line)}
 table.conj td:first-child{color:var(--muted);width:38%}
@@ -152,6 +154,7 @@ details summary span{color:var(--muted);font-weight:400}
     <div class="progress"><i id="sBar"></i></div>
     <div class="sentence" id="sText"></div>
     <div id="sFb"></div>
+    <div id="sAudio"></div>
     <div class="actions">
       <button class="btn primary" id="sMain">Проверить</button>
       <button class="btn ghost" id="sHint">Подсказка</button>
@@ -230,13 +233,16 @@ details summary span{color:var(--muted);font-weight:400}
 </section>
 
 <!-- ============ SCIAGA ============ -->
-<section id="v-sciaga" class="view"><div id="ref"></div></section>
+<section id="v-sciaga" class="view"><div id="ref"></div>
+  <p class="muted" style="font-size:.85rem;margin:14px 2px">Озвучка предложений: синтетический голос <a href="https://huggingface.co/lion-ai/wilga-1.5">Wilga 1.5</a> (lion-ai), <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+</section>
 
 </div>
 
 <div class="kbd" id="kbd"></div>
 
 <script src="desktop/ui/przyimki.js"></script>
+<script src="audio/audio.js"></script>
 <script>
 /* ---------- данные ---------- */
 const P = ['ja','ty','on / ona','my','wy','oni / one'];
@@ -457,6 +463,14 @@ $('#kbd').addEventListener('pointerdown',e=>{
   el.dispatchEvent(new Event('input',{bubbles:true}));
 });
 
+/* ---------- ОЗВУЧКА ---------- */
+// audio.js может не быть (например, в копии одним файлом) - тогда кнопок нет
+const AUDIO=typeof sentenceAudio==='undefined'?{show(){},clear(){}}:{
+  show:(slot,t,ans,gap)=>sentenceAudio.mount(slot,sentenceAudio.text(t,ans,gap)),
+  clear:slot=>{sentenceAudio.stop();slot.innerHTML=''}
+};
+if(typeof sentenceAudio!=='undefined')sentenceAudio.init();
+
 /* ---------- ПРЕДЛОЖЕНИЯ ---------- */
 const S={set:null,queue:[],i:0,ok:0,done:0,checked:false};
 const ALLS=SETS.flatMap(s=>s.items.map((it,k)=>({it,lab:s.t+' · '+(k+1),key:s.id+'|'+k})));
@@ -510,7 +524,7 @@ function renderS(){
   $('#sText').innerHTML=html+` <span class="verb-tag">${esc(c.vs)}</span>`;
   updSetProgress();
   $('#sScore').innerHTML=`верно: <b>${S.ok}</b> / ${S.done}`;
-  $('#sFb').innerHTML='';$('#sMain').textContent='Проверить';
+  $('#sFb').innerHTML='';AUDIO.clear($('#sAudio'));$('#sMain').textContent='Проверить';
   $('#sHint').classList.remove('hidden');$('#sShow').classList.remove('hidden');
   const first=$('#sText input');if(first&&matchMedia('(hover:hover)').matches)first.focus();
   $('#sText').querySelectorAll('input').forEach(inp=>inp.addEventListener('keydown',e=>{
@@ -543,6 +557,7 @@ function checkS(show){
   if(first){S.checked=true;S.done++;const sk=S.queue[S.i].key;if(firstOk){S.ok++;DONE.sent[sk]=1}else{S.wrong.push(S.queue[S.i]);delete DONE.sent[sk]}saveDone();setChips();updSetProgress()}
   S.solved=allOk;
   $('#sFb').innerHTML=fb;
+  if(S.solved)AUDIO.show($('#sAudio'),c.t,c.ans); // раньше нельзя: звук выдаст ответ
   $('#sHint').classList.add('hidden');$('#sShow').classList.add('hidden');
   const last=S.i>=S.queue.length-1;
   $('#sMain').textContent=S.solved?(last?'Итог':'Дальше →'):'Проверить ещё раз';
@@ -1110,7 +1125,7 @@ async function renderStats(){
 })();
 
 /* ---------- навигация ---------- */
-initPrepositions({store, shuffle, strip, twoClick, logResult});
+initPrepositions({store, shuffle, strip, twoClick, logResult, audio:AUDIO});
 const VIEWS=['zdania','formy','przyimki','tabela','biernik','bledy','sciaga'];
 function route(){
   const h=location.hash.slice(1);

@@ -1,0 +1,968 @@
+{
+ "7A-01": {
+  "text": "Dwa samoloty lądują.",
+  "file": "7A-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-02": {
+  "text": "Marek parkuje samochód.",
+  "file": "7A-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-03": {
+  "text": "Dwa samochody parkują.",
+  "file": "7A-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-04": {
+  "text": "Co studiujesz?",
+  "file": "7A-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-05": {
+  "text": "Czym ona interesuje się?",
+  "file": "7A-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-06": {
+  "text": "Gdzie pracujecie?",
+  "file": "7A-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-07": {
+  "text": "Pracujemy w Bytomiu.",
+  "file": "7A-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-08": {
+  "text": "Codziennie surfujemy w internecie.",
+  "file": "7A-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-09": {
+  "text": "Maria rzadko mailuje.",
+  "file": "7A-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7A-10": {
+  "text": "Interesuję się historią.",
+  "file": "7A-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-01": {
+  "text": "Czytam interesującą książkę.",
+  "file": "7B-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-02": {
+  "text": "Jak często jesz w restauracji?",
+  "file": "7B-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-03": {
+  "text": "On pływa.",
+  "file": "7B-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-04": {
+  "text": "Słuchamy muzyki.",
+  "file": "7B-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-05": {
+  "text": "One pięknie śpiewają.",
+  "file": "7B-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-06": {
+  "text": "Czy biegacie?",
+  "file": "7B-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-07": {
+  "text": "Oni grają w tenisa.",
+  "file": "7B-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-08": {
+  "text": "Czy grasz na gitarze?",
+  "file": "7B-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-09": {
+  "text": "Czy gracie w piłkę nożną?",
+  "file": "7B-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7B-10": {
+  "text": "Jak często oglądasz telewizję?",
+  "file": "7B-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-01": {
+  "text": "Czy lubisz chodzić do kina?",
+  "file": "7C-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-02": {
+  "text": "Mówię słabo po polsku.",
+  "file": "7C-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-03": {
+  "text": "Czy mówicie po rosyjsku?",
+  "file": "7C-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-04": {
+  "text": "Oni lubią pływać.",
+  "file": "7C-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-05": {
+  "text": "Jak często chodzicie do kina?",
+  "file": "7C-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-06": {
+  "text": "Dlaczego uczysz się języka polskiego?",
+  "file": "7C-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-07": {
+  "text": "Co oni robią codziennie?",
+  "file": "7C-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-08": {
+  "text": "Co robisz w weekend?",
+  "file": "7C-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-09": {
+  "text": "Czy one dobrze tańczą?",
+  "file": "7C-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7C-10": {
+  "text": "Oni lubią chodzić do kina.",
+  "file": "7C-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-01": {
+  "text": "Dziennikarz pisze artykuł.",
+  "file": "7D-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-02": {
+  "text": "Czy często piszesz e-maile?",
+  "file": "7D-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-03": {
+  "text": "Czy mogę prosić o uwagę?",
+  "file": "7D-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-04": {
+  "text": "Czy może pan mówić wolniej?",
+  "file": "7D-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-05": {
+  "text": "Co chcesz robić dzisiaj wieczorem?",
+  "file": "7D-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-06": {
+  "text": "Marta chce pracować w Polsce.",
+  "file": "7D-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-07": {
+  "text": "Anna i Dorota są dziennikarkami i piszą do „Gazety Wyborczej”.",
+  "file": "7D-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-08": {
+  "text": "One chcą mieszkać w Polsce.",
+  "file": "7D-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-09": {
+  "text": "Czy możecie powtórzyć, jaki macie numer telefonu?",
+  "file": "7D-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "7D-10": {
+  "text": "W poniedziałek piszę test z polskiego.",
+  "file": "7D-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-01": {
+  "text": "Piszę artykuł.",
+  "file": "8A-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-02": {
+  "text": "One chodzą regularnie na kurs francuskiego.",
+  "file": "8A-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-03": {
+  "text": "Czy pan chce pracować we Wrocławiu?",
+  "file": "8A-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-04": {
+  "text": "Czy lubicie sport?",
+  "file": "8A-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-05": {
+  "text": "Masz problem?",
+  "file": "8A-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-06": {
+  "text": "Czy pani mówi po niemiecku?",
+  "file": "8A-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-07": {
+  "text": "Uczeń chodzi do szkoły.",
+  "file": "8A-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-08": {
+  "text": "Oni świetnie tańczą sambę.",
+  "file": "8A-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-09": {
+  "text": "Czy studiujesz w Krakowie?",
+  "file": "8A-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-10": {
+  "text": "Gdzie mieszkasz?",
+  "file": "8A-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-11": {
+  "text": "Uczę się języka polskiego.",
+  "file": "8A-11.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-12": {
+  "text": "Czy chodzicie na kurs polskiego?",
+  "file": "8A-12.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-13": {
+  "text": "Oni świetnie mówią po polsku.",
+  "file": "8A-13.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-14": {
+  "text": "On pisze książkę.",
+  "file": "8A-14.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8A-15": {
+  "text": "Anna studiuje europeistykę.",
+  "file": "8A-15.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-01": {
+  "text": "Oni tańczą na dyskotece.",
+  "file": "8B-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-02": {
+  "text": "Mamy duży dom.",
+  "file": "8B-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-03": {
+  "text": "Czy Paweł pracuje w Warszawie?",
+  "file": "8B-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-04": {
+  "text": "Teraz nie chcę słuchać muzyki.",
+  "file": "8B-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-05": {
+  "text": "Czy interesujecie się literaturą?",
+  "file": "8B-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-06": {
+  "text": "Czy pan może mówić trochę wolniej?",
+  "file": "8B-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-07": {
+  "text": "Oni są w pokoju.",
+  "file": "8B-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-08": {
+  "text": "Czy czytacie po angielsku?",
+  "file": "8B-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-09": {
+  "text": "Czy uczysz się języka polskiego?",
+  "file": "8B-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-10": {
+  "text": "Wojtek i Ania robią zadanie domowe.",
+  "file": "8B-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-11": {
+  "text": "Czy znasz dobrze język polski?",
+  "file": "8B-11.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-12": {
+  "text": "Wiedzą, że to jest bez sensu.",
+  "file": "8B-12.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-13": {
+  "text": "Przepraszam, ale nie rozumiem.",
+  "file": "8B-13.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-14": {
+  "text": "Czy możesz mówić wolniej?",
+  "file": "8B-14.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "8B-15": {
+  "text": "Chcę studiować ekonomię.",
+  "file": "8B-15.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-01": {
+  "text": "Piję kawę w kawiarni.",
+  "file": "N-01.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-02": {
+  "text": "Dokąd idziesz?",
+  "file": "N-02.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-03": {
+  "text": "Oni jeżdżą do pracy autobusem.",
+  "file": "N-03.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-04": {
+  "text": "Gotujemy obiad w domu.",
+  "file": "N-04.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-05": {
+  "text": "Czy czekacie na mnie?",
+  "file": "N-05.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-06": {
+  "text": "Ona szuka mieszkania w Warszawie.",
+  "file": "N-06.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-07": {
+  "text": "Muszę pracować w sobotę.",
+  "file": "N-07.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-08": {
+  "text": "Czy widzisz ten dom?",
+  "file": "N-08.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-09": {
+  "text": "Co myślicie o tym?",
+  "file": "N-09.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-10": {
+  "text": "Dzwonię do mamy w niedzielę.",
+  "file": "N-10.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-11": {
+  "text": "Oni kupują chleb w sklepie.",
+  "file": "N-11.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-12": {
+  "text": "Ile płacimy za bilet?",
+  "file": "N-12.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-13": {
+  "text": "Dziecko śpi do dziesiątej.",
+  "file": "N-13.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-14": {
+  "text": "Proszę o pomoc.",
+  "file": "N-14.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-15": {
+  "text": "Czy umiesz grać na gitarze?",
+  "file": "N-15.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-16": {
+  "text": "One wracają do domu o piątej.",
+  "file": "N-16.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-17": {
+  "text": "Jedziemy pociągiem do Krakowa.",
+  "file": "N-17.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-18": {
+  "text": "Czy pan pali papierosy?",
+  "file": "N-18.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-19": {
+  "text": "Dziękuję za pomoc.",
+  "file": "N-19.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-20": {
+  "text": "Biorę taksówkę.",
+  "file": "N-20.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-21": {
+  "text": "O której wstajecie?",
+  "file": "N-21.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "N-22": {
+  "text": "Nie wiem, gdzie on mieszka.",
+  "file": "N-22.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P01-1": {
+  "text": "Siedzimy przy oknie.",
+  "file": "P01-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P01-2": {
+  "text": "Spotkajmy się przy wejściu.",
+  "file": "P01-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P02-1": {
+  "text": "Klucze są w kieszeni.",
+  "file": "P02-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P02-2": {
+  "text": "Mieszkamy w Krakowie.",
+  "file": "P02-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P03-1": {
+  "text": "Książka leży na stole.",
+  "file": "P03-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P03-2": {
+  "text": "Dzieci siedzą na dywanie.",
+  "file": "P03-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P04-1": {
+  "text": "Kot śpi pod łóżkiem.",
+  "file": "P04-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P04-2": {
+  "text": "Buty stoją pod krzesłem.",
+  "file": "P04-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P05-1": {
+  "text": "Lampa wisi nad stołem.",
+  "file": "P05-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P05-2": {
+  "text": "Ptaki krążą nad jeziorem.",
+  "file": "P05-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P06-1": {
+  "text": "Bank jest między pocztą a apteką.",
+  "file": "P06-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P06-2": {
+  "text": "Siedzę między Olą a Tomkiem.",
+  "file": "P06-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P07-1": {
+  "text": "Domek stoi wśród drzew.",
+  "file": "P07-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P07-2": {
+  "text": "Czuję się dobrze wśród przyjaciół.",
+  "file": "P07-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P08-1": {
+  "text": "Biegniemy wokół jeziora.",
+  "file": "P08-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P08-2": {
+  "text": "Ziemia krąży wokół Słońca.",
+  "file": "P08-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P09-1": {
+  "text": "Wchodzę do sklepu.",
+  "file": "P09-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P09-2": {
+  "text": "Wkładam klucze do kieszeni.",
+  "file": "P09-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P10-1": {
+  "text": "Kładę książkę na stół.",
+  "file": "P10-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P10-2": {
+  "text": "Kot wskakuje na parapet.",
+  "file": "P10-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P11-1": {
+  "text": "Statek płynie ku brzegowi.",
+  "file": "P11-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P11-2": {
+  "text": "Dziewczynka biegnie ku mamie.",
+  "file": "P11-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P12-1": {
+  "text": "Pociąg jedzie przez tunel.",
+  "file": "P12-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P12-2": {
+  "text": "Patrzę przez okno.",
+  "file": "P12-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P13-1": {
+  "text": "Idziemy wzdłuż rzeki.",
+  "file": "P13-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P13-2": {
+  "text": "Ścieżka biegnie wzdłuż płotu.",
+  "file": "P13-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P14-1": {
+  "text": "Drzewo leży w poprzek drogi.",
+  "file": "P14-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P14-2": {
+  "text": "Most biegnie w poprzek doliny.",
+  "file": "P14-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P15-1": {
+  "text": "Idziemy od mostu do parku.",
+  "file": "P15-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P15-2": {
+  "text": "Biegniemy od szkoły do domu.",
+  "file": "P15-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P16-1": {
+  "text": "Autobus stoi przed szkołą.",
+  "file": "P16-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P16-2": {
+  "text": "Czekam przed kinem.",
+  "file": "P16-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P17-1": {
+  "text": "Ogród jest za domem.",
+  "file": "P17-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P17-2": {
+  "text": "Chłopiec stoi za drzwiami.",
+  "file": "P17-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P18-1": {
+  "text": "Odchodzę od okna.",
+  "file": "P18-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P18-2": {
+  "text": "Łódź odpływa od brzegu.",
+  "file": "P18-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P19-1": {
+  "text": "Wychodzę z domu.",
+  "file": "P19-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P19-2": {
+  "text": "Wyjmuję list z koperty.",
+  "file": "P19-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P20-1": {
+  "text": "Kasa jest wewnątrz dworca.",
+  "file": "P20-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P20-2": {
+  "text": "Czujnik jest wewnątrz urządzenia.",
+  "file": "P20-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P21-1": {
+  "text": "Piekarnia jest obok banku.",
+  "file": "P21-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P21-2": {
+  "text": "Siadam obok koleżanki.",
+  "file": "P21-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P22-1": {
+  "text": "Temperatura jest powyżej zera.",
+  "file": "P22-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P22-2": {
+  "text": "Schronisko leży powyżej granicy lasu.",
+  "file": "P22-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P23-1": {
+  "text": "Temperatura spadła poniżej zera.",
+  "file": "P23-1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "P23-2": {
+  "text": "Wioska leży poniżej poziomu morza.",
+  "file": "P23-2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ }
+}
