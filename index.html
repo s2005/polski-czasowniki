@@ -76,8 +76,9 @@ input.ans.bad{border-color:var(--bad);background:var(--bad-soft)}
 .fb.hint{background:var(--chip);color:var(--ink)}
 .fb b{font-weight:700}
 .fb .ink{color:var(--ink)}
-.btn.listen{margin-top:10px}
-.btn.listen.on{border-color:var(--accent);color:var(--accent)}
+.listen{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-left:8px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--accent);vertical-align:middle;cursor:pointer}
+.listen.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.listen.err{border-color:var(--bad);color:var(--bad)}
 table.conj{border-collapse:collapse;width:100%;margin-top:10px;font-size:.98rem}
 table.conj td{padding:6px 8px;border-top:1px solid var(--line)}
 table.conj td:first-child{color:var(--muted);width:38%}
@@ -111,10 +112,11 @@ details summary span{color:var(--muted);font-weight:400}
 .empty{color:var(--muted);text-align:center;padding:18px 0}
 .hidden{display:none!important}
 .install{margin-top:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:600 .88rem Inter,sans-serif;cursor:pointer}
-#prepTranslation{display:flex;align-items:center;gap:8px;margin-left:auto;padding:6px 0;border:0;background:transparent;color:var(--ink);font:600 .88rem Inter,sans-serif;cursor:pointer}
-#prepTranslation::before{content:"";width:36px;height:20px;border-radius:12px;background:radial-gradient(circle at 10px 50%,var(--card) 7px,transparent 8px) var(--muted)}
-#prepTranslation[aria-checked=true]::before{background:radial-gradient(circle at 26px 50%,var(--on-accent) 7px,transparent 8px) var(--accent)}
-@media(max-width:480px){#prepTranslation{margin-left:0}}
+#prepTranslation,.switch{display:flex;align-items:center;gap:8px;margin-left:auto;padding:6px 0;border:0;background:transparent;color:var(--ink);font:600 .88rem Inter,sans-serif;cursor:pointer}
+#prepTranslation::before,.switch::before{content:"";width:36px;height:20px;border-radius:12px;background:radial-gradient(circle at 10px 50%,var(--card) 7px,transparent 8px) var(--muted)}
+#prepTranslation[aria-checked=true]::before,.switch[aria-checked=true]::before{background:radial-gradient(circle at 26px 50%,var(--on-accent) 7px,transparent 8px) var(--accent)}
+@media(max-width:480px){#prepTranslation,.switch{margin-left:0}}
+@media(min-width:481px){#prepTranslation+.switch{margin-left:12px}}
 @media(min-width:720px){
   nav{gap:4px}
   nav a{font-size:.87rem;padding:9px 8px}
@@ -148,13 +150,13 @@ details summary span{color:var(--muted);font-weight:400}
   <div class="card">
     <p class="label">Набор</p>
     <div class="chips" id="setChips"></div>
+    <div class="chips" id="sAudioSwitch" style="margin-top:8px"></div>
   </div>
   <div class="card" id="sCard">
     <div class="row" style="justify-content:space-between"><span class="score" id="sPos"></span><span class="score" id="sScore"></span></div>
     <div class="progress"><i id="sBar"></i></div>
     <div class="sentence" id="sText"></div>
     <div id="sFb"></div>
-    <div id="sAudio"></div>
     <div class="actions">
       <button class="btn primary" id="sMain">Проверить</button>
       <button class="btn ghost" id="sHint">Подсказка</button>
@@ -465,11 +467,26 @@ $('#kbd').addEventListener('pointerdown',e=>{
 
 /* ---------- ОЗВУЧКА ---------- */
 // audio.js может не быть (например, в копии одним файлом) - тогда кнопок нет
-const AUDIO=typeof sentenceAudio==='undefined'?{show(){},clear(){}}:{
-  show:(slot,t,ans,gap)=>sentenceAudio.mount(slot,sentenceAudio.text(t,ans,gap)),
-  clear:slot=>{sentenceAudio.stop();slot.innerHTML=''}
+const AUDIO=typeof sentenceAudio==='undefined'?null:{
+  early:store.get('plc-audio-early',false), // «Звук до ответа», общий для обоих режимов
+  switchHTML(){return `<button class="switch" role="switch" data-audio-early aria-checked="${this.early}">Звук до ответа</button>`},
+  // До решения значок виден, только если включён «Звук до ответа»: звук выдаёт ответ
+  set(slot,t,ans,gap,solved){
+    slot._audio=[t,ans,gap,solved];
+    if(!solved)sentenceAudio.clear(slot);
+    if(solved||this.early)sentenceAudio.mount(slot,sentenceAudio.text(t,ans,gap));
+  },
+  toggle(){
+    this.early=!this.early;store.set('plc-audio-early',this.early);
+    document.querySelectorAll('[data-audio-early]').forEach(b=>b.setAttribute('aria-checked',String(this.early)));
+    document.querySelectorAll('.audio-slot').forEach(s=>{if(s._audio)this.set(s,...s._audio)});
+  }
 };
-if(typeof sentenceAudio!=='undefined')sentenceAudio.init();
+if(AUDIO){
+  $('#sAudioSwitch').innerHTML=AUDIO.switchHTML();
+  document.addEventListener('click',e=>{if(e.target.closest('[data-audio-early]'))AUDIO.toggle()});
+  sentenceAudio.init();
+}
 
 /* ---------- ПРЕДЛОЖЕНИЯ ---------- */
 const S={set:null,queue:[],i:0,ok:0,done:0,checked:false};
@@ -521,10 +538,11 @@ function renderS(){
   const c=curS();S.checked=false;S.solved=false;$('#sSkip').classList.add('hidden');
   let k=0;
   const html=esc(c.t).split('___').map((part,i,arr)=>part+(i<arr.length-1?`<input class="ans" data-k="${k++}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">`:'')).join('');
-  $('#sText').innerHTML=html+` <span class="verb-tag">${esc(c.vs)}</span>`;
+  $('#sText').innerHTML=html+` <span class="verb-tag">${esc(c.vs)}</span><span class="audio-slot"></span>`;
+  if(AUDIO)AUDIO.set($('#sText .audio-slot'),c.t,c.ans);
   updSetProgress();
   $('#sScore').innerHTML=`верно: <b>${S.ok}</b> / ${S.done}`;
-  $('#sFb').innerHTML='';AUDIO.clear($('#sAudio'));$('#sMain').textContent='Проверить';
+  $('#sFb').innerHTML='';$('#sMain').textContent='Проверить';
   $('#sHint').classList.remove('hidden');$('#sShow').classList.remove('hidden');
   const first=$('#sText input');if(first&&matchMedia('(hover:hover)').matches)first.focus();
   $('#sText').querySelectorAll('input').forEach(inp=>inp.addEventListener('keydown',e=>{
@@ -557,7 +575,7 @@ function checkS(show){
   if(first){S.checked=true;S.done++;const sk=S.queue[S.i].key;if(firstOk){S.ok++;DONE.sent[sk]=1}else{S.wrong.push(S.queue[S.i]);delete DONE.sent[sk]}saveDone();setChips();updSetProgress()}
   S.solved=allOk;
   $('#sFb').innerHTML=fb;
-  if(S.solved)AUDIO.show($('#sAudio'),c.t,c.ans); // раньше нельзя: звук выдаст ответ
+  if(S.solved&&AUDIO)AUDIO.set($('#sText .audio-slot'),c.t,c.ans,undefined,true);
   $('#sHint').classList.add('hidden');$('#sShow').classList.add('hidden');
   const last=S.i>=S.queue.length-1;
   $('#sMain').textContent=S.solved?(last?'Итог':'Дальше →'):'Проверить ещё раз';

@@ -101,7 +101,7 @@ function initPrepositions({store, shuffle, strip, twoClick, logResult, audio}) {
       <div class="chips">
         <button class="chip" data-mode="type">Ввод</button>
         <button class="chip" data-mode="choice">Выбор из 4</button>
-        <button id="prepTranslation" role="switch" aria-checked="${state.showTranslation}">Показывать перевод</button>
+        <button id="prepTranslation" role="switch" aria-checked="${state.showTranslation}">Показывать перевод</button>${audio ? audio.switchHTML() : ''}
       </div>
       <div class="actions"><button class="btn ghost" id="prepReset">${resetLabel}</button></div>
     </div>
@@ -163,7 +163,6 @@ function initPrepositions({store, shuffle, strip, twoClick, logResult, audio}) {
 
   function render() {
     const box = get('#prepCard');
-    if (audio && get('.audio-slot')) audio.clear(get('.audio-slot'));
     if (!current) {
       box.innerHTML = '<div id="prepProgress"></div><h2 style="margin-top:16px">Все предлоги выбранных групп выучены!</h2><p class="muted">Выбери другие группы или сбрось прогресс выше.</p>';
       progress();
@@ -175,17 +174,17 @@ function initPrepositions({store, shuffle, strip, twoClick, logResult, audio}) {
     const options = shuffle([q.answer, ...shuffle(choices).slice(0,3)]);
     const [left, right] = q.sentence.split('_');
     box.innerHTML = `<div id="prepProgress"></div>
-      <div class="prompt" lang="pl" style="font-size:1.55rem;line-height:1.4;margin:12px 0 4px">${left}<span class="pron">___</span>${right}</div>
+      <div class="prompt" lang="pl" style="font-size:1.55rem;line-height:1.4;margin:12px 0 4px">${left}<span class="pron">___</span>${right}<span class="audio-slot"></span></div>
       <div class="sub" lang="ru"${state.showTranslation ? '' : ' hidden'}>${q.translation}</div>
       ${typing ? '<input class="ans" lang="pl" aria-label="Вставь предлог" placeholder="Вставь предлог" autocomplete="off" autocapitalize="off" spellcheck="false">' :
         `<div class="choices" lang="pl">${options.map(o => `<button>${o}</button>`).join('')}</div>`}
       <div class="fb-slot" role="status"></div>
-      <div class="audio-slot"></div>
       <div class="actions">
         ${typing ? '<button class="btn primary ck">Проверить</button><button class="btn ghost sw">Ответ</button>' : ''}
         <button class="btn primary nx hidden">Дальше</button>
       </div>`;
     progress();
+    if (audio) audio.set(get('.audio-slot'), q.sentence, [q.answer], '_');
     const input = get('input');
     const advance = get('.nx');
     const buttons = box.querySelectorAll('.choices button');
@@ -222,7 +221,7 @@ function initPrepositions({store, shuffle, strip, twoClick, logResult, audio}) {
       }
       const msg = ok ? 'Верно!' : reveal ? 'Ответ' : diac ? 'Проверь польские буквы' : 'Правильный ответ';
       get('.fb-slot').innerHTML = `<div class="fb ${ok ? 'ok' : diac || reveal ? 'diac' : 'bad'}">${msg} <b>${q.answer}</b> · ${q.rule}${ok ? '' : '<br>Повторим это предложение позже.'}</div>`;
-      if (audio) audio.show(get('.audio-slot'), q.sentence, [q.answer], '_');
+      if (audio) audio.set(get('.audio-slot'), q.sentence, [q.answer], '_', true);
       advance.classList.remove('hidden');
       advance.focus({preventScroll:true});
       advance.scrollIntoView({block:'nearest'});
