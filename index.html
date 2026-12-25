@@ -207,6 +207,7 @@ details summary span{color:var(--muted);font-weight:400}
       <button class="chip" data-z="b">Винительный (biernik)</button>
       <button class="chip" data-z="m">Именительный (mianownik)</button>
     </div>
+    <div class="chips" id="zAudioSwitch" style="margin-top:12px"></div>
     <div class="actions" style="margin-top:12px"><button class="btn ghost" id="zReset">Сбросить прогресс выбранных тем</button></div>
     <details style="margin-top:12px"><summary>Правило <span>· именительный и винительный падеж</span></summary>
       <h3 style="margin-top:10px"><span class="end">Именительный</span> (mianownik) — кто? что? форма как в словаре</h3>
@@ -470,7 +471,7 @@ $('#kbd').addEventListener('pointerdown',e=>{
 /* ---------- ОЗВУЧКА ---------- */
 // audio.js может не быть (например, в копии одним файлом) - тогда кнопок нет
 const AUDIO=typeof sentenceAudio==='undefined'?null:{
-  early:store.get('plc-audio-early',false), // «Звук до ответа», общий для обоих режимов
+  early:store.get('plc-audio-early',false), // «Звук до ответа», общий для всех режимов
   switchHTML(){return `<button class="switch" role="switch" data-audio-early aria-checked="${this.early}">Звук до ответа</button>`},
   // До решения значок виден, только если включён «Звук до ответа»: звук выдаёт ответ
   set(slot,t,ans,gap,solved){
@@ -485,7 +486,7 @@ const AUDIO=typeof sentenceAudio==='undefined'?null:{
   }
 };
 if(AUDIO){
-  $('#sAudioSwitch').innerHTML=AUDIO.switchHTML();
+  $('#sAudioSwitch').innerHTML=$('#zAudioSwitch').innerHTML=AUDIO.switchHTML();
   document.addEventListener('click',e=>{if(e.target.closest('[data-audio-early]'))AUDIO.toggle()});
   sentenceAudio.init();
 }
@@ -885,11 +886,13 @@ function zProg(){
   return `<div class="progress" style="margin:8px 0 4px"><i style="width:${n?F.learned/n*100:0}%"></i></div>
     <div class="score">выучено <b>${F.learned}</b> из ${n} · осталось ${F.fresh.length+F.wrong.length}${F.wrong.length?` (с ошибками ${F.wrong.length})`:''}</div>`;
 }
-function zFrame(th,w,cs){
-  const T=BT[th];let fr=cs==='b'?rnd(w.B||T.B):rnd(T.M);
-  if(cs==='m'&&w.t.startsWith('p'))fr=fr.replace(/\bjest\b/,'są');
-  return fr;
+// Все фразы для слова; по ним же создаётся озвучка (tools/audio/sentences.cjs)
+function zFrames(th,w,cs){
+  const T=BT[th];
+  if(cs==='b')return w.B||T.B;
+  return w.t.startsWith('p')?T.M.map(fr=>fr.replace(/\bjest\b/,'są')):T.M;
 }
+const zFrame=(th,w,cs)=>rnd(zFrames(th,w,cs));
 const zAns = cur => cur.cs==='b'?cur.w.b:cur.w.m;
 // Для mv засчитываются обе формы biernika
 const zAlt = cur => cur.cs==='b'&&cur.w.t==='mv'?(cur.w.b===cur.w.m?cur.w.m+'a':cur.w.m):null;
@@ -954,12 +957,14 @@ function renderZ(box,st,onNext){
   box.innerHTML=`<div class="row" style="justify-content:space-between"><span class="score">${st===Z?'':'Работа над ошибками · '}${esc(T.t)}</span><span class="score zs">${score()}</span></div>${st===Z?zProg():''}
     ${T.lead?`<div class="sub" style="margin:6px 0 4px">${T.lead}</div>`:''}
     <div class="sentence">${pre}<input class="ans" style="width:12.5em;max-width:100%" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">${post}</div>
-    <div class="sub" style="margin:4px 0 0"><span class="verb-tag">${esc(cur.w.m)}</span> ${esc(cur.w.ru)}</div>
+    <div class="sub" style="margin:4px 0 0"><span class="verb-tag">${esc(cur.w.m)}</span> ${esc(cur.w.ru)}<span class="audio-slot"></span></div>
     <div class="fb-slot"></div>
     <div class="actions"><button class="btn primary ck">Проверить</button><button class="btn primary nx hidden">Дальше →</button><button class="btn ghost hn">Подсказка</button><button class="btn ghost sw">Ответ</button></div>`;
   const inp=box.querySelector('input'),slot=box.querySelector('.fb-slot'),ck=box.querySelector('.ck'),nx=box.querySelector('.nx');
+  const sound=done=>{if(AUDIO)AUDIO.set(box.querySelector('.audio-slot'),cur.fr,[zAns(cur)],undefined,done)};
+  sound(false);
   if(matchMedia('(hover:hover)').matches)inp.focus();
-  const solved=()=>{st.solved=true;inp.readOnly=true;box.querySelectorAll('.ck,.sw,.hn').forEach(x=>x.classList.add('hidden'));nx.classList.remove('hidden','ghost');nx.classList.add('primary');nx.focus()};
+  const solved=()=>{st.solved=true;sound(true);inp.readOnly=true;box.querySelectorAll('.ck,.sw,.hn').forEach(x=>x.classList.add('hidden'));nx.classList.remove('hidden','ghost');nx.classList.add('primary');nx.focus()};
   const next=()=>{onNext();focusAfter(box)};
   const go=()=>{
     if(st.solved){next();return}

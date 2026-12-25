@@ -86,7 +86,9 @@ const sentenceAudio = (() => {
     const want = new Set(Object.values(index).map(f => new URL(BASE + f, location.href).href));
     const have = new Set();
     for (const r of await cache.keys()) want.has(r.url) ? have.add(r.url) : await cache.delete(r);
-    for (const u of want) if (!have.has(u)) await cache.add(u);
+    const left = [...want].filter(u => !have.has(u));
+    const worker = async () => { while (left.length) await cache.add(left.shift()); };
+    await Promise.all([worker(), worker(), worker(), worker()]);
   }
 
   async function init() {

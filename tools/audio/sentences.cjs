@@ -19,6 +19,9 @@ function sentences() {
   const {text, form} = vm.runInNewContext(read('audio/audio.js') + '\nsentenceAudio');
   const cut = (a, b) => { const i = page.indexOf(a); return page.slice(i, page.indexOf(b, i) + b.length); };
   const verbs = vm.runInNewContext(cut('const sie = ', '\n') + cut('const A = ', '\n];') + 'VERBS');
+  const words = vm.runInNewContext(cut('const BT = {', '\n};') + cut('Object.values(BT).forEach(th=>', '\n') + cut('function zFrames(', '\n}') + `
+    Object.entries(BT).flatMap(([th, t]) => t.w.flatMap(w => ['b', 'm'].flatMap(cs =>
+      zFrames(th, w, cs).map((frame, i) => ({id: th + '-' + w.m + '-' + cs + (i + 1), frame, word: w[cs]})))))`);
   const ascii = s => s.replaceAll('ł', 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll(' ', '-');
   const two = n => String(n).padStart(2, '0');
   const seen = new Set();
@@ -26,6 +29,7 @@ function sentences() {
     ...sets.flatMap(s => s.items.map(([t,, a], i) => ({id: `${s.id}-${two(i + 1)}`, text: text(t, a.split(' / '))}))),
     ...tasks.map((q, i) => ({id: `P${two((i >> 1) + 1)}-${i % 2 + 1}`, text: text(q.sentence, [q.answer], '_')})),
     ...verbs.flatMap(v => v.f.map((f, p) => ({id: `F-${ascii(v.inf)}-${p + 1}`, text: form(p, f)}))),
+    ...words.map(w => ({id: `B-${ascii(w.id)}`, text: text(w.frame, [w.word])})),
   ].filter(s => !seen.has(s.text) && seen.add(s.text)); // одинаковый текст озвучиваем один раз
 }
 

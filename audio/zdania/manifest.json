@@ -4107,5 +4107,9091 @@
   "voice": "marta",
   "speed": 1.0,
   "seed": 0
+ },
+ "B-zam-kawa-z-mlekiem-b1": {
+  "text": "Proszę kawę z mlekiem.",
+  "file": "B-zam-kawa-z-mlekiem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kawa-z-mlekiem-m1": {
+  "text": "Dla mnie kawa z mlekiem.",
+  "file": "B-zam-kawa-z-mlekiem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-herbata-z-cytryna-b1": {
+  "text": "Proszę herbatę z cytryną.",
+  "file": "B-zam-herbata-z-cytryna-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-herbata-z-cytryna-m1": {
+  "text": "Dla mnie herbata z cytryną.",
+  "file": "B-zam-herbata-z-cytryna-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-pizza-b1": {
+  "text": "Proszę pizzę.",
+  "file": "B-zam-pizza-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-pizza-m1": {
+  "text": "Dla mnie pizza.",
+  "file": "B-zam-pizza-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-zupa-pomidorowa-b1": {
+  "text": "Proszę zupę pomidorową.",
+  "file": "B-zam-zupa-pomidorowa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-zupa-pomidorowa-m1": {
+  "text": "Dla mnie zupa pomidorowa.",
+  "file": "B-zam-zupa-pomidorowa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-woda-mineralna-b1": {
+  "text": "Proszę wodę mineralną.",
+  "file": "B-zam-woda-mineralna-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-woda-mineralna-m1": {
+  "text": "Dla mnie woda mineralna.",
+  "file": "B-zam-woda-mineralna-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-salatka-grecka-b1": {
+  "text": "Proszę sałatkę grecką.",
+  "file": "B-zam-salatka-grecka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-salatka-grecka-m1": {
+  "text": "Dla mnie sałatka grecka.",
+  "file": "B-zam-salatka-grecka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-szarlotka-b1": {
+  "text": "Proszę szarlotkę.",
+  "file": "B-zam-szarlotka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-szarlotka-m1": {
+  "text": "Dla mnie szarlotka.",
+  "file": "B-zam-szarlotka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kanapka-z-serem-b1": {
+  "text": "Proszę kanapkę z serem.",
+  "file": "B-zam-kanapka-z-serem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kanapka-z-serem-m1": {
+  "text": "Dla mnie kanapka z serem.",
+  "file": "B-zam-kanapka-z-serem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-goraca-czekolada-b1": {
+  "text": "Proszę gorącą czekoladę.",
+  "file": "B-zam-goraca-czekolada-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-goraca-czekolada-m1": {
+  "text": "Dla mnie gorąca czekolada.",
+  "file": "B-zam-goraca-czekolada-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-jajecznica-na-boczku-b1": {
+  "text": "Proszę jajecznicę na boczku.",
+  "file": "B-zam-jajecznica-na-boczku-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-zam-jajecznica-na-boczku-m1": {
+  "text": "Dla mnie jajecznica na boczku.",
+  "file": "B-zam-jajecznica-na-boczku-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-lemoniada-b1": {
+  "text": "Proszę lemoniadę.",
+  "file": "B-zam-lemoniada-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-lemoniada-m1": {
+  "text": "Dla mnie lemoniada.",
+  "file": "B-zam-lemoniada-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-zapiekanka-b1": {
+  "text": "Proszę zapiekankę.",
+  "file": "B-zam-zapiekanka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-zapiekanka-m1": {
+  "text": "Dla mnie zapiekanka.",
+  "file": "B-zam-zapiekanka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kurczak-z-frytkami-b1": {
+  "text": "Proszę kurczaka z frytkami.",
+  "file": "B-zam-kurczak-z-frytkami-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kurczak-z-frytkami-m1": {
+  "text": "Dla mnie kurczak z frytkami.",
+  "file": "B-zam-kurczak-z-frytkami-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-pstrag-z-grilla-b1": {
+  "text": "Proszę pstrąga z grilla.",
+  "file": "B-zam-pstrag-z-grilla-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-pstrag-z-grilla-m1": {
+  "text": "Dla mnie pstrąg z grilla.",
+  "file": "B-zam-pstrag-z-grilla-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-losos-z-ryzem-b1": {
+  "text": "Proszę łososia z ryżem.",
+  "file": "B-zam-losos-z-ryzem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-losos-z-ryzem-m1": {
+  "text": "Dla mnie łosoś z ryżem.",
+  "file": "B-zam-losos-z-ryzem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-schabowy-z-ziemniakami-b1": {
+  "text": "Proszę schabowego z ziemniakami.",
+  "file": "B-zam-schabowy-z-ziemniakami-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-zam-schabowy-z-ziemniakami-m1": {
+  "text": "Dla mnie schabowy z ziemniakami.",
+  "file": "B-zam-schabowy-z-ziemniakami-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-indyk-z-warzywami-b1": {
+  "text": "Proszę indyka z warzywami.",
+  "file": "B-zam-indyk-z-warzywami-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-indyk-z-warzywami-m1": {
+  "text": "Dla mnie indyk z warzywami.",
+  "file": "B-zam-indyk-z-warzywami-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-sok-pomaranczowy-b1": {
+  "text": "Proszę sok pomarańczowy.",
+  "file": "B-zam-sok-pomaranczowy-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-sok-pomaranczowy-m1": {
+  "text": "Dla mnie sok pomarańczowy.",
+  "file": "B-zam-sok-pomaranczowy-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-sernik-b1": {
+  "text": "Proszę sernik.",
+  "file": "B-zam-sernik-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-sernik-m1": {
+  "text": "Dla mnie sernik.",
+  "file": "B-zam-sernik-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-rosol-z-makaronem-b1": {
+  "text": "Proszę rosół z makaronem.",
+  "file": "B-zam-rosol-z-makaronem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-rosol-z-makaronem-m1": {
+  "text": "Dla mnie rosół z makaronem.",
+  "file": "B-zam-rosol-z-makaronem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-barszcz-czerwony-b1": {
+  "text": "Proszę barszcz czerwony.",
+  "file": "B-zam-barszcz-czerwony-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-barszcz-czerwony-m1": {
+  "text": "Dla mnie barszcz czerwony.",
+  "file": "B-zam-barszcz-czerwony-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-makaron-z-kurczakiem-b1": {
+  "text": "Proszę makaron z kurczakiem.",
+  "file": "B-zam-makaron-z-kurczakiem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-makaron-z-kurczakiem-m1": {
+  "text": "Dla mnie makaron z kurczakiem.",
+  "file": "B-zam-makaron-z-kurczakiem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-bigos-b1": {
+  "text": "Proszę bigos.",
+  "file": "B-zam-bigos-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-bigos-m1": {
+  "text": "Dla mnie bigos.",
+  "file": "B-zam-bigos-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-zurek-b1": {
+  "text": "Proszę żurek.",
+  "file": "B-zam-zurek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-zurek-m1": {
+  "text": "Dla mnie żurek.",
+  "file": "B-zam-zurek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kompot-b1": {
+  "text": "Proszę kompot.",
+  "file": "B-zam-kompot-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-kompot-m1": {
+  "text": "Dla mnie kompot.",
+  "file": "B-zam-kompot-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-deser-b1": {
+  "text": "Proszę deser.",
+  "file": "B-zam-deser-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-deser-m1": {
+  "text": "Dla mnie deser.",
+  "file": "B-zam-deser-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-koktajl-b1": {
+  "text": "Proszę koktajl.",
+  "file": "B-zam-koktajl-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-koktajl-m1": {
+  "text": "Dla mnie koktajl.",
+  "file": "B-zam-koktajl-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-piwo-b1": {
+  "text": "Proszę piwo.",
+  "file": "B-zam-piwo-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-piwo-m1": {
+  "text": "Dla mnie piwo.",
+  "file": "B-zam-piwo-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-czerwone-wino-b1": {
+  "text": "Proszę czerwone wino.",
+  "file": "B-zam-czerwone-wino-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-czerwone-wino-m1": {
+  "text": "Dla mnie czerwone wino.",
+  "file": "B-zam-czerwone-wino-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-ciasto-czekoladowe-b1": {
+  "text": "Proszę ciasto czekoladowe.",
+  "file": "B-zam-ciasto-czekoladowe-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-ciasto-czekoladowe-m1": {
+  "text": "Dla mnie ciasto czekoladowe.",
+  "file": "B-zam-ciasto-czekoladowe-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-spaghetti-b1": {
+  "text": "Proszę spaghetti.",
+  "file": "B-zam-spaghetti-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-spaghetti-m1": {
+  "text": "Dla mnie spaghetti.",
+  "file": "B-zam-spaghetti-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-frytki-b1": {
+  "text": "Proszę frytki.",
+  "file": "B-zam-frytki-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-frytki-m1": {
+  "text": "Dla mnie frytki.",
+  "file": "B-zam-frytki-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-pierogi-ruskie-b1": {
+  "text": "Proszę pierogi ruskie.",
+  "file": "B-zam-pierogi-ruskie-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-pierogi-ruskie-m1": {
+  "text": "Dla mnie pierogi ruskie.",
+  "file": "B-zam-pierogi-ruskie-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-nalesniki-z-serem-b1": {
+  "text": "Proszę naleśniki z serem.",
+  "file": "B-zam-nalesniki-z-serem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-nalesniki-z-serem-m1": {
+  "text": "Dla mnie naleśniki z serem.",
+  "file": "B-zam-nalesniki-z-serem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-lody-waniliowe-b1": {
+  "text": "Proszę lody waniliowe.",
+  "file": "B-zam-lody-waniliowe-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-zam-lody-waniliowe-m1": {
+  "text": "Dla mnie lody waniliowe.",
+  "file": "B-zam-lody-waniliowe-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bulka-b1": {
+  "text": "Kupuję bułkę.",
+  "file": "B-jedz-bulka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bulka-b2": {
+  "text": "Lubię bułkę.",
+  "file": "B-jedz-bulka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bulka-b3": {
+  "text": "Mam bułkę.",
+  "file": "B-jedz-bulka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bulka-m1": {
+  "text": "To jest bułka.",
+  "file": "B-jedz-bulka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bulka-m2": {
+  "text": "Gdzie jest bułka?",
+  "file": "B-jedz-bulka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bulka-m3": {
+  "text": "Tu jest bułka.",
+  "file": "B-jedz-bulka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cytryna-b1": {
+  "text": "Kupuję cytrynę.",
+  "file": "B-jedz-cytryna-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cytryna-b2": {
+  "text": "Lubię cytrynę.",
+  "file": "B-jedz-cytryna-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cytryna-b3": {
+  "text": "Mam cytrynę.",
+  "file": "B-jedz-cytryna-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cytryna-m1": {
+  "text": "To jest cytryna.",
+  "file": "B-jedz-cytryna-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cytryna-m2": {
+  "text": "Gdzie jest cytryna?",
+  "file": "B-jedz-cytryna-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cytryna-m3": {
+  "text": "Tu jest cytryna.",
+  "file": "B-jedz-cytryna-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-salata-b1": {
+  "text": "Kupuję sałatę.",
+  "file": "B-jedz-salata-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-salata-b2": {
+  "text": "Lubię sałatę.",
+  "file": "B-jedz-salata-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-salata-b3": {
+  "text": "Mam sałatę.",
+  "file": "B-jedz-salata-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-salata-m1": {
+  "text": "To jest sałata.",
+  "file": "B-jedz-salata-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-salata-m2": {
+  "text": "Gdzie jest sałata?",
+  "file": "B-jedz-salata-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-salata-m3": {
+  "text": "Tu jest sałata.",
+  "file": "B-jedz-salata-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szynka-b1": {
+  "text": "Kupuję szynkę.",
+  "file": "B-jedz-szynka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szynka-b2": {
+  "text": "Lubię szynkę.",
+  "file": "B-jedz-szynka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szynka-b3": {
+  "text": "Mam szynkę.",
+  "file": "B-jedz-szynka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szynka-m1": {
+  "text": "To jest szynka.",
+  "file": "B-jedz-szynka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szynka-m2": {
+  "text": "Gdzie jest szynka?",
+  "file": "B-jedz-szynka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szynka-m3": {
+  "text": "Tu jest szynka.",
+  "file": "B-jedz-szynka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-herbata-b1": {
+  "text": "Kupuję herbatę.",
+  "file": "B-jedz-herbata-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-herbata-b2": {
+  "text": "Lubię herbatę.",
+  "file": "B-jedz-herbata-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-herbata-b3": {
+  "text": "Mam herbatę.",
+  "file": "B-jedz-herbata-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-herbata-m1": {
+  "text": "To jest herbata.",
+  "file": "B-jedz-herbata-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-herbata-m2": {
+  "text": "Gdzie jest herbata?",
+  "file": "B-jedz-herbata-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-herbata-m3": {
+  "text": "Tu jest herbata.",
+  "file": "B-jedz-herbata-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kawa-b1": {
+  "text": "Kupuję kawę.",
+  "file": "B-jedz-kawa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kawa-b2": {
+  "text": "Lubię kawę.",
+  "file": "B-jedz-kawa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kawa-b3": {
+  "text": "Mam kawę.",
+  "file": "B-jedz-kawa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kawa-m1": {
+  "text": "To jest kawa.",
+  "file": "B-jedz-kawa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kawa-m2": {
+  "text": "Gdzie jest kawa?",
+  "file": "B-jedz-kawa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kawa-m3": {
+  "text": "Tu jest kawa.",
+  "file": "B-jedz-kawa-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kasza-b1": {
+  "text": "Kupuję kaszę.",
+  "file": "B-jedz-kasza-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kasza-b2": {
+  "text": "Lubię kaszę.",
+  "file": "B-jedz-kasza-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kasza-b3": {
+  "text": "Mam kaszę.",
+  "file": "B-jedz-kasza-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kasza-m1": {
+  "text": "To jest kasza.",
+  "file": "B-jedz-kasza-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kasza-m2": {
+  "text": "Gdzie jest kasza?",
+  "file": "B-jedz-kasza-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kasza-m3": {
+  "text": "Tu jest kasza.",
+  "file": "B-jedz-kasza-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kielbasa-b1": {
+  "text": "Kupuję kiełbasę.",
+  "file": "B-jedz-kielbasa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kielbasa-b2": {
+  "text": "Lubię kiełbasę.",
+  "file": "B-jedz-kielbasa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "B-jedz-kielbasa-b3": {
+  "text": "Mam kiełbasę.",
+  "file": "B-jedz-kielbasa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kielbasa-m1": {
+  "text": "To jest kiełbasa.",
+  "file": "B-jedz-kielbasa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kielbasa-m2": {
+  "text": "Gdzie jest kiełbasa?",
+  "file": "B-jedz-kielbasa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kielbasa-m3": {
+  "text": "Tu jest kiełbasa.",
+  "file": "B-jedz-kielbasa-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-margaryna-b1": {
+  "text": "Kupuję margarynę.",
+  "file": "B-jedz-margaryna-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-margaryna-b2": {
+  "text": "Lubię margarynę.",
+  "file": "B-jedz-margaryna-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-margaryna-b3": {
+  "text": "Mam margarynę.",
+  "file": "B-jedz-margaryna-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-margaryna-m1": {
+  "text": "To jest margaryna.",
+  "file": "B-jedz-margaryna-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-margaryna-m2": {
+  "text": "Gdzie jest margaryna?",
+  "file": "B-jedz-margaryna-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-margaryna-m3": {
+  "text": "Tu jest margaryna.",
+  "file": "B-jedz-margaryna-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryba-b1": {
+  "text": "Kupuję rybę.",
+  "file": "B-jedz-ryba-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryba-b2": {
+  "text": "Lubię rybę.",
+  "file": "B-jedz-ryba-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryba-b3": {
+  "text": "Mam rybę.",
+  "file": "B-jedz-ryba-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryba-m1": {
+  "text": "To jest ryba.",
+  "file": "B-jedz-ryba-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryba-m2": {
+  "text": "Gdzie jest ryba?",
+  "file": "B-jedz-ryba-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryba-m3": {
+  "text": "Tu jest ryba.",
+  "file": "B-jedz-ryba-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wedlina-b1": {
+  "text": "Kupuję wędlinę.",
+  "file": "B-jedz-wedlina-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 4
+ },
+ "B-jedz-wedlina-b2": {
+  "text": "Lubię wędlinę.",
+  "file": "B-jedz-wedlina-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wedlina-b3": {
+  "text": "Mam wędlinę.",
+  "file": "B-jedz-wedlina-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wedlina-m1": {
+  "text": "To jest wędlina.",
+  "file": "B-jedz-wedlina-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wedlina-m2": {
+  "text": "Gdzie jest wędlina?",
+  "file": "B-jedz-wedlina-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wedlina-m3": {
+  "text": "Tu jest wędlina.",
+  "file": "B-jedz-wedlina-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-smietana-b1": {
+  "text": "Kupuję śmietanę.",
+  "file": "B-jedz-smietana-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-smietana-b2": {
+  "text": "Lubię śmietanę.",
+  "file": "B-jedz-smietana-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-smietana-b3": {
+  "text": "Mam śmietanę.",
+  "file": "B-jedz-smietana-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-smietana-m1": {
+  "text": "To jest śmietana.",
+  "file": "B-jedz-smietana-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-smietana-m2": {
+  "text": "Gdzie jest śmietana?",
+  "file": "B-jedz-smietana-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-smietana-m3": {
+  "text": "Tu jest śmietana.",
+  "file": "B-jedz-smietana-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-brzoskwinia-b1": {
+  "text": "Kupuję brzoskwinię.",
+  "file": "B-jedz-brzoskwinia-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-brzoskwinia-b2": {
+  "text": "Lubię brzoskwinię.",
+  "file": "B-jedz-brzoskwinia-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-brzoskwinia-b3": {
+  "text": "Mam brzoskwinię.",
+  "file": "B-jedz-brzoskwinia-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-brzoskwinia-m1": {
+  "text": "To jest brzoskwinia.",
+  "file": "B-jedz-brzoskwinia-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-brzoskwinia-m2": {
+  "text": "Gdzie jest brzoskwinia?",
+  "file": "B-jedz-brzoskwinia-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-brzoskwinia-m3": {
+  "text": "Tu jest brzoskwinia.",
+  "file": "B-jedz-brzoskwinia-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cebula-b1": {
+  "text": "Kupuję cebulę.",
+  "file": "B-jedz-cebula-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cebula-b2": {
+  "text": "Lubię cebulę.",
+  "file": "B-jedz-cebula-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cebula-b3": {
+  "text": "Mam cebulę.",
+  "file": "B-jedz-cebula-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cebula-m1": {
+  "text": "To jest cebula.",
+  "file": "B-jedz-cebula-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cebula-m2": {
+  "text": "Gdzie jest cebula?",
+  "file": "B-jedz-cebula-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cebula-m3": {
+  "text": "Tu jest cebula.",
+  "file": "B-jedz-cebula-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sliwka-b1": {
+  "text": "Kupuję śliwkę.",
+  "file": "B-jedz-sliwka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sliwka-b2": {
+  "text": "Lubię śliwkę.",
+  "file": "B-jedz-sliwka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-jedz-sliwka-b3": {
+  "text": "Mam śliwkę.",
+  "file": "B-jedz-sliwka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sliwka-m1": {
+  "text": "To jest śliwka.",
+  "file": "B-jedz-sliwka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sliwka-m2": {
+  "text": "Gdzie jest śliwka?",
+  "file": "B-jedz-sliwka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sliwka-m3": {
+  "text": "Tu jest śliwka.",
+  "file": "B-jedz-sliwka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-fasola-b1": {
+  "text": "Kupuję fasolę.",
+  "file": "B-jedz-fasola-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-fasola-b2": {
+  "text": "Lubię fasolę.",
+  "file": "B-jedz-fasola-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-fasola-b3": {
+  "text": "Mam fasolę.",
+  "file": "B-jedz-fasola-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-fasola-m1": {
+  "text": "To jest fasola.",
+  "file": "B-jedz-fasola-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-fasola-m2": {
+  "text": "Gdzie jest fasola?",
+  "file": "B-jedz-fasola-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-fasola-m3": {
+  "text": "Tu jest fasola.",
+  "file": "B-jedz-fasola-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-gruszka-b1": {
+  "text": "Kupuję gruszkę.",
+  "file": "B-jedz-gruszka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-gruszka-b2": {
+  "text": "Lubię gruszkę.",
+  "file": "B-jedz-gruszka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-gruszka-b3": {
+  "text": "Mam gruszkę.",
+  "file": "B-jedz-gruszka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-gruszka-m1": {
+  "text": "To jest gruszka.",
+  "file": "B-jedz-gruszka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-gruszka-m2": {
+  "text": "Gdzie jest gruszka?",
+  "file": "B-jedz-gruszka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-gruszka-m3": {
+  "text": "Tu jest gruszka.",
+  "file": "B-jedz-gruszka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kapusta-b1": {
+  "text": "Kupuję kapustę.",
+  "file": "B-jedz-kapusta-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kapusta-b2": {
+  "text": "Lubię kapustę.",
+  "file": "B-jedz-kapusta-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kapusta-b3": {
+  "text": "Mam kapustę.",
+  "file": "B-jedz-kapusta-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kapusta-m1": {
+  "text": "To jest kapusta.",
+  "file": "B-jedz-kapusta-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kapusta-m2": {
+  "text": "Gdzie jest kapusta?",
+  "file": "B-jedz-kapusta-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kapusta-m3": {
+  "text": "Tu jest kapusta.",
+  "file": "B-jedz-kapusta-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kukurydza-b1": {
+  "text": "Kupuję kukurydzę.",
+  "file": "B-jedz-kukurydza-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kukurydza-b2": {
+  "text": "Lubię kukurydzę.",
+  "file": "B-jedz-kukurydza-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kukurydza-b3": {
+  "text": "Mam kukurydzę.",
+  "file": "B-jedz-kukurydza-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kukurydza-m1": {
+  "text": "To jest kukurydza.",
+  "file": "B-jedz-kukurydza-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kukurydza-m2": {
+  "text": "Gdzie jest kukurydza?",
+  "file": "B-jedz-kukurydza-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kukurydza-m3": {
+  "text": "Tu jest kukurydza.",
+  "file": "B-jedz-kukurydza-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-malina-b1": {
+  "text": "Kupuję malinę.",
+  "file": "B-jedz-malina-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-malina-b2": {
+  "text": "Lubię malinę.",
+  "file": "B-jedz-malina-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-malina-b3": {
+  "text": "Mam malinę.",
+  "file": "B-jedz-malina-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-malina-m1": {
+  "text": "To jest malina.",
+  "file": "B-jedz-malina-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-malina-m2": {
+  "text": "Gdzie jest malina?",
+  "file": "B-jedz-malina-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-malina-m3": {
+  "text": "Tu jest malina.",
+  "file": "B-jedz-malina-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-marchewka-b1": {
+  "text": "Kupuję marchewkę.",
+  "file": "B-jedz-marchewka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-marchewka-b2": {
+  "text": "Lubię marchewkę.",
+  "file": "B-jedz-marchewka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-marchewka-b3": {
+  "text": "Mam marchewkę.",
+  "file": "B-jedz-marchewka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-marchewka-m1": {
+  "text": "To jest marchewka.",
+  "file": "B-jedz-marchewka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-marchewka-m2": {
+  "text": "Gdzie jest marchewka?",
+  "file": "B-jedz-marchewka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-marchewka-m3": {
+  "text": "Tu jest marchewka.",
+  "file": "B-jedz-marchewka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-papryka-b1": {
+  "text": "Kupuję paprykę.",
+  "file": "B-jedz-papryka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-papryka-b2": {
+  "text": "Lubię paprykę.",
+  "file": "B-jedz-papryka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-papryka-b3": {
+  "text": "Mam paprykę.",
+  "file": "B-jedz-papryka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-papryka-m1": {
+  "text": "To jest papryka.",
+  "file": "B-jedz-papryka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-papryka-m2": {
+  "text": "Gdzie jest papryka?",
+  "file": "B-jedz-papryka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-papryka-m3": {
+  "text": "Tu jest papryka.",
+  "file": "B-jedz-papryka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomarancza-b1": {
+  "text": "Kupuję pomarańczę.",
+  "file": "B-jedz-pomarancza-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-jedz-pomarancza-b2": {
+  "text": "Lubię pomarańczę.",
+  "file": "B-jedz-pomarancza-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomarancza-b3": {
+  "text": "Mam pomarańczę.",
+  "file": "B-jedz-pomarancza-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "B-jedz-pomarancza-m1": {
+  "text": "To jest pomarańcza.",
+  "file": "B-jedz-pomarancza-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomarancza-m2": {
+  "text": "Gdzie jest pomarańcza?",
+  "file": "B-jedz-pomarancza-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomarancza-m3": {
+  "text": "Tu jest pomarańcza.",
+  "file": "B-jedz-pomarancza-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pietruszka-b1": {
+  "text": "Kupuję pietruszkę.",
+  "file": "B-jedz-pietruszka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pietruszka-b2": {
+  "text": "Lubię pietruszkę.",
+  "file": "B-jedz-pietruszka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pietruszka-b3": {
+  "text": "Mam pietruszkę.",
+  "file": "B-jedz-pietruszka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pietruszka-m1": {
+  "text": "To jest pietruszka.",
+  "file": "B-jedz-pietruszka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pietruszka-m2": {
+  "text": "Gdzie jest pietruszka?",
+  "file": "B-jedz-pietruszka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pietruszka-m3": {
+  "text": "Tu jest pietruszka.",
+  "file": "B-jedz-pietruszka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-rzodkiewka-b1": {
+  "text": "Kupuję rzodkiewkę.",
+  "file": "B-jedz-rzodkiewka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-rzodkiewka-b2": {
+  "text": "Lubię rzodkiewkę.",
+  "file": "B-jedz-rzodkiewka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-rzodkiewka-b3": {
+  "text": "Mam rzodkiewkę.",
+  "file": "B-jedz-rzodkiewka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-rzodkiewka-m1": {
+  "text": "To jest rzodkiewka.",
+  "file": "B-jedz-rzodkiewka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-rzodkiewka-m2": {
+  "text": "Gdzie jest rzodkiewka?",
+  "file": "B-jedz-rzodkiewka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-rzodkiewka-m3": {
+  "text": "Tu jest rzodkiewka.",
+  "file": "B-jedz-rzodkiewka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-truskawka-b1": {
+  "text": "Kupuję truskawkę.",
+  "file": "B-jedz-truskawka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-truskawka-b2": {
+  "text": "Lubię truskawkę.",
+  "file": "B-jedz-truskawka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-truskawka-b3": {
+  "text": "Mam truskawkę.",
+  "file": "B-jedz-truskawka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-truskawka-m1": {
+  "text": "To jest truskawka.",
+  "file": "B-jedz-truskawka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-truskawka-m2": {
+  "text": "Gdzie jest truskawka?",
+  "file": "B-jedz-truskawka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-truskawka-m3": {
+  "text": "Tu jest truskawka.",
+  "file": "B-jedz-truskawka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wisnia-b1": {
+  "text": "Kupuję wiśnię.",
+  "file": "B-jedz-wisnia-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wisnia-b2": {
+  "text": "Lubię wiśnię.",
+  "file": "B-jedz-wisnia-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wisnia-b3": {
+  "text": "Mam wiśnię.",
+  "file": "B-jedz-wisnia-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wisnia-m1": {
+  "text": "To jest wiśnia.",
+  "file": "B-jedz-wisnia-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wisnia-m2": {
+  "text": "Gdzie jest wiśnia?",
+  "file": "B-jedz-wisnia-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wisnia-m3": {
+  "text": "Tu jest wiśnia.",
+  "file": "B-jedz-wisnia-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czekolada-b1": {
+  "text": "Kupuję czekoladę.",
+  "file": "B-jedz-czekolada-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czekolada-b2": {
+  "text": "Lubię czekoladę.",
+  "file": "B-jedz-czekolada-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czekolada-b3": {
+  "text": "Mam czekoladę.",
+  "file": "B-jedz-czekolada-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czekolada-m1": {
+  "text": "To jest czekolada.",
+  "file": "B-jedz-czekolada-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czekolada-m2": {
+  "text": "Gdzie jest czekolada?",
+  "file": "B-jedz-czekolada-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czekolada-m3": {
+  "text": "Tu jest czekolada.",
+  "file": "B-jedz-czekolada-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sol-b1": {
+  "text": "Kupuję sól.",
+  "file": "B-jedz-sol-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sol-b2": {
+  "text": "Lubię sól.",
+  "file": "B-jedz-sol-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sol-b3": {
+  "text": "Mam sól.",
+  "file": "B-jedz-sol-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sol-m1": {
+  "text": "To jest sól.",
+  "file": "B-jedz-sol-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sol-m2": {
+  "text": "Gdzie jest sól?",
+  "file": "B-jedz-sol-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sol-m3": {
+  "text": "Tu jest sól.",
+  "file": "B-jedz-sol-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-chleb-b1": {
+  "text": "Kupuję chleb.",
+  "file": "B-jedz-chleb-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-chleb-b2": {
+  "text": "Lubię chleb.",
+  "file": "B-jedz-chleb-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-chleb-b3": {
+  "text": "Mam chleb.",
+  "file": "B-jedz-chleb-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-chleb-m1": {
+  "text": "To jest chleb.",
+  "file": "B-jedz-chleb-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-chleb-m2": {
+  "text": "Gdzie jest chleb?",
+  "file": "B-jedz-chleb-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-chleb-m3": {
+  "text": "Tu jest chleb.",
+  "file": "B-jedz-chleb-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cukier-b1": {
+  "text": "Kupuję cukier.",
+  "file": "B-jedz-cukier-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cukier-b2": {
+  "text": "Lubię cukier.",
+  "file": "B-jedz-cukier-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cukier-b3": {
+  "text": "Mam cukier.",
+  "file": "B-jedz-cukier-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cukier-m1": {
+  "text": "To jest cukier.",
+  "file": "B-jedz-cukier-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cukier-m2": {
+  "text": "Gdzie jest cukier?",
+  "file": "B-jedz-cukier-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-cukier-m3": {
+  "text": "Tu jest cukier.",
+  "file": "B-jedz-cukier-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sok-b1": {
+  "text": "Kupuję sok.",
+  "file": "B-jedz-sok-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sok-b2": {
+  "text": "Lubię sok.",
+  "file": "B-jedz-sok-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sok-b3": {
+  "text": "Mam sok.",
+  "file": "B-jedz-sok-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sok-m1": {
+  "text": "To jest sok.",
+  "file": "B-jedz-sok-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sok-m2": {
+  "text": "Gdzie jest sok?",
+  "file": "B-jedz-sok-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-sok-m3": {
+  "text": "Tu jest sok.",
+  "file": "B-jedz-sok-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bialy-ser-b1": {
+  "text": "Kupuję biały ser.",
+  "file": "B-jedz-bialy-ser-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bialy-ser-b2": {
+  "text": "Lubię biały ser.",
+  "file": "B-jedz-bialy-ser-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bialy-ser-b3": {
+  "text": "Mam biały ser.",
+  "file": "B-jedz-bialy-ser-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bialy-ser-m1": {
+  "text": "To jest biały ser.",
+  "file": "B-jedz-bialy-ser-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bialy-ser-m2": {
+  "text": "Gdzie jest biały ser?",
+  "file": "B-jedz-bialy-ser-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-bialy-ser-m3": {
+  "text": "Tu jest biały ser.",
+  "file": "B-jedz-bialy-ser-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-zolty-ser-b1": {
+  "text": "Kupuję żółty ser.",
+  "file": "B-jedz-zolty-ser-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-zolty-ser-b2": {
+  "text": "Lubię żółty ser.",
+  "file": "B-jedz-zolty-ser-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-zolty-ser-b3": {
+  "text": "Mam żółty ser.",
+  "file": "B-jedz-zolty-ser-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-zolty-ser-m1": {
+  "text": "To jest żółty ser.",
+  "file": "B-jedz-zolty-ser-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-zolty-ser-m2": {
+  "text": "Gdzie jest żółty ser?",
+  "file": "B-jedz-zolty-ser-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-zolty-ser-m3": {
+  "text": "Tu jest żółty ser.",
+  "file": "B-jedz-zolty-ser-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dzem-b1": {
+  "text": "Kupuję dżem.",
+  "file": "B-jedz-dzem-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dzem-b2": {
+  "text": "Lubię dżem.",
+  "file": "B-jedz-dzem-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dzem-b3": {
+  "text": "Mam dżem.",
+  "file": "B-jedz-dzem-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dzem-m1": {
+  "text": "To jest dżem.",
+  "file": "B-jedz-dzem-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dzem-m2": {
+  "text": "Gdzie jest dżem?",
+  "file": "B-jedz-dzem-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dzem-m3": {
+  "text": "Tu jest dżem.",
+  "file": "B-jedz-dzem-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jogurt-b1": {
+  "text": "Kupuję jogurt.",
+  "file": "B-jedz-jogurt-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jogurt-b2": {
+  "text": "Lubię jogurt.",
+  "file": "B-jedz-jogurt-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jogurt-b3": {
+  "text": "Mam jogurt.",
+  "file": "B-jedz-jogurt-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jogurt-m1": {
+  "text": "To jest jogurt.",
+  "file": "B-jedz-jogurt-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jogurt-m2": {
+  "text": "Gdzie jest jogurt?",
+  "file": "B-jedz-jogurt-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jogurt-m3": {
+  "text": "Tu jest jogurt.",
+  "file": "B-jedz-jogurt-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-makaron-b1": {
+  "text": "Kupuję makaron.",
+  "file": "B-jedz-makaron-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-makaron-b2": {
+  "text": "Lubię makaron.",
+  "file": "B-jedz-makaron-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-makaron-b3": {
+  "text": "Mam makaron.",
+  "file": "B-jedz-makaron-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-makaron-m1": {
+  "text": "To jest makaron.",
+  "file": "B-jedz-makaron-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-makaron-m2": {
+  "text": "Gdzie jest makaron?",
+  "file": "B-jedz-makaron-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-makaron-m3": {
+  "text": "Tu jest makaron.",
+  "file": "B-jedz-makaron-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-miod-b1": {
+  "text": "Kupuję miód.",
+  "file": "B-jedz-miod-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-miod-b2": {
+  "text": "Lubię miód.",
+  "file": "B-jedz-miod-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-miod-b3": {
+  "text": "Mam miód.",
+  "file": "B-jedz-miod-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-miod-m1": {
+  "text": "To jest miód.",
+  "file": "B-jedz-miod-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-miod-m2": {
+  "text": "Gdzie jest miód?",
+  "file": "B-jedz-miod-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-miod-m3": {
+  "text": "Tu jest miód.",
+  "file": "B-jedz-miod-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pieprz-b1": {
+  "text": "Kupuję pieprz.",
+  "file": "B-jedz-pieprz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pieprz-b2": {
+  "text": "Lubię pieprz.",
+  "file": "B-jedz-pieprz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pieprz-b3": {
+  "text": "Mam pieprz.",
+  "file": "B-jedz-pieprz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pieprz-m1": {
+  "text": "To jest pieprz.",
+  "file": "B-jedz-pieprz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pieprz-m2": {
+  "text": "Gdzie jest pieprz?",
+  "file": "B-jedz-pieprz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pieprz-m3": {
+  "text": "Tu jest pieprz.",
+  "file": "B-jedz-pieprz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryz-b1": {
+  "text": "Kupuję ryż.",
+  "file": "B-jedz-ryz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryz-b2": {
+  "text": "Lubię ryż.",
+  "file": "B-jedz-ryz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryz-b3": {
+  "text": "Mam ryż.",
+  "file": "B-jedz-ryz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryz-m1": {
+  "text": "To jest ryż.",
+  "file": "B-jedz-ryz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryz-m2": {
+  "text": "Gdzie jest ryż?",
+  "file": "B-jedz-ryz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ryz-m3": {
+  "text": "Tu jest ryż.",
+  "file": "B-jedz-ryz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czosnek-b1": {
+  "text": "Kupuję czosnek.",
+  "file": "B-jedz-czosnek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czosnek-b2": {
+  "text": "Lubię czosnek.",
+  "file": "B-jedz-czosnek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czosnek-b3": {
+  "text": "Mam czosnek.",
+  "file": "B-jedz-czosnek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czosnek-m1": {
+  "text": "To jest czosnek.",
+  "file": "B-jedz-czosnek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czosnek-m2": {
+  "text": "Gdzie jest czosnek?",
+  "file": "B-jedz-czosnek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-czosnek-m3": {
+  "text": "Tu jest czosnek.",
+  "file": "B-jedz-czosnek-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-groszek-b1": {
+  "text": "Kupuję groszek.",
+  "file": "B-jedz-groszek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-groszek-b2": {
+  "text": "Lubię groszek.",
+  "file": "B-jedz-groszek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-groszek-b3": {
+  "text": "Mam groszek.",
+  "file": "B-jedz-groszek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-groszek-m1": {
+  "text": "To jest groszek.",
+  "file": "B-jedz-groszek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-groszek-m2": {
+  "text": "Gdzie jest groszek?",
+  "file": "B-jedz-groszek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-groszek-m3": {
+  "text": "Tu jest groszek.",
+  "file": "B-jedz-groszek-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szpinak-b1": {
+  "text": "Kupuję szpinak.",
+  "file": "B-jedz-szpinak-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szpinak-b2": {
+  "text": "Lubię szpinak.",
+  "file": "B-jedz-szpinak-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szpinak-b3": {
+  "text": "Mam szpinak.",
+  "file": "B-jedz-szpinak-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szpinak-m1": {
+  "text": "To jest szpinak.",
+  "file": "B-jedz-szpinak-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szpinak-m2": {
+  "text": "Gdzie jest szpinak?",
+  "file": "B-jedz-szpinak-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-szpinak-m3": {
+  "text": "Tu jest szpinak.",
+  "file": "B-jedz-szpinak-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-tort-b1": {
+  "text": "Kupuję tort.",
+  "file": "B-jedz-tort-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-tort-b2": {
+  "text": "Lubię tort.",
+  "file": "B-jedz-tort-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-tort-b3": {
+  "text": "Mam tort.",
+  "file": "B-jedz-tort-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-tort-m1": {
+  "text": "To jest tort.",
+  "file": "B-jedz-tort-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-tort-m2": {
+  "text": "Gdzie jest tort?",
+  "file": "B-jedz-tort-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-tort-m3": {
+  "text": "Tu jest tort.",
+  "file": "B-jedz-tort-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ogorek-b1": {
+  "text": "Kupuję ogórka.",
+  "file": "B-jedz-ogorek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ogorek-b2": {
+  "text": "Lubię ogórka.",
+  "file": "B-jedz-ogorek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ogorek-b3": {
+  "text": "Mam ogórka.",
+  "file": "B-jedz-ogorek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ogorek-m1": {
+  "text": "To jest ogórek.",
+  "file": "B-jedz-ogorek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ogorek-m2": {
+  "text": "Gdzie jest ogórek?",
+  "file": "B-jedz-ogorek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ogorek-m3": {
+  "text": "Tu jest ogórek.",
+  "file": "B-jedz-ogorek-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ziemniak-b1": {
+  "text": "Kupuję ziemniaka.",
+  "file": "B-jedz-ziemniak-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ziemniak-b2": {
+  "text": "Lubię ziemniaka.",
+  "file": "B-jedz-ziemniak-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ziemniak-b3": {
+  "text": "Mam ziemniaka.",
+  "file": "B-jedz-ziemniak-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ziemniak-m1": {
+  "text": "To jest ziemniak.",
+  "file": "B-jedz-ziemniak-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ziemniak-m2": {
+  "text": "Gdzie jest ziemniak?",
+  "file": "B-jedz-ziemniak-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ziemniak-m3": {
+  "text": "Tu jest ziemniak.",
+  "file": "B-jedz-ziemniak-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomidor-b1": {
+  "text": "Kupuję pomidora.",
+  "file": "B-jedz-pomidor-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomidor-b2": {
+  "text": "Lubię pomidora.",
+  "file": "B-jedz-pomidor-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomidor-b3": {
+  "text": "Mam pomidora.",
+  "file": "B-jedz-pomidor-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomidor-m1": {
+  "text": "To jest pomidor.",
+  "file": "B-jedz-pomidor-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomidor-m2": {
+  "text": "Gdzie jest pomidor?",
+  "file": "B-jedz-pomidor-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pomidor-m3": {
+  "text": "Tu jest pomidor.",
+  "file": "B-jedz-pomidor-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-grzyb-b1": {
+  "text": "Kupuję grzyba.",
+  "file": "B-jedz-grzyb-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-grzyb-b2": {
+  "text": "Lubię grzyba.",
+  "file": "B-jedz-grzyb-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-grzyb-b3": {
+  "text": "Mam grzyba.",
+  "file": "B-jedz-grzyb-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-grzyb-m1": {
+  "text": "To jest grzyb.",
+  "file": "B-jedz-grzyb-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-grzyb-m2": {
+  "text": "Gdzie jest grzyb?",
+  "file": "B-jedz-grzyb-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-grzyb-m3": {
+  "text": "Tu jest grzyb.",
+  "file": "B-jedz-grzyb-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kalafior-b1": {
+  "text": "Kupuję kalafiora.",
+  "file": "B-jedz-kalafior-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kalafior-b2": {
+  "text": "Lubię kalafiora.",
+  "file": "B-jedz-kalafior-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kalafior-b3": {
+  "text": "Mam kalafiora.",
+  "file": "B-jedz-kalafior-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kalafior-m1": {
+  "text": "To jest kalafior.",
+  "file": "B-jedz-kalafior-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kalafior-m2": {
+  "text": "Gdzie jest kalafior?",
+  "file": "B-jedz-kalafior-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kalafior-m3": {
+  "text": "Tu jest kalafior.",
+  "file": "B-jedz-kalafior-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-banan-b1": {
+  "text": "Kupuję banan.",
+  "file": "B-jedz-banan-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-banan-b2": {
+  "text": "Lubię banan.",
+  "file": "B-jedz-banan-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-banan-b3": {
+  "text": "Mam banan.",
+  "file": "B-jedz-banan-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-banan-m1": {
+  "text": "To jest banan.",
+  "file": "B-jedz-banan-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-banan-m2": {
+  "text": "Gdzie jest banan?",
+  "file": "B-jedz-banan-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-banan-m3": {
+  "text": "Tu jest banan.",
+  "file": "B-jedz-banan-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ananas-b1": {
+  "text": "Kupuję ananas.",
+  "file": "B-jedz-ananas-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ananas-b2": {
+  "text": "Lubię ananas.",
+  "file": "B-jedz-ananas-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ananas-b3": {
+  "text": "Mam ananas.",
+  "file": "B-jedz-ananas-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ananas-m1": {
+  "text": "To jest ananas.",
+  "file": "B-jedz-ananas-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ananas-m2": {
+  "text": "Gdzie jest ananas?",
+  "file": "B-jedz-ananas-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ananas-m3": {
+  "text": "Tu jest ananas.",
+  "file": "B-jedz-ananas-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-arbuz-b1": {
+  "text": "Kupuję arbuz.",
+  "file": "B-jedz-arbuz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-arbuz-b2": {
+  "text": "Lubię arbuz.",
+  "file": "B-jedz-arbuz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-arbuz-b3": {
+  "text": "Mam arbuz.",
+  "file": "B-jedz-arbuz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-arbuz-m1": {
+  "text": "To jest arbuz.",
+  "file": "B-jedz-arbuz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-arbuz-m2": {
+  "text": "Gdzie jest arbuz?",
+  "file": "B-jedz-arbuz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-arbuz-m3": {
+  "text": "Tu jest arbuz.",
+  "file": "B-jedz-arbuz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kotlet-b1": {
+  "text": "Kupuję kotlet.",
+  "file": "B-jedz-kotlet-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kotlet-b2": {
+  "text": "Lubię kotlet.",
+  "file": "B-jedz-kotlet-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kotlet-b3": {
+  "text": "Mam kotlet.",
+  "file": "B-jedz-kotlet-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kotlet-m1": {
+  "text": "To jest kotlet.",
+  "file": "B-jedz-kotlet-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kotlet-m2": {
+  "text": "Gdzie jest kotlet?",
+  "file": "B-jedz-kotlet-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kotlet-m3": {
+  "text": "Tu jest kotlet.",
+  "file": "B-jedz-kotlet-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kurczak-b1": {
+  "text": "Kupuję kurczaka.",
+  "file": "B-jedz-kurczak-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kurczak-b2": {
+  "text": "Lubię kurczaka.",
+  "file": "B-jedz-kurczak-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kurczak-b3": {
+  "text": "Mam kurczaka.",
+  "file": "B-jedz-kurczak-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kurczak-m1": {
+  "text": "To jest kurczak.",
+  "file": "B-jedz-kurczak-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kurczak-m2": {
+  "text": "Gdzie jest kurczak?",
+  "file": "B-jedz-kurczak-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-kurczak-m3": {
+  "text": "Tu jest kurczak.",
+  "file": "B-jedz-kurczak-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-losos-b1": {
+  "text": "Kupuję łososia.",
+  "file": "B-jedz-losos-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-losos-b2": {
+  "text": "Lubię łososia.",
+  "file": "B-jedz-losos-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-losos-b3": {
+  "text": "Mam łososia.",
+  "file": "B-jedz-losos-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-losos-m1": {
+  "text": "To jest łosoś.",
+  "file": "B-jedz-losos-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-losos-m2": {
+  "text": "Gdzie jest łosoś?",
+  "file": "B-jedz-losos-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-losos-m3": {
+  "text": "Tu jest łosoś.",
+  "file": "B-jedz-losos-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dorsz-b1": {
+  "text": "Kupuję dorsza.",
+  "file": "B-jedz-dorsz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dorsz-b2": {
+  "text": "Lubię dorsza.",
+  "file": "B-jedz-dorsz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dorsz-b3": {
+  "text": "Mam dorsza.",
+  "file": "B-jedz-dorsz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dorsz-m1": {
+  "text": "To jest dorsz.",
+  "file": "B-jedz-dorsz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dorsz-m2": {
+  "text": "Gdzie jest dorsz?",
+  "file": "B-jedz-dorsz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-dorsz-m3": {
+  "text": "Tu jest dorsz.",
+  "file": "B-jedz-dorsz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pstrag-b1": {
+  "text": "Kupuję pstrąga.",
+  "file": "B-jedz-pstrag-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pstrag-b2": {
+  "text": "Lubię pstrąga.",
+  "file": "B-jedz-pstrag-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pstrag-b3": {
+  "text": "Mam pstrąga.",
+  "file": "B-jedz-pstrag-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pstrag-m1": {
+  "text": "To jest pstrąg.",
+  "file": "B-jedz-pstrag-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pstrag-m2": {
+  "text": "Gdzie jest pstrąg?",
+  "file": "B-jedz-pstrag-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-pstrag-m3": {
+  "text": "Tu jest pstrąg.",
+  "file": "B-jedz-pstrag-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-indyk-b1": {
+  "text": "Kupuję indyka.",
+  "file": "B-jedz-indyk-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-indyk-b2": {
+  "text": "Lubię indyka.",
+  "file": "B-jedz-indyk-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-indyk-b3": {
+  "text": "Mam indyka.",
+  "file": "B-jedz-indyk-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-indyk-m1": {
+  "text": "To jest indyk.",
+  "file": "B-jedz-indyk-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-indyk-m2": {
+  "text": "Gdzie jest indyk?",
+  "file": "B-jedz-indyk-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-indyk-m3": {
+  "text": "Tu jest indyk.",
+  "file": "B-jedz-indyk-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jablko-b1": {
+  "text": "Kupuję jabłko.",
+  "file": "B-jedz-jablko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jablko-b2": {
+  "text": "Lubię jabłko.",
+  "file": "B-jedz-jablko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jablko-b3": {
+  "text": "Mam jabłko.",
+  "file": "B-jedz-jablko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jablko-m1": {
+  "text": "To jest jabłko.",
+  "file": "B-jedz-jablko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jablko-m2": {
+  "text": "Gdzie jest jabłko?",
+  "file": "B-jedz-jablko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jablko-m3": {
+  "text": "Tu jest jabłko.",
+  "file": "B-jedz-jablko-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jajko-b1": {
+  "text": "Kupuję jajko.",
+  "file": "B-jedz-jajko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jajko-b2": {
+  "text": "Lubię jajko.",
+  "file": "B-jedz-jajko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jajko-b3": {
+  "text": "Mam jajko.",
+  "file": "B-jedz-jajko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jajko-m1": {
+  "text": "To jest jajko.",
+  "file": "B-jedz-jajko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jajko-m2": {
+  "text": "Gdzie jest jajko?",
+  "file": "B-jedz-jajko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-jajko-m3": {
+  "text": "Tu jest jajko.",
+  "file": "B-jedz-jajko-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-maslo-b1": {
+  "text": "Kupuję masło.",
+  "file": "B-jedz-maslo-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-maslo-b2": {
+  "text": "Lubię masło.",
+  "file": "B-jedz-maslo-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-maslo-b3": {
+  "text": "Mam masło.",
+  "file": "B-jedz-maslo-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-maslo-m1": {
+  "text": "To jest masło.",
+  "file": "B-jedz-maslo-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-maslo-m2": {
+  "text": "Gdzie jest masło?",
+  "file": "B-jedz-maslo-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-maslo-m3": {
+  "text": "Tu jest masło.",
+  "file": "B-jedz-maslo-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mleko-b1": {
+  "text": "Kupuję mleko.",
+  "file": "B-jedz-mleko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mleko-b2": {
+  "text": "Lubię mleko.",
+  "file": "B-jedz-mleko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mleko-b3": {
+  "text": "Mam mleko.",
+  "file": "B-jedz-mleko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mleko-m1": {
+  "text": "To jest mleko.",
+  "file": "B-jedz-mleko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mleko-m2": {
+  "text": "Gdzie jest mleko?",
+  "file": "B-jedz-mleko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mleko-m3": {
+  "text": "Tu jest mleko.",
+  "file": "B-jedz-mleko-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mieso-b1": {
+  "text": "Kupuję mięso.",
+  "file": "B-jedz-mieso-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mieso-b2": {
+  "text": "Lubię mięso.",
+  "file": "B-jedz-mieso-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mieso-b3": {
+  "text": "Mam mięso.",
+  "file": "B-jedz-mieso-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mieso-m1": {
+  "text": "To jest mięso.",
+  "file": "B-jedz-mieso-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mieso-m2": {
+  "text": "Gdzie jest mięso?",
+  "file": "B-jedz-mieso-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-mieso-m3": {
+  "text": "Tu jest mięso.",
+  "file": "B-jedz-mieso-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciasto-b1": {
+  "text": "Kupuję ciasto.",
+  "file": "B-jedz-ciasto-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciasto-b2": {
+  "text": "Lubię ciasto.",
+  "file": "B-jedz-ciasto-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciasto-b3": {
+  "text": "Mam ciasto.",
+  "file": "B-jedz-ciasto-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciasto-m1": {
+  "text": "To jest ciasto.",
+  "file": "B-jedz-ciasto-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciasto-m2": {
+  "text": "Gdzie jest ciasto?",
+  "file": "B-jedz-ciasto-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciasto-m3": {
+  "text": "Tu jest ciasto.",
+  "file": "B-jedz-ciasto-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciastko-b1": {
+  "text": "Kupuję ciastko.",
+  "file": "B-jedz-ciastko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciastko-b2": {
+  "text": "Lubię ciastko.",
+  "file": "B-jedz-ciastko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciastko-b3": {
+  "text": "Mam ciastko.",
+  "file": "B-jedz-ciastko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciastko-m1": {
+  "text": "To jest ciastko.",
+  "file": "B-jedz-ciastko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciastko-m2": {
+  "text": "Gdzie jest ciastko?",
+  "file": "B-jedz-ciastko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-ciastko-m3": {
+  "text": "Tu jest ciastko.",
+  "file": "B-jedz-ciastko-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wino-b1": {
+  "text": "Kupuję wino.",
+  "file": "B-jedz-wino-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wino-b2": {
+  "text": "Lubię wino.",
+  "file": "B-jedz-wino-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wino-b3": {
+  "text": "Mam wino.",
+  "file": "B-jedz-wino-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wino-m1": {
+  "text": "To jest wino.",
+  "file": "B-jedz-wino-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wino-m2": {
+  "text": "Gdzie jest wino?",
+  "file": "B-jedz-wino-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-wino-m3": {
+  "text": "Tu jest wino.",
+  "file": "B-jedz-wino-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-lody-b1": {
+  "text": "Kupuję lody.",
+  "file": "B-jedz-lody-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-lody-b2": {
+  "text": "Lubię lody.",
+  "file": "B-jedz-lody-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-lody-b3": {
+  "text": "Mam lody.",
+  "file": "B-jedz-lody-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-lody-m1": {
+  "text": "To są lody.",
+  "file": "B-jedz-lody-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-lody-m2": {
+  "text": "Gdzie są lody?",
+  "file": "B-jedz-lody-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-lody-m3": {
+  "text": "Tu są lody.",
+  "file": "B-jedz-lody-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-slodycze-b1": {
+  "text": "Kupuję słodycze.",
+  "file": "B-jedz-slodycze-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-slodycze-b2": {
+  "text": "Lubię słodycze.",
+  "file": "B-jedz-slodycze-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-slodycze-b3": {
+  "text": "Mam słodycze.",
+  "file": "B-jedz-slodycze-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-slodycze-m1": {
+  "text": "To są słodycze.",
+  "file": "B-jedz-slodycze-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-slodycze-m2": {
+  "text": "Gdzie są słodycze?",
+  "file": "B-jedz-slodycze-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-jedz-slodycze-m3": {
+  "text": "Tu są słodycze.",
+  "file": "B-jedz-slodycze-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-brat-b1": {
+  "text": "Mam brata.",
+  "file": "B-ludzie-brat-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-brat-b2": {
+  "text": "Kocham brata.",
+  "file": "B-ludzie-brat-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-brat-b3": {
+  "text": "Widzę brata.",
+  "file": "B-ludzie-brat-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-brat-m1": {
+  "text": "To jest brat.",
+  "file": "B-ludzie-brat-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-brat-m2": {
+  "text": "Gdzie jest brat?",
+  "file": "B-ludzie-brat-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-syn-b1": {
+  "text": "Mam syna.",
+  "file": "B-ludzie-syn-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-syn-b2": {
+  "text": "Kocham syna.",
+  "file": "B-ludzie-syn-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-syn-b3": {
+  "text": "Widzę syna.",
+  "file": "B-ludzie-syn-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-syn-m1": {
+  "text": "To jest syn.",
+  "file": "B-ludzie-syn-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-syn-m2": {
+  "text": "Gdzie jest syn?",
+  "file": "B-ludzie-syn-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ojciec-b1": {
+  "text": "Mam ojca.",
+  "file": "B-ludzie-ojciec-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ojciec-b2": {
+  "text": "Kocham ojca.",
+  "file": "B-ludzie-ojciec-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ojciec-b3": {
+  "text": "Widzę ojca.",
+  "file": "B-ludzie-ojciec-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ojciec-m1": {
+  "text": "To jest ojciec.",
+  "file": "B-ludzie-ojciec-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ojciec-m2": {
+  "text": "Gdzie jest ojciec?",
+  "file": "B-ludzie-ojciec-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadek-b1": {
+  "text": "Mam dziadka.",
+  "file": "B-ludzie-dziadek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadek-b2": {
+  "text": "Kocham dziadka.",
+  "file": "B-ludzie-dziadek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadek-b3": {
+  "text": "Widzę dziadka.",
+  "file": "B-ludzie-dziadek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadek-m1": {
+  "text": "To jest dziadek.",
+  "file": "B-ludzie-dziadek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadek-m2": {
+  "text": "Gdzie jest dziadek?",
+  "file": "B-ludzie-dziadek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-wujek-b1": {
+  "text": "Mam wujka.",
+  "file": "B-ludzie-wujek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-wujek-b2": {
+  "text": "Kocham wujka.",
+  "file": "B-ludzie-wujek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-wujek-b3": {
+  "text": "Widzę wujka.",
+  "file": "B-ludzie-wujek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-wujek-m1": {
+  "text": "To jest wujek.",
+  "file": "B-ludzie-wujek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 4
+ },
+ "B-ludzie-wujek-m2": {
+  "text": "Gdzie jest wujek?",
+  "file": "B-ludzie-wujek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzyn-b1": {
+  "text": "Mam kuzyna.",
+  "file": "B-ludzie-kuzyn-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzyn-b2": {
+  "text": "Kocham kuzyna.",
+  "file": "B-ludzie-kuzyn-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzyn-b3": {
+  "text": "Widzę kuzyna.",
+  "file": "B-ludzie-kuzyn-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzyn-m1": {
+  "text": "To jest kuzyn.",
+  "file": "B-ludzie-kuzyn-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzyn-m2": {
+  "text": "Gdzie jest kuzyn?",
+  "file": "B-ludzie-kuzyn-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-maz-b1": {
+  "text": "Mam męża.",
+  "file": "B-ludzie-maz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-maz-b2": {
+  "text": "Kocham męża.",
+  "file": "B-ludzie-maz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-maz-b3": {
+  "text": "Widzę męża.",
+  "file": "B-ludzie-maz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-maz-m1": {
+  "text": "To jest mąż.",
+  "file": "B-ludzie-maz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-maz-m2": {
+  "text": "Gdzie jest mąż?",
+  "file": "B-ludzie-maz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-chlopak-b1": {
+  "text": "Mam chłopaka.",
+  "file": "B-ludzie-chlopak-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-chlopak-b2": {
+  "text": "Kocham chłopaka.",
+  "file": "B-ludzie-chlopak-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-chlopak-b3": {
+  "text": "Widzę chłopaka.",
+  "file": "B-ludzie-chlopak-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-chlopak-m1": {
+  "text": "To jest chłopak.",
+  "file": "B-ludzie-chlopak-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-chlopak-m2": {
+  "text": "Gdzie jest chłopak?",
+  "file": "B-ludzie-chlopak-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratanek-b1": {
+  "text": "Mam bratanka.",
+  "file": "B-ludzie-bratanek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratanek-b2": {
+  "text": "Kocham bratanka.",
+  "file": "B-ludzie-bratanek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratanek-b3": {
+  "text": "Widzę bratanka.",
+  "file": "B-ludzie-bratanek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratanek-m1": {
+  "text": "To jest bratanek.",
+  "file": "B-ludzie-bratanek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratanek-m2": {
+  "text": "Gdzie jest bratanek?",
+  "file": "B-ludzie-bratanek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesc-b1": {
+  "text": "Mam teścia.",
+  "file": "B-ludzie-tesc-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesc-b2": {
+  "text": "Kocham teścia.",
+  "file": "B-ludzie-tesc-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesc-b3": {
+  "text": "Widzę teścia.",
+  "file": "B-ludzie-tesc-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesc-m1": {
+  "text": "To jest teść.",
+  "file": "B-ludzie-tesc-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesc-m2": {
+  "text": "Gdzie jest teść?",
+  "file": "B-ludzie-tesc-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-znajomy-b1": {
+  "text": "Mam znajomego.",
+  "file": "B-ludzie-znajomy-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-znajomy-b2": {
+  "text": "Kocham znajomego.",
+  "file": "B-ludzie-znajomy-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-znajomy-b3": {
+  "text": "Widzę znajomego.",
+  "file": "B-ludzie-znajomy-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-znajomy-m1": {
+  "text": "To jest znajomy.",
+  "file": "B-ludzie-znajomy-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-znajomy-m2": {
+  "text": "Gdzie jest znajomy?",
+  "file": "B-ludzie-znajomy-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przewodnik-b1": {
+  "text": "Widzę przewodnika.",
+  "file": "B-ludzie-przewodnik-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przewodnik-b2": {
+  "text": "Znam przewodnika.",
+  "file": "B-ludzie-przewodnik-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przewodnik-b3": {
+  "text": "Czekam na przewodnika.",
+  "file": "B-ludzie-przewodnik-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przewodnik-m1": {
+  "text": "To jest przewodnik.",
+  "file": "B-ludzie-przewodnik-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przewodnik-m2": {
+  "text": "Gdzie jest przewodnik?",
+  "file": "B-ludzie-przewodnik-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-listonosz-b1": {
+  "text": "Widzę listonosza.",
+  "file": "B-ludzie-listonosz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-listonosz-b2": {
+  "text": "Znam listonosza.",
+  "file": "B-ludzie-listonosz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-listonosz-b3": {
+  "text": "Czekam na listonosza.",
+  "file": "B-ludzie-listonosz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-listonosz-m1": {
+  "text": "To jest listonosz.",
+  "file": "B-ludzie-listonosz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-listonosz-m2": {
+  "text": "Gdzie jest listonosz?",
+  "file": "B-ludzie-listonosz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-fryzjer-b1": {
+  "text": "Mam fryzjera.",
+  "file": "B-ludzie-fryzjer-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-fryzjer-b2": {
+  "text": "Znam fryzjera.",
+  "file": "B-ludzie-fryzjer-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-fryzjer-m1": {
+  "text": "To jest fryzjer.",
+  "file": "B-ludzie-fryzjer-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-fryzjer-m2": {
+  "text": "Gdzie jest fryzjer?",
+  "file": "B-ludzie-fryzjer-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-pies-b1": {
+  "text": "Mam psa.",
+  "file": "B-ludzie-pies-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-pies-b2": {
+  "text": "Kocham psa.",
+  "file": "B-ludzie-pies-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-pies-b3": {
+  "text": "Widzę psa.",
+  "file": "B-ludzie-pies-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-pies-m1": {
+  "text": "To jest pies.",
+  "file": "B-ludzie-pies-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-pies-m2": {
+  "text": "Gdzie jest pies?",
+  "file": "B-ludzie-pies-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kot-b1": {
+  "text": "Mam kota.",
+  "file": "B-ludzie-kot-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kot-b2": {
+  "text": "Kocham kota.",
+  "file": "B-ludzie-kot-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kot-b3": {
+  "text": "Widzę kota.",
+  "file": "B-ludzie-kot-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kot-m1": {
+  "text": "To jest kot.",
+  "file": "B-ludzie-kot-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kot-m2": {
+  "text": "Gdzie jest kot?",
+  "file": "B-ludzie-kot-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kon-b1": {
+  "text": "Mam konia.",
+  "file": "B-ludzie-kon-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kon-b2": {
+  "text": "Kocham konia.",
+  "file": "B-ludzie-kon-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kon-b3": {
+  "text": "Widzę konia.",
+  "file": "B-ludzie-kon-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kon-m1": {
+  "text": "To jest koń.",
+  "file": "B-ludzie-kon-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kon-m2": {
+  "text": "Gdzie jest koń?",
+  "file": "B-ludzie-kon-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-smok-b1": {
+  "text": "Widzę smoka.",
+  "file": "B-ludzie-smok-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-smok-b2": {
+  "text": "Znam smoka.",
+  "file": "B-ludzie-smok-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-smok-m1": {
+  "text": "To jest smok.",
+  "file": "B-ludzie-smok-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-smok-m2": {
+  "text": "Gdzie jest smok?",
+  "file": "B-ludzie-smok-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krol-b1": {
+  "text": "Widzę króla.",
+  "file": "B-ludzie-krol-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krol-b2": {
+  "text": "Znam króla.",
+  "file": "B-ludzie-krol-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krol-m1": {
+  "text": "To jest król.",
+  "file": "B-ludzie-krol-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krol-m2": {
+  "text": "Gdzie jest król?",
+  "file": "B-ludzie-krol-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tata-b1": {
+  "text": "Mam tatę.",
+  "file": "B-ludzie-tata-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tata-b2": {
+  "text": "Kocham tatę.",
+  "file": "B-ludzie-tata-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tata-b3": {
+  "text": "Widzę tatę.",
+  "file": "B-ludzie-tata-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tata-m1": {
+  "text": "To jest tata.",
+  "file": "B-ludzie-tata-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tata-m2": {
+  "text": "Gdzie jest tata?",
+  "file": "B-ludzie-tata-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-turysta-b1": {
+  "text": "Widzę turystę.",
+  "file": "B-ludzie-turysta-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-ludzie-turysta-b2": {
+  "text": "Znam turystę.",
+  "file": "B-ludzie-turysta-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-turysta-m1": {
+  "text": "To jest turysta.",
+  "file": "B-ludzie-turysta-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-turysta-m2": {
+  "text": "Gdzie jest turysta?",
+  "file": "B-ludzie-turysta-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-mama-b1": {
+  "text": "Mam mamę.",
+  "file": "B-ludzie-mama-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-mama-b2": {
+  "text": "Kocham mamę.",
+  "file": "B-ludzie-mama-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-mama-b3": {
+  "text": "Widzę mamę.",
+  "file": "B-ludzie-mama-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-mama-m1": {
+  "text": "To jest mama.",
+  "file": "B-ludzie-mama-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-mama-m2": {
+  "text": "Gdzie jest mama?",
+  "file": "B-ludzie-mama-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-corka-b1": {
+  "text": "Mam córkę.",
+  "file": "B-ludzie-corka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-corka-b2": {
+  "text": "Kocham córkę.",
+  "file": "B-ludzie-corka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-corka-b3": {
+  "text": "Widzę córkę.",
+  "file": "B-ludzie-corka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-corka-m1": {
+  "text": "To jest córka.",
+  "file": "B-ludzie-corka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-corka-m2": {
+  "text": "Gdzie jest córka?",
+  "file": "B-ludzie-corka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostra-b1": {
+  "text": "Mam siostrę.",
+  "file": "B-ludzie-siostra-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostra-b2": {
+  "text": "Kocham siostrę.",
+  "file": "B-ludzie-siostra-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostra-b3": {
+  "text": "Widzę siostrę.",
+  "file": "B-ludzie-siostra-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostra-m1": {
+  "text": "To jest siostra.",
+  "file": "B-ludzie-siostra-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostra-m2": {
+  "text": "Gdzie jest siostra?",
+  "file": "B-ludzie-siostra-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-babcia-b1": {
+  "text": "Mam babcię.",
+  "file": "B-ludzie-babcia-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-babcia-b2": {
+  "text": "Kocham babcię.",
+  "file": "B-ludzie-babcia-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-babcia-b3": {
+  "text": "Widzę babcię.",
+  "file": "B-ludzie-babcia-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-babcia-m1": {
+  "text": "To jest babcia.",
+  "file": "B-ludzie-babcia-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-babcia-m2": {
+  "text": "Gdzie jest babcia?",
+  "file": "B-ludzie-babcia-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ciocia-b1": {
+  "text": "Mam ciocię.",
+  "file": "B-ludzie-ciocia-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ciocia-b2": {
+  "text": "Kocham ciocię.",
+  "file": "B-ludzie-ciocia-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ciocia-b3": {
+  "text": "Widzę ciocię.",
+  "file": "B-ludzie-ciocia-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ciocia-m1": {
+  "text": "To jest ciocia.",
+  "file": "B-ludzie-ciocia-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-ciocia-m2": {
+  "text": "Gdzie jest ciocia?",
+  "file": "B-ludzie-ciocia-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-zona-b1": {
+  "text": "Mam żonę.",
+  "file": "B-ludzie-zona-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-zona-b2": {
+  "text": "Kocham żonę.",
+  "file": "B-ludzie-zona-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-zona-b3": {
+  "text": "Widzę żonę.",
+  "file": "B-ludzie-zona-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-zona-m1": {
+  "text": "To jest żona.",
+  "file": "B-ludzie-zona-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-zona-m2": {
+  "text": "Gdzie jest żona?",
+  "file": "B-ludzie-zona-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziewczyna-b1": {
+  "text": "Mam dziewczynę.",
+  "file": "B-ludzie-dziewczyna-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziewczyna-b2": {
+  "text": "Kocham dziewczynę.",
+  "file": "B-ludzie-dziewczyna-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziewczyna-b3": {
+  "text": "Widzę dziewczynę.",
+  "file": "B-ludzie-dziewczyna-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziewczyna-m1": {
+  "text": "To jest dziewczyna.",
+  "file": "B-ludzie-dziewczyna-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziewczyna-m2": {
+  "text": "Gdzie jest dziewczyna?",
+  "file": "B-ludzie-dziewczyna-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzynka-b1": {
+  "text": "Mam kuzynkę.",
+  "file": "B-ludzie-kuzynka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzynka-b2": {
+  "text": "Kocham kuzynkę.",
+  "file": "B-ludzie-kuzynka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzynka-b3": {
+  "text": "Widzę kuzynkę.",
+  "file": "B-ludzie-kuzynka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzynka-m1": {
+  "text": "To jest kuzynka.",
+  "file": "B-ludzie-kuzynka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kuzynka-m2": {
+  "text": "Gdzie jest kuzynka?",
+  "file": "B-ludzie-kuzynka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostrzenica-b1": {
+  "text": "Mam siostrzenicę.",
+  "file": "B-ludzie-siostrzenica-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-ludzie-siostrzenica-b2": {
+  "text": "Kocham siostrzenicę.",
+  "file": "B-ludzie-siostrzenica-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostrzenica-b3": {
+  "text": "Widzę siostrzenicę.",
+  "file": "B-ludzie-siostrzenica-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "B-ludzie-siostrzenica-m1": {
+  "text": "To jest siostrzenica.",
+  "file": "B-ludzie-siostrzenica-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-siostrzenica-m2": {
+  "text": "Gdzie jest siostrzenica?",
+  "file": "B-ludzie-siostrzenica-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przyjaciolka-b1": {
+  "text": "Mam przyjaciółkę.",
+  "file": "B-ludzie-przyjaciolka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przyjaciolka-b2": {
+  "text": "Kocham przyjaciółkę.",
+  "file": "B-ludzie-przyjaciolka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przyjaciolka-b3": {
+  "text": "Widzę przyjaciółkę.",
+  "file": "B-ludzie-przyjaciolka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przyjaciolka-m1": {
+  "text": "To jest przyjaciółka.",
+  "file": "B-ludzie-przyjaciolka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-przyjaciolka-m2": {
+  "text": "Gdzie jest przyjaciółka?",
+  "file": "B-ludzie-przyjaciolka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kolezanka-b1": {
+  "text": "Mam koleżankę.",
+  "file": "B-ludzie-kolezanka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kolezanka-b2": {
+  "text": "Kocham koleżankę.",
+  "file": "B-ludzie-kolezanka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kolezanka-b3": {
+  "text": "Widzę koleżankę.",
+  "file": "B-ludzie-kolezanka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kolezanka-m1": {
+  "text": "To jest koleżanka.",
+  "file": "B-ludzie-kolezanka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-kolezanka-m2": {
+  "text": "Gdzie jest koleżanka?",
+  "file": "B-ludzie-kolezanka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-matka-b1": {
+  "text": "Mam matkę.",
+  "file": "B-ludzie-matka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-matka-b2": {
+  "text": "Kocham matkę.",
+  "file": "B-ludzie-matka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-matka-b3": {
+  "text": "Widzę matkę.",
+  "file": "B-ludzie-matka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-matka-m1": {
+  "text": "To jest matka.",
+  "file": "B-ludzie-matka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-matka-m2": {
+  "text": "Gdzie jest matka?",
+  "file": "B-ludzie-matka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzina-b1": {
+  "text": "Mam rodzinę.",
+  "file": "B-ludzie-rodzina-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzina-b2": {
+  "text": "Kocham rodzinę.",
+  "file": "B-ludzie-rodzina-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzina-b3": {
+  "text": "Widzę rodzinę.",
+  "file": "B-ludzie-rodzina-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzina-m1": {
+  "text": "To jest rodzina.",
+  "file": "B-ludzie-rodzina-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzina-m2": {
+  "text": "Gdzie jest rodzina?",
+  "file": "B-ludzie-rodzina-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-szwagierka-b1": {
+  "text": "Mam szwagierkę.",
+  "file": "B-ludzie-szwagierka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-szwagierka-b2": {
+  "text": "Kocham szwagierkę.",
+  "file": "B-ludzie-szwagierka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-szwagierka-b3": {
+  "text": "Widzę szwagierkę.",
+  "file": "B-ludzie-szwagierka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-szwagierka-m1": {
+  "text": "To jest szwagierka.",
+  "file": "B-ludzie-szwagierka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-szwagierka-m2": {
+  "text": "Gdzie jest szwagierka?",
+  "file": "B-ludzie-szwagierka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krolewna-b1": {
+  "text": "Widzę królewnę.",
+  "file": "B-ludzie-krolewna-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krolewna-b2": {
+  "text": "Znam królewnę.",
+  "file": "B-ludzie-krolewna-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krolewna-m1": {
+  "text": "To jest królewna.",
+  "file": "B-ludzie-krolewna-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-krolewna-m2": {
+  "text": "Gdzie jest królewna?",
+  "file": "B-ludzie-krolewna-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratowa-b1": {
+  "text": "Mam bratową.",
+  "file": "B-ludzie-bratowa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratowa-b2": {
+  "text": "Kocham bratową.",
+  "file": "B-ludzie-bratowa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratowa-b3": {
+  "text": "Widzę bratową.",
+  "file": "B-ludzie-bratowa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratowa-m1": {
+  "text": "To jest bratowa.",
+  "file": "B-ludzie-bratowa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-bratowa-m2": {
+  "text": "Gdzie jest bratowa?",
+  "file": "B-ludzie-bratowa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesciowa-b1": {
+  "text": "Mam teściową.",
+  "file": "B-ludzie-tesciowa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesciowa-b2": {
+  "text": "Kocham teściową.",
+  "file": "B-ludzie-tesciowa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesciowa-b3": {
+  "text": "Widzę teściową.",
+  "file": "B-ludzie-tesciowa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesciowa-m1": {
+  "text": "To jest teściowa.",
+  "file": "B-ludzie-tesciowa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-tesciowa-m2": {
+  "text": "Gdzie jest teściowa?",
+  "file": "B-ludzie-tesciowa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-synowa-b1": {
+  "text": "Mam synową.",
+  "file": "B-ludzie-synowa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-synowa-b2": {
+  "text": "Kocham synową.",
+  "file": "B-ludzie-synowa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-synowa-b3": {
+  "text": "Widzę synową.",
+  "file": "B-ludzie-synowa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-synowa-m1": {
+  "text": "To jest synowa.",
+  "file": "B-ludzie-synowa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-synowa-m2": {
+  "text": "Gdzie jest synowa?",
+  "file": "B-ludzie-synowa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-narzeczona-b1": {
+  "text": "Mam narzeczoną.",
+  "file": "B-ludzie-narzeczona-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-narzeczona-b2": {
+  "text": "Kocham narzeczoną.",
+  "file": "B-ludzie-narzeczona-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-narzeczona-b3": {
+  "text": "Widzę narzeczoną.",
+  "file": "B-ludzie-narzeczona-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-narzeczona-m1": {
+  "text": "To jest narzeczona.",
+  "file": "B-ludzie-narzeczona-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-narzeczona-m2": {
+  "text": "Gdzie jest narzeczona?",
+  "file": "B-ludzie-narzeczona-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzenstwo-b1": {
+  "text": "Mam rodzeństwo.",
+  "file": "B-ludzie-rodzenstwo-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzenstwo-b2": {
+  "text": "Kocham rodzeństwo.",
+  "file": "B-ludzie-rodzenstwo-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzenstwo-b3": {
+  "text": "Widzę rodzeństwo.",
+  "file": "B-ludzie-rodzenstwo-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzenstwo-m1": {
+  "text": "To jest rodzeństwo.",
+  "file": "B-ludzie-rodzenstwo-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzenstwo-m2": {
+  "text": "Gdzie jest rodzeństwo?",
+  "file": "B-ludzie-rodzenstwo-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dzieci-b1": {
+  "text": "Mam dzieci.",
+  "file": "B-ludzie-dzieci-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dzieci-b2": {
+  "text": "Kocham dzieci.",
+  "file": "B-ludzie-dzieci-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dzieci-b3": {
+  "text": "Widzę dzieci.",
+  "file": "B-ludzie-dzieci-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dzieci-m1": {
+  "text": "To są dzieci.",
+  "file": "B-ludzie-dzieci-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dzieci-m2": {
+  "text": "Gdzie są dzieci?",
+  "file": "B-ludzie-dzieci-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzice-b1": {
+  "text": "Mam rodziców.",
+  "file": "B-ludzie-rodzice-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzice-b2": {
+  "text": "Kocham rodziców.",
+  "file": "B-ludzie-rodzice-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzice-b3": {
+  "text": "Widzę rodziców.",
+  "file": "B-ludzie-rodzice-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzice-m1": {
+  "text": "To są rodzice.",
+  "file": "B-ludzie-rodzice-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-rodzice-m2": {
+  "text": "Gdzie są rodzice?",
+  "file": "B-ludzie-rodzice-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadkowie-b1": {
+  "text": "Mam dziadków.",
+  "file": "B-ludzie-dziadkowie-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadkowie-b2": {
+  "text": "Kocham dziadków.",
+  "file": "B-ludzie-dziadkowie-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadkowie-b3": {
+  "text": "Widzę dziadków.",
+  "file": "B-ludzie-dziadkowie-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadkowie-m1": {
+  "text": "To są dziadkowie.",
+  "file": "B-ludzie-dziadkowie-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ludzie-dziadkowie-m2": {
+  "text": "Gdzie są dziadkowie?",
+  "file": "B-ludzie-dziadkowie-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-bluzka-b1": {
+  "text": "Kupuję bluzkę.",
+  "file": "B-ubr-bluzka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-bluzka-b2": {
+  "text": "Mam bluzkę.",
+  "file": "B-ubr-bluzka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-bluzka-b3": {
+  "text": "Biorę bluzkę.",
+  "file": "B-ubr-bluzka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "B-ubr-bluzka-m1": {
+  "text": "To jest bluzka.",
+  "file": "B-ubr-bluzka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-bluzka-m2": {
+  "text": "Gdzie jest bluzka?",
+  "file": "B-ubr-bluzka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-czapka-b1": {
+  "text": "Kupuję czapkę.",
+  "file": "B-ubr-czapka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-czapka-b2": {
+  "text": "Mam czapkę.",
+  "file": "B-ubr-czapka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-czapka-b3": {
+  "text": "Biorę czapkę.",
+  "file": "B-ubr-czapka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-czapka-m1": {
+  "text": "To jest czapka.",
+  "file": "B-ubr-czapka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-czapka-m2": {
+  "text": "Gdzie jest czapka?",
+  "file": "B-ubr-czapka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-chustka-b1": {
+  "text": "Kupuję chustkę.",
+  "file": "B-ubr-chustka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-chustka-b2": {
+  "text": "Mam chustkę.",
+  "file": "B-ubr-chustka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-chustka-b3": {
+  "text": "Biorę chustkę.",
+  "file": "B-ubr-chustka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-chustka-m1": {
+  "text": "To jest chustka.",
+  "file": "B-ubr-chustka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-chustka-m2": {
+  "text": "Gdzie jest chustka?",
+  "file": "B-ubr-chustka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnica-b1": {
+  "text": "Kupuję spódnicę.",
+  "file": "B-ubr-spodnica-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnica-b2": {
+  "text": "Mam spódnicę.",
+  "file": "B-ubr-spodnica-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnica-b3": {
+  "text": "Biorę spódnicę.",
+  "file": "B-ubr-spodnica-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnica-m1": {
+  "text": "To jest spódnica.",
+  "file": "B-ubr-spodnica-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnica-m2": {
+  "text": "Gdzie jest spódnica?",
+  "file": "B-ubr-spodnica-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sukienka-b1": {
+  "text": "Kupuję sukienkę.",
+  "file": "B-ubr-sukienka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sukienka-b2": {
+  "text": "Mam sukienkę.",
+  "file": "B-ubr-sukienka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sukienka-b3": {
+  "text": "Biorę sukienkę.",
+  "file": "B-ubr-sukienka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sukienka-m1": {
+  "text": "To jest sukienka.",
+  "file": "B-ubr-sukienka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sukienka-m2": {
+  "text": "Gdzie jest sukienka?",
+  "file": "B-ubr-sukienka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kamizelka-b1": {
+  "text": "Kupuję kamizelkę.",
+  "file": "B-ubr-kamizelka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kamizelka-b2": {
+  "text": "Mam kamizelkę.",
+  "file": "B-ubr-kamizelka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kamizelka-b3": {
+  "text": "Biorę kamizelkę.",
+  "file": "B-ubr-kamizelka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kamizelka-m1": {
+  "text": "To jest kamizelka.",
+  "file": "B-ubr-kamizelka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kamizelka-m2": {
+  "text": "Gdzie jest kamizelka?",
+  "file": "B-ubr-kamizelka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-koszula-b1": {
+  "text": "Kupuję koszulę.",
+  "file": "B-ubr-koszula-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-koszula-b2": {
+  "text": "Mam koszulę.",
+  "file": "B-ubr-koszula-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-koszula-b3": {
+  "text": "Biorę koszulę.",
+  "file": "B-ubr-koszula-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-koszula-m1": {
+  "text": "To jest koszula.",
+  "file": "B-ubr-koszula-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-koszula-m2": {
+  "text": "Gdzie jest koszula?",
+  "file": "B-ubr-koszula-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kurtka-b1": {
+  "text": "Kupuję kurtkę.",
+  "file": "B-ubr-kurtka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kurtka-b2": {
+  "text": "Mam kurtkę.",
+  "file": "B-ubr-kurtka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kurtka-b3": {
+  "text": "Biorę kurtkę.",
+  "file": "B-ubr-kurtka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kurtka-m1": {
+  "text": "To jest kurtka.",
+  "file": "B-ubr-kurtka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kurtka-m2": {
+  "text": "Gdzie jest kurtka?",
+  "file": "B-ubr-kurtka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-marynarka-b1": {
+  "text": "Kupuję marynarkę.",
+  "file": "B-ubr-marynarka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-marynarka-b2": {
+  "text": "Mam marynarkę.",
+  "file": "B-ubr-marynarka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-marynarka-b3": {
+  "text": "Biorę marynarkę.",
+  "file": "B-ubr-marynarka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-marynarka-m1": {
+  "text": "To jest marynarka.",
+  "file": "B-ubr-marynarka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-marynarka-m2": {
+  "text": "Gdzie jest marynarka?",
+  "file": "B-ubr-marynarka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szalik-b1": {
+  "text": "Kupuję szalik.",
+  "file": "B-ubr-szalik-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szalik-b2": {
+  "text": "Mam szalik.",
+  "file": "B-ubr-szalik-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szalik-b3": {
+  "text": "Biorę szalik.",
+  "file": "B-ubr-szalik-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szalik-m1": {
+  "text": "To jest szalik.",
+  "file": "B-ubr-szalik-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szalik-m2": {
+  "text": "Gdzie jest szalik?",
+  "file": "B-ubr-szalik-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sweter-b1": {
+  "text": "Kupuję sweter.",
+  "file": "B-ubr-sweter-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 2
+ },
+ "B-ubr-sweter-b2": {
+  "text": "Mam sweter.",
+  "file": "B-ubr-sweter-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sweter-b3": {
+  "text": "Biorę sweter.",
+  "file": "B-ubr-sweter-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-ubr-sweter-m1": {
+  "text": "To jest sweter.",
+  "file": "B-ubr-sweter-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sweter-m2": {
+  "text": "Gdzie jest sweter?",
+  "file": "B-ubr-sweter-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-zakiet-b1": {
+  "text": "Kupuję żakiet.",
+  "file": "B-ubr-zakiet-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-zakiet-b2": {
+  "text": "Mam żakiet.",
+  "file": "B-ubr-zakiet-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-zakiet-b3": {
+  "text": "Biorę żakiet.",
+  "file": "B-ubr-zakiet-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-zakiet-m1": {
+  "text": "To jest żakiet.",
+  "file": "B-ubr-zakiet-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-zakiet-m2": {
+  "text": "Gdzie jest żakiet?",
+  "file": "B-ubr-zakiet-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-dres-b1": {
+  "text": "Kupuję dres.",
+  "file": "B-ubr-dres-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-dres-b2": {
+  "text": "Mam dres.",
+  "file": "B-ubr-dres-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-dres-b3": {
+  "text": "Biorę dres.",
+  "file": "B-ubr-dres-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-dres-m1": {
+  "text": "To jest dres.",
+  "file": "B-ubr-dres-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-dres-m2": {
+  "text": "Gdzie jest dres?",
+  "file": "B-ubr-dres-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-garnitur-b1": {
+  "text": "Kupuję garnitur.",
+  "file": "B-ubr-garnitur-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-garnitur-b2": {
+  "text": "Mam garnitur.",
+  "file": "B-ubr-garnitur-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-garnitur-b3": {
+  "text": "Biorę garnitur.",
+  "file": "B-ubr-garnitur-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-garnitur-m1": {
+  "text": "To jest garnitur.",
+  "file": "B-ubr-garnitur-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-garnitur-m2": {
+  "text": "Gdzie jest garnitur?",
+  "file": "B-ubr-garnitur-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kapelusz-b1": {
+  "text": "Kupuję kapelusz.",
+  "file": "B-ubr-kapelusz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kapelusz-b2": {
+  "text": "Mam kapelusz.",
+  "file": "B-ubr-kapelusz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kapelusz-b3": {
+  "text": "Biorę kapelusz.",
+  "file": "B-ubr-kapelusz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kapelusz-m1": {
+  "text": "To jest kapelusz.",
+  "file": "B-ubr-kapelusz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kapelusz-m2": {
+  "text": "Gdzie jest kapelusz?",
+  "file": "B-ubr-kapelusz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kostium-b1": {
+  "text": "Kupuję kostium.",
+  "file": "B-ubr-kostium-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kostium-b2": {
+  "text": "Mam kostium.",
+  "file": "B-ubr-kostium-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kostium-b3": {
+  "text": "Biorę kostium.",
+  "file": "B-ubr-kostium-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kostium-m1": {
+  "text": "To jest kostium.",
+  "file": "B-ubr-kostium-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-kostium-m2": {
+  "text": "Gdzie jest kostium?",
+  "file": "B-ubr-kostium-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-krawat-b1": {
+  "text": "Kupuję krawat.",
+  "file": "B-ubr-krawat-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-krawat-b2": {
+  "text": "Mam krawat.",
+  "file": "B-ubr-krawat-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-krawat-b3": {
+  "text": "Biorę krawat.",
+  "file": "B-ubr-krawat-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-krawat-m1": {
+  "text": "To jest krawat.",
+  "file": "B-ubr-krawat-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-krawat-m2": {
+  "text": "Gdzie jest krawat?",
+  "file": "B-ubr-krawat-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-plaszcz-b1": {
+  "text": "Kupuję płaszcz.",
+  "file": "B-ubr-plaszcz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-plaszcz-b2": {
+  "text": "Mam płaszcz.",
+  "file": "B-ubr-plaszcz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-plaszcz-b3": {
+  "text": "Biorę płaszcz.",
+  "file": "B-ubr-plaszcz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-plaszcz-m1": {
+  "text": "To jest płaszcz.",
+  "file": "B-ubr-plaszcz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-plaszcz-m2": {
+  "text": "Gdzie jest płaszcz?",
+  "file": "B-ubr-plaszcz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-podkoszulek-b1": {
+  "text": "Kupuję podkoszulek.",
+  "file": "B-ubr-podkoszulek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-podkoszulek-b2": {
+  "text": "Mam podkoszulek.",
+  "file": "B-ubr-podkoszulek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-podkoszulek-b3": {
+  "text": "Biorę podkoszulek.",
+  "file": "B-ubr-podkoszulek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-podkoszulek-m1": {
+  "text": "To jest podkoszulek.",
+  "file": "B-ubr-podkoszulek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-podkoszulek-m2": {
+  "text": "Gdzie jest podkoszulek?",
+  "file": "B-ubr-podkoszulek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-pasek-b1": {
+  "text": "Kupuję pasek.",
+  "file": "B-ubr-pasek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-pasek-b2": {
+  "text": "Mam pasek.",
+  "file": "B-ubr-pasek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-pasek-b3": {
+  "text": "Biorę pasek.",
+  "file": "B-ubr-pasek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-pasek-m1": {
+  "text": "To jest pasek.",
+  "file": "B-ubr-pasek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-pasek-m2": {
+  "text": "Gdzie jest pasek?",
+  "file": "B-ubr-pasek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-ubranie-b1": {
+  "text": "Kupuję ubranie.",
+  "file": "B-ubr-ubranie-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-ubranie-b2": {
+  "text": "Mam ubranie.",
+  "file": "B-ubr-ubranie-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-ubranie-b3": {
+  "text": "Biorę ubranie.",
+  "file": "B-ubr-ubranie-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-ubranie-m1": {
+  "text": "To jest ubranie.",
+  "file": "B-ubr-ubranie-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-ubranie-m2": {
+  "text": "Gdzie jest ubranie?",
+  "file": "B-ubr-ubranie-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnie-b1": {
+  "text": "Kupuję spodnie.",
+  "file": "B-ubr-spodnie-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnie-b2": {
+  "text": "Mam spodnie.",
+  "file": "B-ubr-spodnie-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnie-b3": {
+  "text": "Biorę spodnie.",
+  "file": "B-ubr-spodnie-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnie-m1": {
+  "text": "To są spodnie.",
+  "file": "B-ubr-spodnie-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-spodnie-m2": {
+  "text": "Gdzie są spodnie?",
+  "file": "B-ubr-spodnie-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szorty-b1": {
+  "text": "Kupuję szorty.",
+  "file": "B-ubr-szorty-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szorty-b2": {
+  "text": "Mam szorty.",
+  "file": "B-ubr-szorty-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szorty-b3": {
+  "text": "Biorę szorty.",
+  "file": "B-ubr-szorty-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szorty-m1": {
+  "text": "To są szorty.",
+  "file": "B-ubr-szorty-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-szorty-m2": {
+  "text": "Gdzie są szorty?",
+  "file": "B-ubr-szorty-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rajstopy-b1": {
+  "text": "Kupuję rajstopy.",
+  "file": "B-ubr-rajstopy-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rajstopy-b2": {
+  "text": "Mam rajstopy.",
+  "file": "B-ubr-rajstopy-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rajstopy-b3": {
+  "text": "Biorę rajstopy.",
+  "file": "B-ubr-rajstopy-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rajstopy-m1": {
+  "text": "To są rajstopy.",
+  "file": "B-ubr-rajstopy-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rajstopy-m2": {
+  "text": "Gdzie są rajstopy?",
+  "file": "B-ubr-rajstopy-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-buty-b1": {
+  "text": "Kupuję buty.",
+  "file": "B-ubr-buty-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-buty-b2": {
+  "text": "Mam buty.",
+  "file": "B-ubr-buty-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-buty-b3": {
+  "text": "Biorę buty.",
+  "file": "B-ubr-buty-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-buty-m1": {
+  "text": "To są buty.",
+  "file": "B-ubr-buty-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-buty-m2": {
+  "text": "Gdzie są buty?",
+  "file": "B-ubr-buty-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-skarpety-b1": {
+  "text": "Kupuję skarpety.",
+  "file": "B-ubr-skarpety-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-skarpety-b2": {
+  "text": "Mam skarpety.",
+  "file": "B-ubr-skarpety-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-skarpety-b3": {
+  "text": "Biorę skarpety.",
+  "file": "B-ubr-skarpety-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-skarpety-m1": {
+  "text": "To są skarpety.",
+  "file": "B-ubr-skarpety-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-skarpety-m2": {
+  "text": "Gdzie są skarpety?",
+  "file": "B-ubr-skarpety-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rekawiczki-b1": {
+  "text": "Kupuję rękawiczki.",
+  "file": "B-ubr-rekawiczki-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rekawiczki-b2": {
+  "text": "Mam rękawiczki.",
+  "file": "B-ubr-rekawiczki-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rekawiczki-b3": {
+  "text": "Biorę rękawiczki.",
+  "file": "B-ubr-rekawiczki-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rekawiczki-m1": {
+  "text": "To są rękawiczki.",
+  "file": "B-ubr-rekawiczki-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-rekawiczki-m2": {
+  "text": "Gdzie są rękawiczki?",
+  "file": "B-ubr-rekawiczki-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-adidasy-b1": {
+  "text": "Kupuję adidasy.",
+  "file": "B-ubr-adidasy-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-adidasy-b2": {
+  "text": "Mam adidasy.",
+  "file": "B-ubr-adidasy-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-adidasy-b3": {
+  "text": "Biorę adidasy.",
+  "file": "B-ubr-adidasy-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-adidasy-m1": {
+  "text": "To są adidasy.",
+  "file": "B-ubr-adidasy-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-adidasy-m2": {
+  "text": "Gdzie są adidasy?",
+  "file": "B-ubr-adidasy-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sandaly-b1": {
+  "text": "Kupuję sandały.",
+  "file": "B-ubr-sandaly-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sandaly-b2": {
+  "text": "Mam sandały.",
+  "file": "B-ubr-sandaly-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sandaly-b3": {
+  "text": "Biorę sandały.",
+  "file": "B-ubr-sandaly-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sandaly-m1": {
+  "text": "To są sandały.",
+  "file": "B-ubr-sandaly-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-ubr-sandaly-m2": {
+  "text": "Gdzie są sandały?",
+  "file": "B-ubr-sandaly-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lampa-b1": {
+  "text": "Kupuję lampę.",
+  "file": "B-dom-lampa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lampa-b2": {
+  "text": "Mam lampę.",
+  "file": "B-dom-lampa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lampa-b3": {
+  "text": "Widzę lampę.",
+  "file": "B-dom-lampa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lampa-m1": {
+  "text": "To jest lampa.",
+  "file": "B-dom-lampa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lampa-m2": {
+  "text": "Gdzie jest lampa?",
+  "file": "B-dom-lampa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lampa-m3": {
+  "text": "Tu jest lampa.",
+  "file": "B-dom-lampa-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lodowka-b1": {
+  "text": "Kupuję lodówkę.",
+  "file": "B-dom-lodowka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lodowka-b2": {
+  "text": "Mam lodówkę.",
+  "file": "B-dom-lodowka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lodowka-b3": {
+  "text": "Widzę lodówkę.",
+  "file": "B-dom-lodowka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lodowka-m1": {
+  "text": "To jest lodówka.",
+  "file": "B-dom-lodowka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lodowka-m2": {
+  "text": "Gdzie jest lodówka?",
+  "file": "B-dom-lodowka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lodowka-m3": {
+  "text": "Tu jest lodówka.",
+  "file": "B-dom-lodowka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-sofa-b1": {
+  "text": "Kupuję sofę.",
+  "file": "B-dom-sofa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-sofa-b2": {
+  "text": "Mam sofę.",
+  "file": "B-dom-sofa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-sofa-b3": {
+  "text": "Widzę sofę.",
+  "file": "B-dom-sofa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-sofa-m1": {
+  "text": "To jest sofa.",
+  "file": "B-dom-sofa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-sofa-m2": {
+  "text": "Gdzie jest sofa?",
+  "file": "B-dom-sofa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-sofa-m3": {
+  "text": "Tu jest sofa.",
+  "file": "B-dom-sofa-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafa-b1": {
+  "text": "Kupuję szafę.",
+  "file": "B-dom-szafa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafa-b2": {
+  "text": "Mam szafę.",
+  "file": "B-dom-szafa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafa-b3": {
+  "text": "Widzę szafę.",
+  "file": "B-dom-szafa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafa-m1": {
+  "text": "To jest szafa.",
+  "file": "B-dom-szafa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafa-m2": {
+  "text": "Gdzie jest szafa?",
+  "file": "B-dom-szafa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafa-m3": {
+  "text": "Tu jest szafa.",
+  "file": "B-dom-szafa-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafka-b1": {
+  "text": "Kupuję szafkę.",
+  "file": "B-dom-szafka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafka-b2": {
+  "text": "Mam szafkę.",
+  "file": "B-dom-szafka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafka-b3": {
+  "text": "Widzę szafkę.",
+  "file": "B-dom-szafka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafka-m1": {
+  "text": "To jest szafka.",
+  "file": "B-dom-szafka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafka-m2": {
+  "text": "Gdzie jest szafka?",
+  "file": "B-dom-szafka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szafka-m3": {
+  "text": "Tu jest szafka.",
+  "file": "B-dom-szafka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-zmywarka-b1": {
+  "text": "Kupuję zmywarkę.",
+  "file": "B-dom-zmywarka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-zmywarka-b2": {
+  "text": "Mam zmywarkę.",
+  "file": "B-dom-zmywarka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-zmywarka-b3": {
+  "text": "Widzę zmywarkę.",
+  "file": "B-dom-zmywarka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-zmywarka-m1": {
+  "text": "To jest zmywarka.",
+  "file": "B-dom-zmywarka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-zmywarka-m2": {
+  "text": "Gdzie jest zmywarka?",
+  "file": "B-dom-zmywarka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-zmywarka-m3": {
+  "text": "Tu jest zmywarka.",
+  "file": "B-dom-zmywarka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-komoda-b1": {
+  "text": "Kupuję komodę.",
+  "file": "B-dom-komoda-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-komoda-b2": {
+  "text": "Mam komodę.",
+  "file": "B-dom-komoda-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-komoda-b3": {
+  "text": "Widzę komodę.",
+  "file": "B-dom-komoda-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-komoda-m1": {
+  "text": "To jest komoda.",
+  "file": "B-dom-komoda-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-komoda-m2": {
+  "text": "Gdzie jest komoda?",
+  "file": "B-dom-komoda-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-komoda-m3": {
+  "text": "Tu jest komoda.",
+  "file": "B-dom-komoda-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kuchenka-b1": {
+  "text": "Kupuję kuchenkę.",
+  "file": "B-dom-kuchenka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kuchenka-b2": {
+  "text": "Mam kuchenkę.",
+  "file": "B-dom-kuchenka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kuchenka-b3": {
+  "text": "Widzę kuchenkę.",
+  "file": "B-dom-kuchenka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kuchenka-m1": {
+  "text": "To jest kuchenka.",
+  "file": "B-dom-kuchenka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kuchenka-m2": {
+  "text": "Gdzie jest kuchenka?",
+  "file": "B-dom-kuchenka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kuchenka-m3": {
+  "text": "Tu jest kuchenka.",
+  "file": "B-dom-kuchenka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-poduszka-b1": {
+  "text": "Kupuję poduszkę.",
+  "file": "B-dom-poduszka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-poduszka-b2": {
+  "text": "Mam poduszkę.",
+  "file": "B-dom-poduszka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-poduszka-b3": {
+  "text": "Widzę poduszkę.",
+  "file": "B-dom-poduszka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-poduszka-m1": {
+  "text": "To jest poduszka.",
+  "file": "B-dom-poduszka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-poduszka-m2": {
+  "text": "Gdzie jest poduszka?",
+  "file": "B-dom-poduszka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-poduszka-m3": {
+  "text": "Tu jest poduszka.",
+  "file": "B-dom-poduszka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-polka-b1": {
+  "text": "Kupuję półkę.",
+  "file": "B-dom-polka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-polka-b2": {
+  "text": "Mam półkę.",
+  "file": "B-dom-polka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-polka-b3": {
+  "text": "Widzę półkę.",
+  "file": "B-dom-polka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-polka-m1": {
+  "text": "To jest półka.",
+  "file": "B-dom-polka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-polka-m2": {
+  "text": "Gdzie jest półka?",
+  "file": "B-dom-polka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-polka-m3": {
+  "text": "Tu jest półka.",
+  "file": "B-dom-polka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-pralka-b1": {
+  "text": "Kupuję pralkę.",
+  "file": "B-dom-pralka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-pralka-b2": {
+  "text": "Mam pralkę.",
+  "file": "B-dom-pralka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-pralka-b3": {
+  "text": "Widzę pralkę.",
+  "file": "B-dom-pralka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-pralka-m1": {
+  "text": "To jest pralka.",
+  "file": "B-dom-pralka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-pralka-m2": {
+  "text": "Gdzie jest pralka?",
+  "file": "B-dom-pralka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-pralka-m3": {
+  "text": "Tu jest pralka.",
+  "file": "B-dom-pralka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzka-b1": {
+  "text": "Kupuję łyżkę.",
+  "file": "B-dom-lyzka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzka-b2": {
+  "text": "Mam łyżkę.",
+  "file": "B-dom-lyzka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzka-b3": {
+  "text": "Widzę łyżkę.",
+  "file": "B-dom-lyzka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzka-m1": {
+  "text": "To jest łyżka.",
+  "file": "B-dom-lyzka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzka-m2": {
+  "text": "Gdzie jest łyżka?",
+  "file": "B-dom-lyzka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzka-m3": {
+  "text": "Tu jest łyżka.",
+  "file": "B-dom-lyzka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzeczka-b1": {
+  "text": "Kupuję łyżeczkę.",
+  "file": "B-dom-lyzeczka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzeczka-b2": {
+  "text": "Mam łyżeczkę.",
+  "file": "B-dom-lyzeczka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzeczka-b3": {
+  "text": "Widzę łyżeczkę.",
+  "file": "B-dom-lyzeczka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzeczka-m1": {
+  "text": "To jest łyżeczka.",
+  "file": "B-dom-lyzeczka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzeczka-m2": {
+  "text": "Gdzie jest łyżeczka?",
+  "file": "B-dom-lyzeczka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lyzeczka-m3": {
+  "text": "Tu jest łyżeczka.",
+  "file": "B-dom-lyzeczka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szklanka-b1": {
+  "text": "Kupuję szklankę.",
+  "file": "B-dom-szklanka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szklanka-b2": {
+  "text": "Mam szklankę.",
+  "file": "B-dom-szklanka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szklanka-b3": {
+  "text": "Widzę szklankę.",
+  "file": "B-dom-szklanka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szklanka-m1": {
+  "text": "To jest szklanka.",
+  "file": "B-dom-szklanka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szklanka-m2": {
+  "text": "Gdzie jest szklanka?",
+  "file": "B-dom-szklanka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-szklanka-m3": {
+  "text": "Tu jest szklanka.",
+  "file": "B-dom-szklanka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-filizanka-b1": {
+  "text": "Kupuję filiżankę.",
+  "file": "B-dom-filizanka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-filizanka-b2": {
+  "text": "Mam filiżankę.",
+  "file": "B-dom-filizanka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-filizanka-b3": {
+  "text": "Widzę filiżankę.",
+  "file": "B-dom-filizanka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-filizanka-m1": {
+  "text": "To jest filiżanka.",
+  "file": "B-dom-filizanka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-filizanka-m2": {
+  "text": "Gdzie jest filiżanka?",
+  "file": "B-dom-filizanka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-filizanka-m3": {
+  "text": "Tu jest filiżanka.",
+  "file": "B-dom-filizanka-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-miska-b1": {
+  "text": "Kupuję miskę.",
+  "file": "B-dom-miska-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-miska-b2": {
+  "text": "Mam miskę.",
+  "file": "B-dom-miska-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-miska-b3": {
+  "text": "Widzę miskę.",
+  "file": "B-dom-miska-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-miska-m1": {
+  "text": "To jest miska.",
+  "file": "B-dom-miska-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-miska-m2": {
+  "text": "Gdzie jest miska?",
+  "file": "B-dom-miska-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-miska-m3": {
+  "text": "Tu jest miska.",
+  "file": "B-dom-miska-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-patelnia-b1": {
+  "text": "Kupuję patelnię.",
+  "file": "B-dom-patelnia-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-patelnia-b2": {
+  "text": "Mam patelnię.",
+  "file": "B-dom-patelnia-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-patelnia-b3": {
+  "text": "Widzę patelnię.",
+  "file": "B-dom-patelnia-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-patelnia-m1": {
+  "text": "To jest patelnia.",
+  "file": "B-dom-patelnia-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-patelnia-m2": {
+  "text": "Gdzie jest patelnia?",
+  "file": "B-dom-patelnia-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-patelnia-m3": {
+  "text": "Tu jest patelnia.",
+  "file": "B-dom-patelnia-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-dywan-b1": {
+  "text": "Kupuję dywan.",
+  "file": "B-dom-dywan-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-dywan-b2": {
+  "text": "Mam dywan.",
+  "file": "B-dom-dywan-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-dywan-b3": {
+  "text": "Widzę dywan.",
+  "file": "B-dom-dywan-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-dywan-m1": {
+  "text": "To jest dywan.",
+  "file": "B-dom-dywan-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-dywan-m2": {
+  "text": "Gdzie jest dywan?",
+  "file": "B-dom-dywan-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-dywan-m3": {
+  "text": "Tu jest dywan.",
+  "file": "B-dom-dywan-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-fotel-b1": {
+  "text": "Kupuję fotel.",
+  "file": "B-dom-fotel-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-fotel-b2": {
+  "text": "Mam fotel.",
+  "file": "B-dom-fotel-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-fotel-b3": {
+  "text": "Widzę fotel.",
+  "file": "B-dom-fotel-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-fotel-m1": {
+  "text": "To jest fotel.",
+  "file": "B-dom-fotel-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-fotel-m2": {
+  "text": "Gdzie jest fotel?",
+  "file": "B-dom-fotel-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-fotel-m3": {
+  "text": "Tu jest fotel.",
+  "file": "B-dom-fotel-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-obraz-b1": {
+  "text": "Kupuję obraz.",
+  "file": "B-dom-obraz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-obraz-b2": {
+  "text": "Mam obraz.",
+  "file": "B-dom-obraz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-obraz-b3": {
+  "text": "Widzę obraz.",
+  "file": "B-dom-obraz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-obraz-m1": {
+  "text": "To jest obraz.",
+  "file": "B-dom-obraz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-obraz-m2": {
+  "text": "Gdzie jest obraz?",
+  "file": "B-dom-obraz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-obraz-m3": {
+  "text": "Tu jest obraz.",
+  "file": "B-dom-obraz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-regal-b1": {
+  "text": "Kupuję regał.",
+  "file": "B-dom-regal-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-regal-b2": {
+  "text": "Mam regał.",
+  "file": "B-dom-regal-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-regal-b3": {
+  "text": "Widzę regał.",
+  "file": "B-dom-regal-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-regal-m1": {
+  "text": "To jest regał.",
+  "file": "B-dom-regal-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-regal-m2": {
+  "text": "Gdzie jest regał?",
+  "file": "B-dom-regal-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-regal-m3": {
+  "text": "Tu jest regał.",
+  "file": "B-dom-regal-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-telewizor-b1": {
+  "text": "Kupuję telewizor.",
+  "file": "B-dom-telewizor-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-telewizor-b2": {
+  "text": "Mam telewizor.",
+  "file": "B-dom-telewizor-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-telewizor-b3": {
+  "text": "Widzę telewizor.",
+  "file": "B-dom-telewizor-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-telewizor-m1": {
+  "text": "To jest telewizor.",
+  "file": "B-dom-telewizor-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-telewizor-m2": {
+  "text": "Gdzie jest telewizor?",
+  "file": "B-dom-telewizor-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-telewizor-m3": {
+  "text": "Tu jest telewizor.",
+  "file": "B-dom-telewizor-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-wieszak-b1": {
+  "text": "Kupuję wieszak.",
+  "file": "B-dom-wieszak-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-wieszak-b2": {
+  "text": "Mam wieszak.",
+  "file": "B-dom-wieszak-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-wieszak-b3": {
+  "text": "Widzę wieszak.",
+  "file": "B-dom-wieszak-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-wieszak-m1": {
+  "text": "To jest wieszak.",
+  "file": "B-dom-wieszak-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-wieszak-m2": {
+  "text": "Gdzie jest wieszak?",
+  "file": "B-dom-wieszak-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-wieszak-m3": {
+  "text": "Tu jest wieszak.",
+  "file": "B-dom-wieszak-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-czajnik-b1": {
+  "text": "Kupuję czajnik.",
+  "file": "B-dom-czajnik-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-czajnik-b2": {
+  "text": "Mam czajnik.",
+  "file": "B-dom-czajnik-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-czajnik-b3": {
+  "text": "Widzę czajnik.",
+  "file": "B-dom-czajnik-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-czajnik-m1": {
+  "text": "To jest czajnik.",
+  "file": "B-dom-czajnik-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-czajnik-m2": {
+  "text": "Gdzie jest czajnik?",
+  "file": "B-dom-czajnik-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-czajnik-m3": {
+  "text": "Tu jest czajnik.",
+  "file": "B-dom-czajnik-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-garnek-b1": {
+  "text": "Kupuję garnek.",
+  "file": "B-dom-garnek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-garnek-b2": {
+  "text": "Mam garnek.",
+  "file": "B-dom-garnek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-garnek-b3": {
+  "text": "Widzę garnek.",
+  "file": "B-dom-garnek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-garnek-m1": {
+  "text": "To jest garnek.",
+  "file": "B-dom-garnek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-garnek-m2": {
+  "text": "Gdzie jest garnek?",
+  "file": "B-dom-garnek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-garnek-m3": {
+  "text": "Tu jest garnek.",
+  "file": "B-dom-garnek-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-noz-b1": {
+  "text": "Kupuję nóż.",
+  "file": "B-dom-noz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-noz-b2": {
+  "text": "Mam nóż.",
+  "file": "B-dom-noz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-noz-b3": {
+  "text": "Widzę nóż.",
+  "file": "B-dom-noz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-noz-m1": {
+  "text": "To jest nóż.",
+  "file": "B-dom-noz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-noz-m2": {
+  "text": "Gdzie jest nóż?",
+  "file": "B-dom-noz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-noz-m3": {
+  "text": "Tu jest nóż.",
+  "file": "B-dom-noz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-talerz-b1": {
+  "text": "Kupuję talerz.",
+  "file": "B-dom-talerz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-talerz-b2": {
+  "text": "Mam talerz.",
+  "file": "B-dom-talerz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-talerz-b3": {
+  "text": "Widzę talerz.",
+  "file": "B-dom-talerz-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-talerz-m1": {
+  "text": "To jest talerz.",
+  "file": "B-dom-talerz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-talerz-m2": {
+  "text": "Gdzie jest talerz?",
+  "file": "B-dom-talerz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-talerz-m3": {
+  "text": "Tu jest talerz.",
+  "file": "B-dom-talerz-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-widelec-b1": {
+  "text": "Kupuję widelec.",
+  "file": "B-dom-widelec-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-widelec-b2": {
+  "text": "Mam widelec.",
+  "file": "B-dom-widelec-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-widelec-b3": {
+  "text": "Widzę widelec.",
+  "file": "B-dom-widelec-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-widelec-m1": {
+  "text": "To jest widelec.",
+  "file": "B-dom-widelec-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-widelec-m2": {
+  "text": "Gdzie jest widelec?",
+  "file": "B-dom-widelec-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-widelec-m3": {
+  "text": "Tu jest widelec.",
+  "file": "B-dom-widelec-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-stol-b1": {
+  "text": "Kupuję stół.",
+  "file": "B-dom-stol-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-stol-b2": {
+  "text": "Mam stół.",
+  "file": "B-dom-stol-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-stol-b3": {
+  "text": "Widzę stół.",
+  "file": "B-dom-stol-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-stol-m1": {
+  "text": "To jest stół.",
+  "file": "B-dom-stol-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-stol-m2": {
+  "text": "Gdzie jest stół?",
+  "file": "B-dom-stol-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-stol-m3": {
+  "text": "Tu jest stół.",
+  "file": "B-dom-stol-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kubek-b1": {
+  "text": "Kupuję kubek.",
+  "file": "B-dom-kubek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kubek-b2": {
+  "text": "Mam kubek.",
+  "file": "B-dom-kubek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kubek-b3": {
+  "text": "Widzę kubek.",
+  "file": "B-dom-kubek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kubek-m1": {
+  "text": "To jest kubek.",
+  "file": "B-dom-kubek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kubek-m2": {
+  "text": "Gdzie jest kubek?",
+  "file": "B-dom-kubek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-kubek-m3": {
+  "text": "Tu jest kubek.",
+  "file": "B-dom-kubek-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-biurko-b1": {
+  "text": "Kupuję biurko.",
+  "file": "B-dom-biurko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-biurko-b2": {
+  "text": "Mam biurko.",
+  "file": "B-dom-biurko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-biurko-b3": {
+  "text": "Widzę biurko.",
+  "file": "B-dom-biurko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-biurko-m1": {
+  "text": "To jest biurko.",
+  "file": "B-dom-biurko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-biurko-m2": {
+  "text": "Gdzie jest biurko?",
+  "file": "B-dom-biurko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-biurko-m3": {
+  "text": "Tu jest biurko.",
+  "file": "B-dom-biurko-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lustro-b1": {
+  "text": "Kupuję lustro.",
+  "file": "B-dom-lustro-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lustro-b2": {
+  "text": "Mam lustro.",
+  "file": "B-dom-lustro-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lustro-b3": {
+  "text": "Widzę lustro.",
+  "file": "B-dom-lustro-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lustro-m1": {
+  "text": "To jest lustro.",
+  "file": "B-dom-lustro-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lustro-m2": {
+  "text": "Gdzie jest lustro?",
+  "file": "B-dom-lustro-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lustro-m3": {
+  "text": "Tu jest lustro.",
+  "file": "B-dom-lustro-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lozko-b1": {
+  "text": "Kupuję łóżko.",
+  "file": "B-dom-lozko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lozko-b2": {
+  "text": "Mam łóżko.",
+  "file": "B-dom-lozko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lozko-b3": {
+  "text": "Widzę łóżko.",
+  "file": "B-dom-lozko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lozko-m1": {
+  "text": "To jest łóżko.",
+  "file": "B-dom-lozko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lozko-m2": {
+  "text": "Gdzie jest łóżko?",
+  "file": "B-dom-lozko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-lozko-m3": {
+  "text": "Tu jest łóżko.",
+  "file": "B-dom-lozko-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-krzeslo-b1": {
+  "text": "Kupuję krzesło.",
+  "file": "B-dom-krzeslo-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-krzeslo-b2": {
+  "text": "Mam krzesło.",
+  "file": "B-dom-krzeslo-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-krzeslo-b3": {
+  "text": "Widzę krzesło.",
+  "file": "B-dom-krzeslo-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-krzeslo-m1": {
+  "text": "To jest krzesło.",
+  "file": "B-dom-krzeslo-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-krzeslo-m2": {
+  "text": "Gdzie jest krzesło?",
+  "file": "B-dom-krzeslo-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-dom-krzeslo-m3": {
+  "text": "Tu jest krzesło.",
+  "file": "B-dom-krzeslo-m3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-katedra-b1": {
+  "text": "Widzę katedrę.",
+  "file": "B-miasto-katedra-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-katedra-b2": {
+  "text": "Oglądam katedrę.",
+  "file": "B-miasto-katedra-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-katedra-m1": {
+  "text": "To jest katedra.",
+  "file": "B-miasto-katedra-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-katedra-m2": {
+  "text": "Gdzie jest katedra?",
+  "file": "B-miasto-katedra-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rzeka-b1": {
+  "text": "Widzę rzekę.",
+  "file": "B-miasto-rzeka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rzeka-b2": {
+  "text": "Oglądam rzekę.",
+  "file": "B-miasto-rzeka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rzeka-m1": {
+  "text": "To jest rzeka.",
+  "file": "B-miasto-rzeka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rzeka-m2": {
+  "text": "Gdzie jest rzeka?",
+  "file": "B-miasto-rzeka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kamienica-b1": {
+  "text": "Widzę kamienicę.",
+  "file": "B-miasto-kamienica-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kamienica-b2": {
+  "text": "Oglądam kamienicę.",
+  "file": "B-miasto-kamienica-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kamienica-m1": {
+  "text": "To jest kamienica.",
+  "file": "B-miasto-kamienica-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kamienica-m2": {
+  "text": "Gdzie jest kamienica?",
+  "file": "B-miasto-kamienica-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wieza-b1": {
+  "text": "Widzę wieżę.",
+  "file": "B-miasto-wieza-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wieza-b2": {
+  "text": "Oglądam wieżę.",
+  "file": "B-miasto-wieza-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wieza-m1": {
+  "text": "To jest wieża.",
+  "file": "B-miasto-wieza-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wieza-m2": {
+  "text": "Gdzie jest wieża?",
+  "file": "B-miasto-wieza-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wyspa-b1": {
+  "text": "Widzę wyspę.",
+  "file": "B-miasto-wyspa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wyspa-b2": {
+  "text": "Oglądam wyspę.",
+  "file": "B-miasto-wyspa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wyspa-m1": {
+  "text": "To jest wyspa.",
+  "file": "B-miasto-wyspa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-wyspa-m2": {
+  "text": "Gdzie jest wyspa?",
+  "file": "B-miasto-wyspa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zamek-b1": {
+  "text": "Widzę zamek.",
+  "file": "B-miasto-zamek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zamek-b2": {
+  "text": "Oglądam zamek.",
+  "file": "B-miasto-zamek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zamek-m1": {
+  "text": "To jest zamek.",
+  "file": "B-miasto-zamek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zamek-m2": {
+  "text": "Gdzie jest zamek?",
+  "file": "B-miasto-zamek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kosciol-b1": {
+  "text": "Widzę kościół.",
+  "file": "B-miasto-kosciol-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kosciol-b2": {
+  "text": "Oglądam kościół.",
+  "file": "B-miasto-kosciol-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kosciol-m1": {
+  "text": "To jest kościół.",
+  "file": "B-miasto-kosciol-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-kosciol-m2": {
+  "text": "Gdzie jest kościół?",
+  "file": "B-miasto-kosciol-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rynek-b1": {
+  "text": "Widzę rynek.",
+  "file": "B-miasto-rynek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rynek-b2": {
+  "text": "Oglądam rynek.",
+  "file": "B-miasto-rynek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rynek-m1": {
+  "text": "To jest rynek.",
+  "file": "B-miasto-rynek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rynek-m2": {
+  "text": "Gdzie jest rynek?",
+  "file": "B-miasto-rynek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-ratusz-b1": {
+  "text": "Widzę ratusz.",
+  "file": "B-miasto-ratusz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-ratusz-b2": {
+  "text": "Oglądam ratusz.",
+  "file": "B-miasto-ratusz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-ratusz-m1": {
+  "text": "To jest ratusz.",
+  "file": "B-miasto-ratusz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-ratusz-m2": {
+  "text": "Gdzie jest ratusz?",
+  "file": "B-miasto-ratusz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pomnik-b1": {
+  "text": "Widzę pomnik.",
+  "file": "B-miasto-pomnik-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pomnik-b2": {
+  "text": "Oglądam pomnik.",
+  "file": "B-miasto-pomnik-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pomnik-m1": {
+  "text": "To jest pomnik.",
+  "file": "B-miasto-pomnik-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pomnik-m2": {
+  "text": "Gdzie jest pomnik?",
+  "file": "B-miasto-pomnik-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-plac-b1": {
+  "text": "Widzę plac.",
+  "file": "B-miasto-plac-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-plac-b2": {
+  "text": "Oglądam plac.",
+  "file": "B-miasto-plac-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-plac-m1": {
+  "text": "To jest plac.",
+  "file": "B-miasto-plac-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-plac-m2": {
+  "text": "Gdzie jest plac?",
+  "file": "B-miasto-plac-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-most-b1": {
+  "text": "Widzę most.",
+  "file": "B-miasto-most-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-most-b2": {
+  "text": "Oglądam most.",
+  "file": "B-miasto-most-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-most-m1": {
+  "text": "To jest most.",
+  "file": "B-miasto-most-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-most-m2": {
+  "text": "Gdzie jest most?",
+  "file": "B-miasto-most-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-dworzec-b1": {
+  "text": "Widzę dworzec.",
+  "file": "B-miasto-dworzec-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-dworzec-b2": {
+  "text": "Oglądam dworzec.",
+  "file": "B-miasto-dworzec-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-dworzec-m1": {
+  "text": "To jest dworzec.",
+  "file": "B-miasto-dworzec-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-dworzec-m2": {
+  "text": "Gdzie jest dworzec?",
+  "file": "B-miasto-dworzec-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zabytek-b1": {
+  "text": "Widzę zabytek.",
+  "file": "B-miasto-zabytek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zabytek-b2": {
+  "text": "Oglądam zabytek.",
+  "file": "B-miasto-zabytek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zabytek-m1": {
+  "text": "To jest zabytek.",
+  "file": "B-miasto-zabytek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-zabytek-m2": {
+  "text": "Gdzie jest zabytek?",
+  "file": "B-miasto-zabytek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-las-b1": {
+  "text": "Widzę las.",
+  "file": "B-miasto-las-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-las-b2": {
+  "text": "Oglądam las.",
+  "file": "B-miasto-las-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-las-m1": {
+  "text": "To jest las.",
+  "file": "B-miasto-las-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-las-m2": {
+  "text": "Gdzie jest las?",
+  "file": "B-miasto-las-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-miasto-b1": {
+  "text": "Widzę miasto.",
+  "file": "B-miasto-miasto-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-miasto-b2": {
+  "text": "Oglądam miasto.",
+  "file": "B-miasto-miasto-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-miasto-m1": {
+  "text": "To jest miasto.",
+  "file": "B-miasto-miasto-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-miasto-m2": {
+  "text": "Gdzie jest miasto?",
+  "file": "B-miasto-miasto-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-jezioro-b1": {
+  "text": "Widzę jezioro.",
+  "file": "B-miasto-jezioro-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-jezioro-b2": {
+  "text": "Oglądam jezioro.",
+  "file": "B-miasto-jezioro-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-jezioro-m1": {
+  "text": "To jest jezioro.",
+  "file": "B-miasto-jezioro-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-jezioro-m2": {
+  "text": "Gdzie jest jezioro?",
+  "file": "B-miasto-jezioro-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-morze-b1": {
+  "text": "Widzę morze.",
+  "file": "B-miasto-morze-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-morze-b2": {
+  "text": "Oglądam morze.",
+  "file": "B-miasto-morze-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-morze-m1": {
+  "text": "To jest morze.",
+  "file": "B-miasto-morze-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-morze-m2": {
+  "text": "Gdzie jest morze?",
+  "file": "B-miasto-morze-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-taksowka-b1": {
+  "text": "Czekam na taksówkę.",
+  "file": "B-miasto-taksowka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-taksowka-b2": {
+  "text": "Widzę taksówkę.",
+  "file": "B-miasto-taksowka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-taksowka-m1": {
+  "text": "To jest taksówka.",
+  "file": "B-miasto-taksowka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-taksowka-m2": {
+  "text": "Gdzie jest taksówka?",
+  "file": "B-miasto-taksowka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-winda-b1": {
+  "text": "Czekam na windę.",
+  "file": "B-miasto-winda-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 3
+ },
+ "B-miasto-winda-b2": {
+  "text": "Widzę windę.",
+  "file": "B-miasto-winda-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 1
+ },
+ "B-miasto-winda-m1": {
+  "text": "To jest winda.",
+  "file": "B-miasto-winda-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-winda-m2": {
+  "text": "Gdzie jest winda?",
+  "file": "B-miasto-winda-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-autobus-b1": {
+  "text": "Czekam na autobus.",
+  "file": "B-miasto-autobus-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-autobus-b2": {
+  "text": "Widzę autobus.",
+  "file": "B-miasto-autobus-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-autobus-m1": {
+  "text": "To jest autobus.",
+  "file": "B-miasto-autobus-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-autobus-m2": {
+  "text": "Gdzie jest autobus?",
+  "file": "B-miasto-autobus-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-tramwaj-b1": {
+  "text": "Czekam na tramwaj.",
+  "file": "B-miasto-tramwaj-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-tramwaj-b2": {
+  "text": "Widzę tramwaj.",
+  "file": "B-miasto-tramwaj-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-tramwaj-m1": {
+  "text": "To jest tramwaj.",
+  "file": "B-miasto-tramwaj-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-tramwaj-m2": {
+  "text": "Gdzie jest tramwaj?",
+  "file": "B-miasto-tramwaj-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pociag-b1": {
+  "text": "Czekam na pociąg.",
+  "file": "B-miasto-pociag-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pociag-b2": {
+  "text": "Widzę pociąg.",
+  "file": "B-miasto-pociag-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pociag-m1": {
+  "text": "To jest pociąg.",
+  "file": "B-miasto-pociag-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-pociag-m2": {
+  "text": "Gdzie jest pociąg?",
+  "file": "B-miasto-pociag-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-samochod-b1": {
+  "text": "Mam samochód.",
+  "file": "B-miasto-samochod-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-samochod-b2": {
+  "text": "Kupuję samochód.",
+  "file": "B-miasto-samochod-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-samochod-b3": {
+  "text": "Widzę samochód.",
+  "file": "B-miasto-samochod-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-samochod-m1": {
+  "text": "To jest samochód.",
+  "file": "B-miasto-samochod-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-samochod-m2": {
+  "text": "Gdzie jest samochód?",
+  "file": "B-miasto-samochod-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rower-b1": {
+  "text": "Mam rower.",
+  "file": "B-miasto-rower-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rower-b2": {
+  "text": "Kupuję rower.",
+  "file": "B-miasto-rower-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rower-b3": {
+  "text": "Widzę rower.",
+  "file": "B-miasto-rower-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rower-m1": {
+  "text": "To jest rower.",
+  "file": "B-miasto-rower-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-rower-m2": {
+  "text": "Gdzie jest rower?",
+  "file": "B-miasto-rower-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-motocykl-b1": {
+  "text": "Mam motocykl.",
+  "file": "B-miasto-motocykl-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-motocykl-b2": {
+  "text": "Kupuję motocykl.",
+  "file": "B-miasto-motocykl-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-motocykl-b3": {
+  "text": "Widzę motocykl.",
+  "file": "B-miasto-motocykl-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-motocykl-m1": {
+  "text": "To jest motocykl.",
+  "file": "B-miasto-motocykl-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-motocykl-m2": {
+  "text": "Gdzie jest motocykl?",
+  "file": "B-miasto-motocykl-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-metro-b1": {
+  "text": "Czekam na metro.",
+  "file": "B-miasto-metro-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-metro-b2": {
+  "text": "Widzę metro.",
+  "file": "B-miasto-metro-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-metro-m1": {
+  "text": "To jest metro.",
+  "file": "B-miasto-metro-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-miasto-metro-m2": {
+  "text": "Gdzie jest metro?",
+  "file": "B-miasto-metro-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-ksiazka-b1": {
+  "text": "Czytam książkę.",
+  "file": "B-rzeczy-ksiazka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-ksiazka-b2": {
+  "text": "Mam książkę.",
+  "file": "B-rzeczy-ksiazka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-ksiazka-b3": {
+  "text": "Kupuję książkę.",
+  "file": "B-rzeczy-ksiazka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-ksiazka-m1": {
+  "text": "To jest książka.",
+  "file": "B-rzeczy-ksiazka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-ksiazka-m2": {
+  "text": "Gdzie jest książka?",
+  "file": "B-rzeczy-ksiazka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gazeta-b1": {
+  "text": "Czytam gazetę.",
+  "file": "B-rzeczy-gazeta-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gazeta-b2": {
+  "text": "Kupuję gazetę.",
+  "file": "B-rzeczy-gazeta-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gazeta-m1": {
+  "text": "To jest gazeta.",
+  "file": "B-rzeczy-gazeta-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gazeta-m2": {
+  "text": "Gdzie jest gazeta?",
+  "file": "B-rzeczy-gazeta-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-torba-b1": {
+  "text": "Mam torbę.",
+  "file": "B-rzeczy-torba-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-torba-b2": {
+  "text": "Kupuję torbę.",
+  "file": "B-rzeczy-torba-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-torba-b3": {
+  "text": "Widzę torbę.",
+  "file": "B-rzeczy-torba-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-torba-m1": {
+  "text": "To jest torba.",
+  "file": "B-rzeczy-torba-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-torba-m2": {
+  "text": "Gdzie jest torba?",
+  "file": "B-rzeczy-torba-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-komorka-b1": {
+  "text": "Mam komórkę.",
+  "file": "B-rzeczy-komorka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-komorka-b2": {
+  "text": "Kupuję komórkę.",
+  "file": "B-rzeczy-komorka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-komorka-b3": {
+  "text": "Widzę komórkę.",
+  "file": "B-rzeczy-komorka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-komorka-m1": {
+  "text": "To jest komórka.",
+  "file": "B-rzeczy-komorka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-komorka-m2": {
+  "text": "Gdzie jest komórka?",
+  "file": "B-rzeczy-komorka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gumka-b1": {
+  "text": "Mam gumkę.",
+  "file": "B-rzeczy-gumka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gumka-b2": {
+  "text": "Kupuję gumkę.",
+  "file": "B-rzeczy-gumka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gumka-b3": {
+  "text": "Widzę gumkę.",
+  "file": "B-rzeczy-gumka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gumka-m1": {
+  "text": "To jest gumka.",
+  "file": "B-rzeczy-gumka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-gumka-m2": {
+  "text": "Gdzie jest gumka?",
+  "file": "B-rzeczy-gumka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mapa-b1": {
+  "text": "Mam mapę.",
+  "file": "B-rzeczy-mapa-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mapa-b2": {
+  "text": "Kupuję mapę.",
+  "file": "B-rzeczy-mapa-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mapa-b3": {
+  "text": "Widzę mapę.",
+  "file": "B-rzeczy-mapa-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mapa-m1": {
+  "text": "To jest mapa.",
+  "file": "B-rzeczy-mapa-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mapa-m2": {
+  "text": "Gdzie jest mapa?",
+  "file": "B-rzeczy-mapa-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-koperta-b1": {
+  "text": "Mam kopertę.",
+  "file": "B-rzeczy-koperta-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-koperta-b2": {
+  "text": "Kupuję kopertę.",
+  "file": "B-rzeczy-koperta-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-koperta-b3": {
+  "text": "Widzę kopertę.",
+  "file": "B-rzeczy-koperta-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-koperta-m1": {
+  "text": "To jest koperta.",
+  "file": "B-rzeczy-koperta-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-koperta-m2": {
+  "text": "Gdzie jest koperta?",
+  "file": "B-rzeczy-koperta-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pocztowka-b1": {
+  "text": "Piszę pocztówkę.",
+  "file": "B-rzeczy-pocztowka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pocztowka-b2": {
+  "text": "Kupuję pocztówkę.",
+  "file": "B-rzeczy-pocztowka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pocztowka-b3": {
+  "text": "Mam pocztówkę.",
+  "file": "B-rzeczy-pocztowka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pocztowka-m1": {
+  "text": "To jest pocztówka.",
+  "file": "B-rzeczy-pocztowka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pocztowka-m2": {
+  "text": "Gdzie jest pocztówka?",
+  "file": "B-rzeczy-pocztowka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paczka-b1": {
+  "text": "Mam paczkę.",
+  "file": "B-rzeczy-paczka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paczka-b2": {
+  "text": "Czekam na paczkę.",
+  "file": "B-rzeczy-paczka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paczka-m1": {
+  "text": "To jest paczka.",
+  "file": "B-rzeczy-paczka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paczka-m2": {
+  "text": "Gdzie jest paczka?",
+  "file": "B-rzeczy-paczka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-butelka-b1": {
+  "text": "Mam butelkę.",
+  "file": "B-rzeczy-butelka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-butelka-b2": {
+  "text": "Kupuję butelkę.",
+  "file": "B-rzeczy-butelka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-butelka-b3": {
+  "text": "Widzę butelkę.",
+  "file": "B-rzeczy-butelka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-butelka-m1": {
+  "text": "To jest butelka.",
+  "file": "B-rzeczy-butelka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-butelka-m2": {
+  "text": "Gdzie jest butelka?",
+  "file": "B-rzeczy-butelka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pamiatka-b1": {
+  "text": "Mam pamiątkę.",
+  "file": "B-rzeczy-pamiatka-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pamiatka-b2": {
+  "text": "Kupuję pamiątkę.",
+  "file": "B-rzeczy-pamiatka-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pamiatka-b3": {
+  "text": "Widzę pamiątkę.",
+  "file": "B-rzeczy-pamiatka-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pamiatka-m1": {
+  "text": "To jest pamiątka.",
+  "file": "B-rzeczy-pamiatka-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pamiatka-m2": {
+  "text": "Gdzie jest pamiątka?",
+  "file": "B-rzeczy-pamiatka-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-legenda-b1": {
+  "text": "Czytam legendę.",
+  "file": "B-rzeczy-legenda-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-legenda-b2": {
+  "text": "Znam legendę.",
+  "file": "B-rzeczy-legenda-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-legenda-m1": {
+  "text": "To jest legenda.",
+  "file": "B-rzeczy-legenda-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-legenda-m2": {
+  "text": "Gdzie jest legenda?",
+  "file": "B-rzeczy-legenda-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-historia-b1": {
+  "text": "Czytam historię.",
+  "file": "B-rzeczy-historia-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-historia-b2": {
+  "text": "Znam historię.",
+  "file": "B-rzeczy-historia-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-historia-m1": {
+  "text": "To jest historia.",
+  "file": "B-rzeczy-historia-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-historia-m2": {
+  "text": "Gdzie jest historia?",
+  "file": "B-rzeczy-historia-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-olowek-b1": {
+  "text": "Mam ołówek.",
+  "file": "B-rzeczy-olowek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-olowek-b2": {
+  "text": "Kupuję ołówek.",
+  "file": "B-rzeczy-olowek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-olowek-b3": {
+  "text": "Widzę ołówek.",
+  "file": "B-rzeczy-olowek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-olowek-m1": {
+  "text": "To jest ołówek.",
+  "file": "B-rzeczy-olowek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-olowek-m2": {
+  "text": "Gdzie jest ołówek?",
+  "file": "B-rzeczy-olowek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zeszyt-b1": {
+  "text": "Mam zeszyt.",
+  "file": "B-rzeczy-zeszyt-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zeszyt-b2": {
+  "text": "Kupuję zeszyt.",
+  "file": "B-rzeczy-zeszyt-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zeszyt-b3": {
+  "text": "Widzę zeszyt.",
+  "file": "B-rzeczy-zeszyt-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zeszyt-m1": {
+  "text": "To jest zeszyt.",
+  "file": "B-rzeczy-zeszyt-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zeszyt-m2": {
+  "text": "Gdzie jest zeszyt?",
+  "file": "B-rzeczy-zeszyt-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-dlugopis-b1": {
+  "text": "Mam długopis.",
+  "file": "B-rzeczy-dlugopis-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-dlugopis-b2": {
+  "text": "Kupuję długopis.",
+  "file": "B-rzeczy-dlugopis-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-dlugopis-b3": {
+  "text": "Widzę długopis.",
+  "file": "B-rzeczy-dlugopis-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-dlugopis-m1": {
+  "text": "To jest długopis.",
+  "file": "B-rzeczy-dlugopis-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-dlugopis-m2": {
+  "text": "Gdzie jest długopis?",
+  "file": "B-rzeczy-dlugopis-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slownik-b1": {
+  "text": "Mam słownik.",
+  "file": "B-rzeczy-slownik-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slownik-b2": {
+  "text": "Kupuję słownik.",
+  "file": "B-rzeczy-slownik-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slownik-b3": {
+  "text": "Widzę słownik.",
+  "file": "B-rzeczy-slownik-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slownik-m1": {
+  "text": "To jest słownik.",
+  "file": "B-rzeczy-slownik-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slownik-m2": {
+  "text": "Gdzie jest słownik?",
+  "file": "B-rzeczy-slownik-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-plecak-b1": {
+  "text": "Mam plecak.",
+  "file": "B-rzeczy-plecak-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-plecak-b2": {
+  "text": "Kupuję plecak.",
+  "file": "B-rzeczy-plecak-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-plecak-b3": {
+  "text": "Widzę plecak.",
+  "file": "B-rzeczy-plecak-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-plecak-m1": {
+  "text": "To jest plecak.",
+  "file": "B-rzeczy-plecak-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-plecak-m2": {
+  "text": "Gdzie jest plecak?",
+  "file": "B-rzeczy-plecak-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-portfel-b1": {
+  "text": "Mam portfel.",
+  "file": "B-rzeczy-portfel-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-portfel-b2": {
+  "text": "Kupuję portfel.",
+  "file": "B-rzeczy-portfel-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-portfel-b3": {
+  "text": "Widzę portfel.",
+  "file": "B-rzeczy-portfel-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-portfel-m1": {
+  "text": "To jest portfel.",
+  "file": "B-rzeczy-portfel-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-portfel-m2": {
+  "text": "Gdzie jest portfel?",
+  "file": "B-rzeczy-portfel-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-znaczek-b1": {
+  "text": "Mam znaczek.",
+  "file": "B-rzeczy-znaczek-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-znaczek-b2": {
+  "text": "Kupuję znaczek.",
+  "file": "B-rzeczy-znaczek-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-znaczek-b3": {
+  "text": "Widzę znaczek.",
+  "file": "B-rzeczy-znaczek-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-znaczek-m1": {
+  "text": "To jest znaczek.",
+  "file": "B-rzeczy-znaczek-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-znaczek-m2": {
+  "text": "Gdzie jest znaczek?",
+  "file": "B-rzeczy-znaczek-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-bilet-b1": {
+  "text": "Mam bilet.",
+  "file": "B-rzeczy-bilet-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-bilet-b2": {
+  "text": "Kupuję bilet.",
+  "file": "B-rzeczy-bilet-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-bilet-b3": {
+  "text": "Widzę bilet.",
+  "file": "B-rzeczy-bilet-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-bilet-m1": {
+  "text": "To jest bilet.",
+  "file": "B-rzeczy-bilet-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-bilet-m2": {
+  "text": "Gdzie jest bilet?",
+  "file": "B-rzeczy-bilet-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-list-b1": {
+  "text": "Piszę list.",
+  "file": "B-rzeczy-list-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-list-b2": {
+  "text": "Czytam list.",
+  "file": "B-rzeczy-list-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-list-b3": {
+  "text": "Mam list.",
+  "file": "B-rzeczy-list-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-list-m1": {
+  "text": "To jest list.",
+  "file": "B-rzeczy-list-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-list-m2": {
+  "text": "Gdzie jest list?",
+  "file": "B-rzeczy-list-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-film-b1": {
+  "text": "Oglądam film.",
+  "file": "B-rzeczy-film-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-film-b2": {
+  "text": "Lubię film.",
+  "file": "B-rzeczy-film-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-film-m1": {
+  "text": "To jest film.",
+  "file": "B-rzeczy-film-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-film-m2": {
+  "text": "Gdzie jest film?",
+  "file": "B-rzeczy-film-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mecz-b1": {
+  "text": "Oglądam mecz.",
+  "file": "B-rzeczy-mecz-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mecz-b2": {
+  "text": "Lubię mecz.",
+  "file": "B-rzeczy-mecz-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mecz-m1": {
+  "text": "To jest mecz.",
+  "file": "B-rzeczy-mecz-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-mecz-m2": {
+  "text": "Gdzie jest mecz?",
+  "file": "B-rzeczy-mecz-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paszport-b1": {
+  "text": "Mam paszport.",
+  "file": "B-rzeczy-paszport-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paszport-b2": {
+  "text": "Widzę paszport.",
+  "file": "B-rzeczy-paszport-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paszport-m1": {
+  "text": "To jest paszport.",
+  "file": "B-rzeczy-paszport-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-paszport-m2": {
+  "text": "Gdzie jest paszport?",
+  "file": "B-rzeczy-paszport-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pudelko-b1": {
+  "text": "Mam pudełko.",
+  "file": "B-rzeczy-pudelko-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pudelko-b2": {
+  "text": "Kupuję pudełko.",
+  "file": "B-rzeczy-pudelko-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pudelko-b3": {
+  "text": "Widzę pudełko.",
+  "file": "B-rzeczy-pudelko-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pudelko-m1": {
+  "text": "To jest pudełko.",
+  "file": "B-rzeczy-pudelko-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pudelko-m2": {
+  "text": "Gdzie jest pudełko?",
+  "file": "B-rzeczy-pudelko-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slowo-b1": {
+  "text": "Znam słowo.",
+  "file": "B-rzeczy-slowo-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slowo-b2": {
+  "text": "Piszę słowo.",
+  "file": "B-rzeczy-slowo-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slowo-m1": {
+  "text": "To jest słowo.",
+  "file": "B-rzeczy-slowo-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-slowo-m2": {
+  "text": "Gdzie jest słowo?",
+  "file": "B-rzeczy-slowo-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zdanie-b1": {
+  "text": "Piszę zdanie.",
+  "file": "B-rzeczy-zdanie-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zdanie-b2": {
+  "text": "Czytam zdanie.",
+  "file": "B-rzeczy-zdanie-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zdanie-m1": {
+  "text": "To jest zdanie.",
+  "file": "B-rzeczy-zdanie-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-zdanie-m2": {
+  "text": "Gdzie jest zdanie?",
+  "file": "B-rzeczy-zdanie-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-okulary-przeciwsloneczne-b1": {
+  "text": "Mam okulary przeciwsłoneczne.",
+  "file": "B-rzeczy-okulary-przeciwsloneczne-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-okulary-przeciwsloneczne-b2": {
+  "text": "Kupuję okulary przeciwsłoneczne.",
+  "file": "B-rzeczy-okulary-przeciwsloneczne-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-okulary-przeciwsloneczne-b3": {
+  "text": "Widzę okulary przeciwsłoneczne.",
+  "file": "B-rzeczy-okulary-przeciwsloneczne-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-okulary-przeciwsloneczne-m1": {
+  "text": "To są okulary przeciwsłoneczne.",
+  "file": "B-rzeczy-okulary-przeciwsloneczne-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-okulary-przeciwsloneczne-m2": {
+  "text": "Gdzie są okulary przeciwsłoneczne?",
+  "file": "B-rzeczy-okulary-przeciwsloneczne-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-nozyczki-b1": {
+  "text": "Mam nożyczki.",
+  "file": "B-rzeczy-nozyczki-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-nozyczki-b2": {
+  "text": "Kupuję nożyczki.",
+  "file": "B-rzeczy-nozyczki-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-nozyczki-b3": {
+  "text": "Widzę nożyczki.",
+  "file": "B-rzeczy-nozyczki-b3.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-nozyczki-m1": {
+  "text": "To są nożyczki.",
+  "file": "B-rzeczy-nozyczki-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-nozyczki-m2": {
+  "text": "Gdzie są nożyczki?",
+  "file": "B-rzeczy-nozyczki-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pieniadze-b1": {
+  "text": "Mam pieniądze.",
+  "file": "B-rzeczy-pieniadze-b1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pieniadze-b2": {
+  "text": "Widzę pieniądze.",
+  "file": "B-rzeczy-pieniadze-b2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pieniadze-m1": {
+  "text": "To są pieniądze.",
+  "file": "B-rzeczy-pieniadze-m1.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
+ },
+ "B-rzeczy-pieniadze-m2": {
+  "text": "Gdzie są pieniądze?",
+  "file": "B-rzeczy-pieniadze-m2.mp3",
+  "voice": "marta",
+  "speed": 1.0,
+  "seed": 0
  }
 }
